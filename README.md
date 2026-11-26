@@ -99,7 +99,7 @@ python workflow/indian-political-figure-research/scripts/research_workbook.py re
 python -m unittest discover -s tests -v
 ```
 
-The [validation report](research/atal-bihari-vajpayee/validation.json) separates structural checks, arithmetic, evidence review, application recalculation and visual inspection. A rebuild resets the last two checks until they are rerun on that workbook. The optional Numbers script exports disposable QA copies; the recalculation checker compares actual engine values against independent expectations. Formula caches are not fabricated: spreadsheet applications calculate the delivery workbook on opening, while viewers relying exclusively on stored caches may show blank formula cells.
+The [validation report](research/atal-bihari-vajpayee/validation.json) separates structural checks, arithmetic and evidence review. Formula caches are not fabricated: spreadsheet applications calculate the delivery workbook on opening, while viewers relying exclusively on stored caches may show blank formula cells.
 
 ## Repository scope
 

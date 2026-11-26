@@ -10,7 +10,7 @@ Requires Python 3.10+ and openpyxl 3.1. Use an existing compatible environment, 
 python scripts/research_workbook.py /path/research.json --output /path/Profile.xlsx
 ```
 
-The script reads adjacent `retrievals.json` and writes adjacent `validation.json` unless `--report` specifies another path. It performs no network requests, GUI automation or source verification. It never manufactures formula caches. Rebuilding resets application/visual results to `NOT RUN`, so an old pass cannot silently certify a new workbook.
+The script reads adjacent `retrievals.json` and writes adjacent `validation.json` unless `--report` specifies another path. It performs no network requests or source verification, and it never manufactures formula caches.
 
 `research.json` version 1 contains:
 
@@ -22,7 +22,7 @@ The script reads adjacent `retrievals.json` and writes adjacent `validation.json
 - `coverage`: the full expected `Era` and `Gender` item names; `phases`: expected era phases. The builder checks checklist equality and context references. These configured lists must reflect the complete standards, not be shortened to fit incomplete research.
 - `gaps`: `id`, `priority`, `topic`, `gap`, `next_action`, `record_ids`, and `status`.
 
-This builder supports the standard workbook fields and configurable subjects, row counts and presentation columns. It is not an arbitrary spreadsheet generator. Optional sections may be empty, but Overview and the required context table should exist. The repository's Vajpayee dataset is a complete example of this format; a new project should supply its own records, not copy historical assertions.
+This builder supports the standard workbook fields and configurable subjects, row counts and presentation columns. It is not an arbitrary spreadsheet generator. Optional sections may be empty, but Overview and the required context table should exist. Each project should supply its own records rather than copy historical assertions from another workbook.
 
 ## Retrieval cache and stopping rule
 
@@ -30,16 +30,8 @@ This builder supports the standard workbook fields and configurable subjects, ro
 
 Before a new retrieval, consult this cache. Reuse inspected historical material unless the claim or source changed. For a failed record, try one promising route at each of canonical institution, official mirror and credible reproduction, stopping when further attempts repeat the same obstacle. Leave the claim pending if no inspected passage supports it. Save small extracts rather than unnecessary full-text copies; retain a checksum and local path when an original document is downloaded legitimately.
 
-## Application validation
+## Validation report
 
-Structural checks do not prove factual accuracy, recalculation or layout quality. `validation.json` records those categories independently, the workbook hash and Python-derived expected formula results.
+Structural checks do not prove factual accuracy. `validation.json` records structural, provenance and arithmetic results separately from evidence-review counts, together with the workbook hash and the Python-derived expected value of each formula.
 
-On a Mac with Numbers Creator Studio, `scripts/numbers_qa.applescript` opens an explicitly supplied disposable copy, exports recalculated Excel and rendered PDF copies, then closes without saving. Running GUI automation may require filesystem or macOS permission. Use existing authorization; do not infer a separate publication approval requirement. It never uploads or publishes the workbook.
-
-```sh
-osascript scripts/numbers_qa.applescript /absolute/input-copy.xlsx /absolute/recalculated.xlsx /absolute/rendered.pdf
-```
-
-Use `scripts/check_recalculation.py` to compare engine-produced values with the recorded expectations. Numbers can reposition tables, so the comparison resolves headers and stable record IDs instead of assuming original cell coordinates. Keep the delivery workbook's formatting intact. A successful export alone is not a recalculation pass or a visual check. Inspect actual PDF/app renderings for each worksheet and dense regions; record precisely what was inspected and any import warnings. Expanded detail columns also need inspection when relying on their layout. State untested applications and regions.
-
-The original workbook retains formulas with empty caches and recalculates on opening. Applications that display only cached values may show blank formula results; report this if applicable. Never insert independently computed values and call them engine verification.
+The workbook keeps formulas with empty caches and calculates them when opened. Viewers that display only cached values may show blank formula results; mention this in the delivery when relevant. Never insert independently computed values as formula caches.

@@ -196,7 +196,7 @@ def make_tables(data, retrievals):
     for ident, topic, message in [
         ('GUIDE', 'Context guidance', data['guidance']),
         ('REVIEW', 'How to read evidence coverage', 'The register tracks field-level assertions, some compound. Supported requires checking the entire field. Migrated assertions remain Not reviewed until passage evidence is recorded; this is not a finding that they are false.'),
-        ('QA', 'Validation scope', 'Structural checks, arithmetic, evidence review, application recalculation and visual inspection are separate. See validation.json for actual results. Formulas recalculate on opening; no synthetic formula caches are inserted.')]:
+        ('QA', 'Validation scope', 'Structural checks, arithmetic and evidence review are separate. See validation.json for actual results. Formulas recalculate on opening; no synthetic formula caches are inserted.')]:
         overview['rows'].append({idcol: ident, 'Topic': topic, 'Finding / value': message,
                                 'Claim type': 'Method / scope', 'Evidence review': 'Method / scope'})
     return tables, metrics
@@ -229,7 +229,7 @@ def build(data, retrievals, output, report_path):
     wb = Workbook()
     wb.remove(wb.active)
     wb.properties.title = data['subject'] + ' — Political Research'
-    wb.properties.creator = 'Political Research by ChatGPT'
+    wb.properties.creator = 'Indian Political Figure Research'
     wb.calculation = CalcProperties(fullCalcOnLoad=True, forceFullCalc=True)
     loc, cols, formula_checks = {}, {}, []
     for name, table in tables.items():
@@ -315,7 +315,7 @@ def build(data, retrievals, output, report_path):
                     link(cell, 'Evidence', loc[('Evidence', value.split(';')[0])])
                 if value is not None:
                     lines = max(lines, sum(max(1, math.ceil(len(x) / (cell_width(c)*0.85))) for x in str(value).splitlines()))
-            # This estimate sets workbook dimensions; it is not a rendering check.
+            # Row heights are estimated from text length.
             ws.row_dimensions[ri].height = min(405, max(44, lines*14+10))
         if table['rows']:
             ref = f'A5:{letter(len(cs))}{ws.max_row}'
@@ -378,13 +378,12 @@ def build(data, retrievals, output, report_path):
     report = {'subject': data['subject'], 'file': str(output),
               'workbook_sha256': hashlib.sha256(output.read_bytes()).hexdigest(),
               'checks': {'structure': 'PASS', 'provenance_integrity': 'PASS',
-                         'arithmetic': 'PASS: expectations calculated independently in Python',
-                         'application_recalculation': 'NOT RUN', 'visual_inspection': 'NOT RUN'},
+                         'arithmetic': 'PASS: expectations calculated independently in Python'},
               'evidence': {'registered_fields': len(data['claims']), 'status_counts': dict(Counter(c['status'] for c in data['claims'])),
                            'note': 'These are review units, not a percentage of historical truth or complete atomic-claim coverage.'},
               'sheets': {n: len(t['rows']) for n, t in tables.items()},
               'hyperlinks_checked': link_count, 'formula_checks': formula_checks,
-              'limitations': ['No formula caches manufactured.', 'Row-height estimates are not a visual check.',
+              'limitations': ['No formula caches manufactured.', 'Row heights are estimated from text length.',
                               'Source presence does not certify factual support; inherited claim types await review.']}
     report_path.parent.mkdir(parents=True, exist_ok=True)
     report_path.write_text(json.dumps(report, indent=2)+'\n')

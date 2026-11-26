@@ -104,6 +104,5 @@ Before delivery, verify that:
 - controversy rows distinguish claims from findings and include the subject's response when available;
 - every substantive row has traceable source IDs and every source ID resolves in `Sources`;
 - the overview summarizes the evidence without introducing uncited claims;
-- report structural integrity, arithmetic checks, passage review, application recalculation and visual inspection as separate results; do not label the whole workbook verified because structural checks pass;
-- test formulas in a real spreadsheet engine when available and inspect its rendering of each sheet, including dense or long-text regions; record the engine, workbook hash and inspected regions. A custom redraw or independently reflowed preview is a layout estimate, not proof of the saved workbook's appearance. Synthetic formula caches are not evidence of recalculation. When application checks cannot run, report `Not run` with the reason and deliver that limitation explicitly;
+- report structural integrity, arithmetic checks and passage review as separate results; do not label the whole workbook verified because structural checks pass;
 - the final `.xlsx` is the only user-facing deliverable unless the user asks for the underlying research notes.

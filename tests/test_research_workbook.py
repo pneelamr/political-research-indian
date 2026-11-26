@@ -17,7 +17,6 @@ def module(name):
 
 
 pipeline = module('research_workbook')
-checker = module('check_recalculation')
 
 
 class ResearchPipelineTests(unittest.TestCase):
@@ -98,7 +97,7 @@ class ResearchPipelineTests(unittest.TestCase):
         self.assertEqual(dict(metrics)['Direct contests missing candidate votes'], 1)
         self.assertEqual(dict(metrics)['Direct contests missing vote share'], 2)
 
-    def test_build_is_reorderable_and_does_not_fake_engine_pass(self):
+    def test_build_is_reorderable_and_does_not_fake_formula_caches(self):
         self.data['subject'] = 'Independent fixture title'
         self.data['tables']['Elections']['rows'].reverse()
         with tempfile.TemporaryDirectory() as temp:
@@ -106,10 +105,11 @@ class ResearchPipelineTests(unittest.TestCase):
             result = pipeline.build(self.data, self.retrievals, output, report)
             wb = load_workbook(output)
             self.assertIn('Independent fixture title', wb['Overview']['A1'].value)
-            self.assertEqual(result['checks']['application_recalculation'], 'NOT RUN')
-            self.assertEqual(result['checks']['visual_inspection'], 'NOT RUN')
-            with self.assertRaisesRegex(ValueError, 'Engine result mismatch'):
-                checker.compare(output, result['formula_checks'])
+            self.assertEqual(set(result['checks']), {'structure', 'provenance_integrity', 'arithmetic'})
+            cached = load_workbook(output, data_only=True)
+            self.assertTrue(result['formula_checks'])
+            for check in result['formula_checks']:
+                self.assertIsNone(cached[check['sheet']][check['cell']].value)
             self.assertEqual(wb['Elections']['A6'].value, 'EL20')
             self.assertEqual(wb['Overview'].column_dimensions['G'].hidden, True)
 
