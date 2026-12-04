@@ -1,0 +1,625 @@
+{
+  "subject": "Murli Manohar Joshi",
+  "file": "/Users/padmaneelamraju/My Drive/Political Research by ChatGPT/Murli_Manohar_Joshi_Political_Research.xlsx",
+  "workbook_sha256": "17159928da38bf5b902c3e2c63253940cebe58786a0748bda6fe5871ca73dff8",
+  "checks": {
+    "structure": "PASS",
+    "provenance_integrity": "PASS",
+    "arithmetic": "PASS: expectations calculated independently in Python",
+    "application_recalculation": "PASS",
+    "visual_inspection": "PASS: Numbers PDF exports; all 14 sheet top regions, 8 additional regions and 7 expanded-detail regions inspected",
+    "substantive_review": "PASS WITH EXPLICIT GAPS: inspected evidence for chronology, elections, office overlap, policy stages and procedural outcomes; unreviewed context questions are retained."
+  },
+  "evidence": {
+    "registered_fields": 316,
+    "status_counts": {
+      "Supported": 304,
+      "Not reviewed": 12
+    },
+    "note": "These are review units, not a percentage of historical truth or complete atomic-claim coverage."
+  },
+  "sheets": {
+    "Overview": 25,
+    "Context & Constraints": 60,
+    "Career Timeline": 27,
+    "Elections": 11,
+    "Offices & Party": 27,
+    "Policy & Governance": 13,
+    "Ideas & Political Method": 10,
+    "Controversies": 10,
+    "Legacy & Assessments": 10,
+    "Sources": 55,
+    "Claims": 316,
+    "Evidence": 601,
+    "Citations": 416,
+    "Research Queue": 12
+  },
+  "hyperlinks_checked": 4431,
+  "formula_checks": [
+    {
+      "sheet": "Elections",
+      "cell": "F6",
+      "formula": "=E6-R6",
+      "expected": 77476,
+      "record_id": "EL01",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Elections",
+      "cell": "F7",
+      "formula": "=E7-R7",
+      "expected": -58682,
+      "record_id": "EL02",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Elections",
+      "cell": "F8",
+      "formula": "=E8-R8",
+      "expected": -140332,
+      "record_id": "EL03",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Elections",
+      "cell": "F9",
+      "formula": "=E9-R9",
+      "expected": 103523,
+      "record_id": "EL04",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Elections",
+      "cell": "F10",
+      "formula": "=E10-R10",
+      "expected": 43290,
+      "record_id": "EL05",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Elections",
+      "cell": "F11",
+      "formula": "=E11-R11",
+      "expected": 70331,
+      "record_id": "EL06",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Elections",
+      "cell": "F12",
+      "formula": "=E12-R12",
+      "expected": -28383,
+      "record_id": "EL07",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Elections",
+      "cell": "F13",
+      "formula": "=E13-R13",
+      "expected": 17211,
+      "record_id": "EL08",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Elections",
+      "cell": "F14",
+      "formula": "=E14-R14",
+      "expected": 222946,
+      "record_id": "EL09",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Overview",
+      "cell": "C23",
+      "formula": "=COUNTIF(Claims!D6:D321,\"Supported\")",
+      "expected": 304,
+      "record_id": "QA01",
+      "column": "Finding / value"
+    },
+    {
+      "sheet": "Overview",
+      "cell": "C24",
+      "formula": "=COUNTA(Claims!A6:A321)",
+      "expected": 316,
+      "record_id": "QA02",
+      "column": "Finding / value"
+    },
+    {
+      "sheet": "Elections",
+      "cell": "G6",
+      "formula": "=E6/S6",
+      "expected": 0.6360451424591197,
+      "record_id": "EL01",
+      "column": "Vote share"
+    },
+    {
+      "sheet": "Elections",
+      "cell": "G7",
+      "formula": "=E7/S7",
+      "expected": 0.21270748879880522,
+      "record_id": "EL02",
+      "column": "Vote share"
+    },
+    {
+      "sheet": "Elections",
+      "cell": "G8",
+      "formula": "=E8/S8",
+      "expected": 0.14792127465133836,
+      "record_id": "EL03",
+      "column": "Vote share"
+    },
+    {
+      "sheet": "Elections",
+      "cell": "G9",
+      "formula": "=E9/S9",
+      "expected": 0.4271147046947478,
+      "record_id": "EL04",
+      "column": "Vote share"
+    },
+    {
+      "sheet": "Elections",
+      "cell": "G10",
+      "formula": "=E10/S10",
+      "expected": 0.39700456380419796,
+      "record_id": "EL05",
+      "column": "Vote share"
+    },
+    {
+      "sheet": "Elections",
+      "cell": "G11",
+      "formula": "=E11/S11",
+      "expected": 0.3378182743229805,
+      "record_id": "EL06",
+      "column": "Vote share"
+    },
+    {
+      "sheet": "Elections",
+      "cell": "G12",
+      "formula": "=E12/S12",
+      "expected": 0.313214967905462,
+      "record_id": "EL07",
+      "column": "Vote share"
+    },
+    {
+      "sheet": "Elections",
+      "cell": "G13",
+      "formula": "=E13/S13",
+      "expected": 0.30522171632932127,
+      "record_id": "EL08",
+      "column": "Vote share"
+    },
+    {
+      "sheet": "Elections",
+      "cell": "G14",
+      "formula": "=E14/S14",
+      "expected": 0.5684635824874054,
+      "record_id": "EL09",
+      "column": "Vote share"
+    }
+  ],
+  "limitations": [
+    "Snapshot, not exhaustive archival biography or current court-docket certification.",
+    "Trial judgment, full Liberhan report, second Rajya Sabha endpoint and committee renewal orders remain gaps.",
+    "S049 was not opened and supports no reviewed claim.",
+    "Current UP BJP invitee role rests on dated reporting; formal order not inspected.",
+    "Government programmes and committee recommendations do not prove individual causal impact.",
+    "Application recalculation and visual inspection must be rerun after every rebuild.",
+    "Original workbook retains formulas for recalculation on opening; viewers that use only cached results may show blank formula cells."
+  ],
+  "arithmetic_detail": {
+    "direct_contests": 9,
+    "wins": 6,
+    "losses": 3,
+    "signed_margins": [
+      77476,
+      -58682,
+      -140332,
+      103523,
+      43290,
+      70331,
+      -28383,
+      17211,
+      222946
+    ],
+    "calculated_shares": [
+      0.6360451424591197,
+      0.21270748879880522,
+      0.14792127465133836,
+      0.4271147046947478,
+      0.39700456380419796,
+      0.3378182743229805,
+      0.313214967905462,
+      0.30522171632932127,
+      0.5684635824874054
+    ],
+    "2014_share_note": "ECI printed 56.84%; raw counts yield 56.8464%, displayed 56.85%. Includes NOTA.",
+    "1984_check": "44,674 / 302,012 valid votes; not 311,757 total polled."
+  },
+  "application": {
+    "engine": "Numbers Creator Studio",
+    "export_sha256": "bfba5896fb394a43707001338165cb0c7e9f71a217569f37fa5c2b8ca779fa76",
+    "results": [
+      {
+        "record_id": "EL01",
+        "sheet": "Elections",
+        "cell": "F6",
+        "engine_value": 77476
+      },
+      {
+        "record_id": "EL02",
+        "sheet": "Elections",
+        "cell": "F7",
+        "engine_value": -58682
+      },
+      {
+        "record_id": "EL03",
+        "sheet": "Elections",
+        "cell": "F8",
+        "engine_value": -140332
+      },
+      {
+        "record_id": "EL04",
+        "sheet": "Elections",
+        "cell": "F9",
+        "engine_value": 103523
+      },
+      {
+        "record_id": "EL05",
+        "sheet": "Elections",
+        "cell": "F10",
+        "engine_value": 43290
+      },
+      {
+        "record_id": "EL06",
+        "sheet": "Elections",
+        "cell": "F11",
+        "engine_value": 70331
+      },
+      {
+        "record_id": "EL07",
+        "sheet": "Elections",
+        "cell": "F12",
+        "engine_value": -28383
+      },
+      {
+        "record_id": "EL08",
+        "sheet": "Elections",
+        "cell": "F13",
+        "engine_value": 17211
+      },
+      {
+        "record_id": "EL09",
+        "sheet": "Elections",
+        "cell": "F14",
+        "engine_value": 222946
+      },
+      {
+        "record_id": "QA01",
+        "sheet": "Overview",
+        "cell": "C23",
+        "engine_value": 304
+      },
+      {
+        "record_id": "QA02",
+        "sheet": "Overview",
+        "cell": "C24",
+        "engine_value": 316
+      },
+      {
+        "record_id": "EL01",
+        "sheet": "Elections",
+        "cell": "G6",
+        "engine_value": 0.63604514245912
+      },
+      {
+        "record_id": "EL02",
+        "sheet": "Elections",
+        "cell": "G7",
+        "engine_value": 0.212707488798805
+      },
+      {
+        "record_id": "EL03",
+        "sheet": "Elections",
+        "cell": "G8",
+        "engine_value": 0.147921274651338
+      },
+      {
+        "record_id": "EL04",
+        "sheet": "Elections",
+        "cell": "G9",
+        "engine_value": 0.427114704694748
+      },
+      {
+        "record_id": "EL05",
+        "sheet": "Elections",
+        "cell": "G10",
+        "engine_value": 0.397004563804198
+      },
+      {
+        "record_id": "EL06",
+        "sheet": "Elections",
+        "cell": "G11",
+        "engine_value": 0.337818274322981
+      },
+      {
+        "record_id": "EL07",
+        "sheet": "Elections",
+        "cell": "G12",
+        "engine_value": 0.313214967905462
+      },
+      {
+        "record_id": "EL08",
+        "sheet": "Elections",
+        "cell": "G13",
+        "engine_value": 0.305221716329321
+      },
+      {
+        "record_id": "EL09",
+        "sheet": "Elections",
+        "cell": "G14",
+        "engine_value": 0.568463582487405
+      }
+    ],
+    "expanded_export_sha256": "2fc6f0d2a75f433bed7e31b85808bc1563bd28dca40eb495e06bbab10ffbf81e",
+    "expanded_formula_checks": 20,
+    "checked_at": "2026-12-04T23:41:32.779827+00:00"
+  },
+  "visual": {
+    "engine": "Numbers Creator Studio",
+    "workbook_sha256": "17159928da38bf5b902c3e2c63253940cebe58786a0748bda6fe5871ca73dff8",
+    "reviewed_at": "2026-12-04T23:41:32.775339+00:00",
+    "rendered_pdf_sha256": "9c36503bd626ccffa92ed55a4aa47fb9ddf2e98a634ce32be2d57e8a4691e74a",
+    "expanded_input_sha256": "0c4b346ec2e22636a82917a8b7f19d8373fe404a4099d2195f2629b6b4c917c5",
+    "expanded_pdf_sha256": "92a2de6a5ff7249dd30e3eb1039c7d1ea8916116d58120f209ac6a1a16bd86ac",
+    "regions_inspected": 29,
+    "regions": [
+      {
+        "sheet": "Overview",
+        "page": 1,
+        "view": "initial",
+        "region": "top",
+        "image_sha256": "a24c05e76ee08e81af10931d728403a7aacb405025f7e2cc64faa2b94d5fb958"
+      },
+      {
+        "sheet": "Context & Constraints",
+        "page": 2,
+        "view": "initial",
+        "region": "top",
+        "image_sha256": "c0b24d44c22f69807e89ac14402f0271684a33eefdd96e2c73bea4b63cf370ad"
+      },
+      {
+        "sheet": "Career Timeline",
+        "page": 3,
+        "view": "initial",
+        "region": "top",
+        "image_sha256": "2e887e9a49a4861ff2a6cf5224b5698a3de11487c1a484bb59896033ff44db5a"
+      },
+      {
+        "sheet": "Elections",
+        "page": 4,
+        "view": "initial",
+        "region": "top",
+        "image_sha256": "377685ae7bd4067cf1d5be194ee09cb0a3c8e0b184235f31d156cd77df217a07"
+      },
+      {
+        "sheet": "Offices & Party",
+        "page": 5,
+        "view": "initial",
+        "region": "top",
+        "image_sha256": "c35bb585fa4f91ec72a01bfbacfd8fb15b98c8493d4f9d8443e30318703f1fb9"
+      },
+      {
+        "sheet": "Policy & Governance",
+        "page": 6,
+        "view": "initial",
+        "region": "top",
+        "image_sha256": "fbe2bb368346e7fe3ce6557b32bc44d1441903c18e5e148acef8f9117d63b90c"
+      },
+      {
+        "sheet": "Ideas & Political Method",
+        "page": 7,
+        "view": "initial",
+        "region": "top",
+        "image_sha256": "152fe3608b2fa775422d07002b60983e731f1bf4d5817f045b616b4ca1b7eeef"
+      },
+      {
+        "sheet": "Controversies",
+        "page": 8,
+        "view": "initial",
+        "region": "top",
+        "image_sha256": "53ae40d9682c370e2e43140293d54d6cd7b0584da6a6e603cb582287035a7f27"
+      },
+      {
+        "sheet": "Legacy & Assessments",
+        "page": 9,
+        "view": "initial",
+        "region": "top",
+        "image_sha256": "2f9d9cbd396e3fea2a4c93af7e54381d437b45e5ddee294c393ca02c05c10e47"
+      },
+      {
+        "sheet": "Sources",
+        "page": 10,
+        "view": "initial",
+        "region": "top",
+        "image_sha256": "d279d64b177a2d3f9a21f4c6d3f55d67cbac8b213bb60c5057dda799b232f377"
+      },
+      {
+        "sheet": "Claims",
+        "page": 11,
+        "view": "initial",
+        "region": "top",
+        "image_sha256": "86f2b47feadeddb2c70ce14c631bd294607c8df54d7c830326b2ab8836e5e25a"
+      },
+      {
+        "sheet": "Evidence",
+        "page": 12,
+        "view": "initial",
+        "region": "top",
+        "image_sha256": "e647587915f4e7a1e359e629bbcfb7e5c40625ccc4341d5a64ce9588754febc5"
+      },
+      {
+        "sheet": "Citations",
+        "page": 13,
+        "view": "initial",
+        "region": "top",
+        "image_sha256": "db448bcfc40fdabe6eb1a37441da9bd844b7dc09ddb229fe288392ef4212c8dc"
+      },
+      {
+        "sheet": "Research Queue",
+        "page": 14,
+        "view": "initial",
+        "region": "top",
+        "image_sha256": "866a22c56890a5f91f8b71a8781572766a8686151f458786fe239bff18961535"
+      },
+      {
+        "sheet": "Elections",
+        "page": 4,
+        "view": "initial",
+        "region": "bottom",
+        "image_sha256": "229ce6f350c5b6bd851bf91a0634f7f3c5869aa0f78a670899e560adc7890034"
+      },
+      {
+        "sheet": "Overview",
+        "page": 1,
+        "view": "initial",
+        "region": "bottom",
+        "image_sha256": "91873e9617bdd4825d2ed1e0dbe325d788c9f4d8c47647bd4bcad73b4bad4af7"
+      },
+      {
+        "sheet": "Context & Constraints",
+        "page": 2,
+        "view": "initial",
+        "region": "middle",
+        "image_sha256": "cd7cb4ed54df8d2921e77d4eac01b016ecce6cd8ee395b58309beb949a049c2a"
+      },
+      {
+        "sheet": "Context & Constraints",
+        "page": 2,
+        "view": "initial",
+        "region": "bottom",
+        "image_sha256": "35c8b1d5859ee8c073dc72ee23a15663f239940bb449023f99a089ee18ebc62f"
+      },
+      {
+        "sheet": "Sources",
+        "page": 10,
+        "view": "initial",
+        "region": "bottom",
+        "image_sha256": "999704dd580f85561679e20829c535eeadf1800194616f550b54a2010d94504f"
+      },
+      {
+        "sheet": "Claims",
+        "page": 11,
+        "view": "initial",
+        "region": "middle",
+        "image_sha256": "74888e7a43149ba455fe5c7a9d90c25cfa0b8392076d37e602b21290400b887b"
+      },
+      {
+        "sheet": "Evidence",
+        "page": 12,
+        "view": "initial",
+        "region": "middle",
+        "image_sha256": "0064b17b971296cc671c8fca50261fe68e1610ffa5e511be4ac24503244c60ff"
+      },
+      {
+        "sheet": "Citations",
+        "page": 13,
+        "view": "initial",
+        "region": "bottom",
+        "image_sha256": "377680b9c5dbad0a31e43721a4df360ae17bc064726184c5be42909a22613b44"
+      },
+      {
+        "sheet": "Elections",
+        "page": 4,
+        "view": "expanded",
+        "region_pdf_points": {
+          "x": 2920,
+          "top": 140,
+          "width": 1400,
+          "height": 800
+        },
+        "image_sha256": "6052e1313a16a0e66348b59e5a6917a7ab50ebdfec190817cc0e26aef3e4d86f"
+      },
+      {
+        "sheet": "Elections",
+        "page": 4,
+        "view": "expanded",
+        "region_pdf_points": {
+          "x": 4280,
+          "top": 140,
+          "width": 1450,
+          "height": 800
+        },
+        "image_sha256": "28b0960fbdc6516538454701d2dea3df64ae80aa941d3745ed6d4055760eb1be"
+      },
+      {
+        "sheet": "Offices & Party",
+        "page": 5,
+        "view": "expanded",
+        "region_pdf_points": {
+          "x": 1320,
+          "top": 650,
+          "width": 1350,
+          "height": 800
+        },
+        "image_sha256": "e5debc4422ba0a97c241ddc22b7b6eafd5ecc4c334b5de6301526eb4b519abe6"
+      },
+      {
+        "sheet": "Policy & Governance",
+        "page": 6,
+        "view": "expanded",
+        "region_pdf_points": {
+          "x": 1330,
+          "top": 140,
+          "width": 1400,
+          "height": 950
+        },
+        "image_sha256": "da52b5a1070ac334f8c28f92bbe49799a9b3b1b383a7952f2eed88a97157adce"
+      },
+      {
+        "sheet": "Controversies",
+        "page": 8,
+        "view": "expanded",
+        "region_pdf_points": {
+          "x": 1380,
+          "top": 140,
+          "width": 1400,
+          "height": 730
+        },
+        "image_sha256": "120df66c1a41197b93b0017b90483e332f76dd975d8bacc6fe8a135534ee449c"
+      },
+      {
+        "sheet": "Sources",
+        "page": 10,
+        "view": "expanded",
+        "region_pdf_points": {
+          "x": 1770,
+          "top": 140,
+          "width": 900,
+          "height": 800
+        },
+        "image_sha256": "b254825583a6b6a12d2f2e30e706b5259a68df140c115fb3d04e6e444513d130"
+      },
+      {
+        "sheet": "Context & Constraints",
+        "page": 2,
+        "view": "expanded",
+        "region_pdf_points": {
+          "x": 1400,
+          "top": 140,
+          "width": 1450,
+          "height": 800
+        },
+        "image_sha256": "554a1c59177a7196e7f5bd438dbeea0ee6e33c805f763becaa825c691da789c7"
+      }
+    ],
+    "format_fix": "Simplified integer number format to prevent duplicate minus signs in Numbers. Recalculated and rerendered corrected workbook.",
+    "render_comparison": "All 13 non-election top-region PNGs exactly match previously inspected renders; corrected Elections top and bottom were inspected separately.",
+    "findings": "No clipping within cells, unreadable headers or overlapping text found in inspected regions. Crops intentionally cut at image boundaries. Source URLs, Hindi title, review statuses, dates, percentages and negative margins are readable.",
+    "limitations": [
+      "Visual review samples documented regions; not every cell was inspected.",
+      "Excel and LibreOffice rendering were not tested.",
+      "Numbers automation returned no errors; interactive import-warning UI was not separately inspected."
+    ],
+    "qa_artifacts_local": "/private/tmp/joshi-research-qa/delivery"
+  }
+}

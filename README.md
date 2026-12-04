@@ -17,6 +17,7 @@ Source-backed Excel research workbooks on Indian political figures, covering the
 | M. Karunanidhi | [Karunanidhi political research](M_Karunanidhi_Political_Research.xlsx) | 14 September 2026 |
 | M. Venkaiah Naidu | [Venkaiah Naidu political research](M_Venkaiah_Naidu_Political_Research.xlsx) | 8 November 2026 |
 | Mamata Banerjee | [Banerjee political research](Mamata_Banerjee_Political_Research.xlsx) | 30 September 2026 |
+| Murli Manohar Joshi | [Joshi political research](Murli_Manohar_Joshi_Political_Research.xlsx) | 4 December 2026 |
 | N. Chandrababu Naidu | [Naidu political research](N_Chandrababu_Naidu_Political_Research.xlsx) | 28 October 2026 |
 | Narendra Modi | [Modi political research](Narendra_Modi_Political_Research.xlsx) | 24 September 2026 |
 | Nirmala Sitharaman | [Sitharaman political research](Nirmala_Sitharaman_Political_Research.xlsx) | 24 September 2026 |
@@ -32,12 +33,12 @@ Research dates indicate each workbook's stated cutoff or evidence-access date, n
 
 1. Download a workbook and open it in an application that supports `.xlsx` files, such as Microsoft Excel or LibreOffice Calc.
 2. Start with **Overview**, then use the detailed worksheets and table filters to explore a topic or career phase.
-3. Follow each record's source IDs to **Sources** for citations, links, and evidence limitations. Source IDs are local to each workbook. In the Vajpayee, Rahul Gandhi, Nirmala Sitharaman, Mamata Banerjee, Jyotiraditya Scindia, Sushma Swaraj, L. K. Advani, M. G. Ramachandran, J. Jayalalithaa, N. Chandrababu Naidu, Rajiv Gandhi, M. Venkaiah Naidu, Shashi Tharoor, Jairam Ramesh and KTR workbooks, **All citations** opens every cited source link and **Claims** shows which fields have passage evidence.
-4. Read claim types, procedural status, and qualification notes alongside the findings. In those fifteen workbooks, expand the **+** column group for supporting fields; the initial view prioritizes findings and review status.
+3. Follow each record's source IDs to **Sources** for citations, links, and evidence limitations. Source IDs are local to each workbook. In the Vajpayee, Rahul Gandhi, Nirmala Sitharaman, Mamata Banerjee, Jyotiraditya Scindia, Sushma Swaraj, L. K. Advani, M. G. Ramachandran, J. Jayalalithaa, N. Chandrababu Naidu, Rajiv Gandhi, M. Venkaiah Naidu, Shashi Tharoor, Jairam Ramesh, KTR and Murli Manohar Joshi workbooks, **All citations** opens every cited source link and **Claims** shows which fields have passage evidence.
+4. Read claim types, procedural status, and qualification notes alongside the findings. In those sixteen workbooks, expand the **+** column group for supporting fields; the initial view prioritizes findings and review status.
 
 ## Workbook structure
 
-All nineteen workbooks listed above contain these worksheets; column layouts and depth vary by subject.
+All twenty workbooks listed above contain these worksheets; column layouts and depth vary by subject.
 
 | Worksheet | Coverage |
 | --- | --- |
@@ -104,3 +105,5 @@ The [validation report](research/atal-bihari-vajpayee/validation.json) separates
 ## Repository scope
 
 This repository contains research workbooks, reproducible research records, a maintained workflow skill, and its validation tests. Machine-specific QA exports, Python caches and the original skill ZIP archive are excluded. The archive itself is left unchanged.
+
+Murli Manohar Joshi’s [research records](research/murli-manohar-joshi/research.json) and [retrieval register](research/murli-manohar-joshi/retrievals.json) cover five career phases, nine Lok Sabha contests, two Rajya Sabha entries and 55 sources. Of 316 registered fields, 304 have inspected-passage support or bounded synthesis; twelve context questions remain unreviewed. The research queue preserves ten open gaps and two resolved discrepancies. Official ministerial dates distinguish the separate Ocean Development charges, and election shares preserve valid-vote versus total-polled denominators. The 2020 Babri acquittal, commission attribution and 2022 standing dismissal are separate findings. All 20 formulas passed recalculation in Numbers Creator Studio; visual review covered all 14 sheets and 15 additional or expanded regions. The original workbook recalculates on opening; viewers that rely only on cached results may show blank formula cells. See the [validation report](research/murli-manohar-joshi/validation.json) for application and workbook checks.

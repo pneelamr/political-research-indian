@@ -1,0 +1,87 @@
+[
+  {
+    "source_id": "S005",
+    "download_name": "eci-1977.pdf",
+    "sha256": "062092409769f67f1f7b216654f05f72962cb28b218bb34f7862e5d28eee8aff",
+    "pages_inspected": [
+      410
+    ],
+    "excerpt_file": "S005-selected-pages.txt"
+  },
+  {
+    "source_id": "S006",
+    "download_name": "eci-1980.pdf",
+    "sha256": "0f4261853971b6dda919c84704c533cc3a1f6a6b41e573aff66a738b6af2f44d",
+    "pages_inspected": [
+      398
+    ],
+    "excerpt_file": "S006-selected-pages.txt"
+  },
+  {
+    "source_id": "S054",
+    "download_name": "eci-1984.pdf",
+    "sha256": "c9d18ff55b6ba38d99a30b8998f2786040a27ddf6aeed935676b6b121026222f",
+    "pages_inspected": [
+      382
+    ],
+    "excerpt_file": "S054-selected-pages.txt"
+  },
+  {
+    "source_id": "S007",
+    "download_name": "eci-1996.pdf",
+    "sha256": "0560eef711212c39949776c91069fb9b3ad8c583d34a248adcf6b4916596aafa",
+    "pages_inspected": [
+      467
+    ],
+    "excerpt_file": "S007-selected-pages.txt"
+  },
+  {
+    "source_id": "S008",
+    "download_name": "eci-1998.pdf",
+    "sha256": "1f7d1c50858b4571c0b324cd3f565cce026fbbaab4aa55b60d1b3fa7dda87392",
+    "pages_inspected": [
+      466
+    ],
+    "excerpt_file": "S008-selected-pages.txt"
+  },
+  {
+    "source_id": "S009",
+    "download_name": "eci-1999.pdf",
+    "sha256": "8dd8c025d7496fbee6fa99bb5c2ea376a7a403dff24df80b125b33478b2fd5c1",
+    "pages_inspected": [
+      1206,
+      1207
+    ],
+    "excerpt_file": "S009-selected-pages.txt"
+  },
+  {
+    "source_id": "S010",
+    "download_name": "eci-2004-detail.pdf",
+    "sha256": "62e99a3a663c6c908a64bb27a5e7c6a58d297b3b6d14aa0ae88a8e61a7c9e917",
+    "pages_inspected": [
+      322
+    ],
+    "excerpt_file": "S010-selected-pages.txt"
+  },
+  {
+    "source_id": "S011",
+    "download_name": "eci-2009.pdf",
+    "sha256": "77d9473271b6f5e953bc9344f4598ec9278c22cb22e9a8241758f4cf44c55faa",
+    "pages_inspected": [
+      276
+    ],
+    "excerpt_file": "S011-selected-pages.txt"
+  },
+  {
+    "source_id": "S021",
+    "download_name": "aruna-roy.pdf",
+    "sha256": "9e6f8339502a3627772b476882c1543be8317ebb097daa2df11412f894399b16",
+    "pages_inspected": [
+      3,
+      9,
+      10,
+      22
+    ],
+    "excerpt_file": "S021-selected-pages.txt"
+  }
+]
