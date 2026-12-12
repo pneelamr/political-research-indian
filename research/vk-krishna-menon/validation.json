@@ -1,0 +1,167 @@
+{
+  "subject": "V. K. Krishna Menon",
+  "file": "/Users/padmaneelamraju/My Drive/Political Research by ChatGPT/V_K_Krishna_Menon_Political_Research.xlsx",
+  "workbook_sha256": "19b1a8524a8cd71af51931234a9739b259a81e4f6137efda2017449b1550a8dc",
+  "checks": {
+    "structure": "PASS",
+    "provenance_integrity": "PASS",
+    "arithmetic": "PASS: expectations calculated independently in Python",
+    "application_recalculation": "PASS",
+    "visual_inspection": "PASS for sampled regions in Numbers. See qa_review.json.",
+    "passage_review": {
+      "Supported": 108,
+      "Partially supported": 10,
+      "Not reviewed": 7
+    },
+    "visible_record_ids": "PASS"
+  },
+  "evidence": {
+    "registered_fields": 125,
+    "status_counts": {
+      "Supported": 108,
+      "Partially supported": 10,
+      "Not reviewed": 7
+    },
+    "note": "These are review units, not a percentage of historical truth or complete atomic-claim coverage."
+  },
+  "sheets": {
+    "Overview": 17,
+    "Context & Constraints": 40,
+    "Career Timeline": 21,
+    "Elections": 8,
+    "Offices & Party": 12,
+    "Policy & Governance": 7,
+    "Ideas & Political Method": 4,
+    "Controversies": 6,
+    "Legacy & Assessments": 3,
+    "Sources": 33,
+    "Claims": 125,
+    "Evidence": 277,
+    "Citations": 268,
+    "Research Queue": 5
+  },
+  "hyperlinks_checked": 2273,
+  "formula_checks": [
+    {
+      "sheet": "Elections",
+      "cell": "P8",
+      "formula": "=L8-O8",
+      "expected": 47741,
+      "record_id": "E03",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Elections",
+      "cell": "P9",
+      "formula": "=L9-O9",
+      "expected": 145358,
+      "record_id": "E04",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Elections",
+      "cell": "P10",
+      "formula": "=L10-O10",
+      "expected": -13169,
+      "record_id": "E05",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Elections",
+      "cell": "P12",
+      "formula": "=L12-O12",
+      "expected": 106767,
+      "record_id": "E07",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Elections",
+      "cell": "P13",
+      "formula": "=L13-O13",
+      "expected": 24127,
+      "record_id": "E08",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Overview",
+      "cell": "C15",
+      "formula": "=COUNTIF(Claims!D6:D130,\"Supported\")",
+      "expected": 108,
+      "record_id": "QA01",
+      "column": "Finding / value"
+    },
+    {
+      "sheet": "Overview",
+      "cell": "C16",
+      "formula": "=COUNTA(Claims!A6:A130)",
+      "expected": 125,
+      "record_id": "QA02",
+      "column": "Finding / value"
+    }
+  ],
+  "limitations": [
+    "External URL destinations match the source register. Availability can change.",
+    "Formulas recalculate on opening.",
+    "A citation can support one part of a compound finding. Evidence is considered jointly."
+  ],
+  "link_types": {
+    "internal": 1695,
+    "external": 578
+  },
+  "sources": 33,
+  "open_questions": 5,
+  "application": {
+    "engine": "Numbers Creator Studio",
+    "export_sha256": "5ed89d952a134483dc9c84f27c8b844af2f7f6497aa10b4db6abe1baf434e768",
+    "results": [
+      {
+        "record_id": "E03",
+        "sheet": "Elections",
+        "cell": "P8",
+        "engine_value": 47741
+      },
+      {
+        "record_id": "E04",
+        "sheet": "Elections",
+        "cell": "P9",
+        "engine_value": 145358
+      },
+      {
+        "record_id": "E05",
+        "sheet": "Elections",
+        "cell": "P10",
+        "engine_value": -13169
+      },
+      {
+        "record_id": "E07",
+        "sheet": "Elections",
+        "cell": "P12",
+        "engine_value": 106767
+      },
+      {
+        "record_id": "E08",
+        "sheet": "Elections",
+        "cell": "P13",
+        "engine_value": 24127
+      },
+      {
+        "record_id": "QA01",
+        "sheet": "Overview",
+        "cell": "C15",
+        "engine_value": 108
+      },
+      {
+        "record_id": "QA02",
+        "sheet": "Overview",
+        "cell": "C16",
+        "engine_value": 125
+      }
+    ]
+  },
+  "visual_review": {
+    "workbook_sha256": "19b1a8524a8cd71af51931234a9739b259a81e4f6137efda2017449b1550a8dc",
+    "regions": 21,
+    "engine": "Numbers Creator Studio",
+    "record": "qa_review.json"
+  }
+}

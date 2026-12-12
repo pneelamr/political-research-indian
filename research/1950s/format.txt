@@ -1,0 +1,15 @@
+One UTF-8 pipe-delimited file per subject in research/1950s/<slug>.txt. No embedded pipe characters. Empty lines and # comments allowed. Field first letters below are literal. All source numbers numeric local IDs (1,2 etc). Comma separate multiple IDs. Each S line describes inspected text with specific locator(s) and short paraphrase(s) covering what is used. Split by passage if needed. F lines for failed retrievals when relevant.
+M|Display Name|phase 1 dates and short title|phase 2 dates and short title|phase 3 dates and short title
+S|1|Title|Publisher or author|Class and limitations incl date if known|URL|Locator|Paraphrase
+F|url or query|issue
+Most data rows take SIX fields as follows (literal codes V Overview, T Timeline, O Offices & Party, P Policy & Governance, I Ideas & Political Method, C Controversies, L Legacy). Phase is 1,2,3 or 0 cross-career. Period or year belongs in label or finding. Use literal f fact, p attributed position, a analysis, u uncertainty, g evidence gap. Append ? to type e.g. f? if partial evidence only, e.g. search snippet, and indicate in source limitations. Only use f,p,a without ? if you reviewed supporting passage(s). For a and g references identify basis. Sources may collectively support a statement. Include counter-views and status in C. V should cover identity and dates, background, 1950s focus, synthesis, limitations, include gender and era where material.
+V|0|Identity|Full name, dates etc.|f|1,2
+T|1|1922 · Early work|...|f|1
+O|2|Role · period|...|f|1
+Election rows have 13 fields, leave numbers empty when unavailable. House / route ends with ' / direct' or ' / by-election' for direct contests only. Vote share in percent units e.g. 34.2. Record relevant labels in finding. Do not conflate assembly choices with general election wins.
+E|2|1952|Lok Sabha / direct|Constituency|Won|Finding including party and context.|f|1,2|1234|34.2|Opponent name|999
+X era context rows ONE PER PHASE in order for 10 items (party system, institutions, electoral environment, economy, international, media, organization, social environment, state/geography, evidence limits). G gender rows TEN total in checklist order (entry, milestones, networks, portfolio allocation, media, threats, policy & organizations, use of identity, representation/effects, assessment over time). Each item as type:source numbers:text  e.g. a:1,2:Brief finding.  g:1:The account does not establish ...  Give meaningful specific observations with known limits. No bare omissions.
+X|1|a:1:...|f:2:...|g:1:...|a:2:...|a:1:...|a:1:...|a:1:...|a:1:...|a:1:...|a:1:...
+G|0|a:1:...|f:2:...|g:1:...|a:2:...|a:1:...|a:1:...|a:1:...|a:1:...|a:1:...|a:1:...
+Q|Topic|Unresolved gap|Concrete next step
+Target 3 useful phases, 7+ V, 8+ T, 4+ O, relevant E, 4+ P, 3+ I, 2+ C, 2+ L, 2+ Q. Prioritize quality over counts, factual support and informative contested issues. No colons in prose or semicolons. No need to build xlsx yourself. All referenced sources should be inspected with web.run. Never invent access, mark snippets and uncertainties.

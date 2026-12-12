@@ -1,0 +1,111 @@
+{
+  "subject": "Aruna Asaf Ali",
+  "file": "/Users/padmaneelamraju/My Drive/Political Research by ChatGPT/Aruna_Asaf_Ali_Political_Research.xlsx",
+  "workbook_sha256": "38f203391ef45cb6f5900f8167b66e95f4c245bfeb8350bcb73901d3118a06a9",
+  "checks": {
+    "structure": "PASS",
+    "provenance_integrity": "PASS",
+    "arithmetic": "PASS: expectations calculated independently in Python",
+    "application_recalculation": "PASS",
+    "visual_inspection": "PASS for sampled regions in Numbers. See qa_review.json.",
+    "passage_review": {
+      "Supported": 80,
+      "Partially supported": 7,
+      "Not reviewed": 4
+    },
+    "visible_record_ids": "PASS"
+  },
+  "evidence": {
+    "registered_fields": 91,
+    "status_counts": {
+      "Supported": 80,
+      "Partially supported": 7,
+      "Not reviewed": 4
+    },
+    "note": "These are review units, not a percentage of historical truth or complete atomic-claim coverage."
+  },
+  "sheets": {
+    "Overview": 16,
+    "Context & Constraints": 40,
+    "Career Timeline": 14,
+    "Elections": 3,
+    "Offices & Party": 6,
+    "Policy & Governance": 6,
+    "Ideas & Political Method": 4,
+    "Controversies": 5,
+    "Legacy & Assessments": 3,
+    "Sources": 19,
+    "Claims": 91,
+    "Evidence": 174,
+    "Citations": 172,
+    "Research Queue": 4
+  },
+  "hyperlinks_checked": 1522,
+  "formula_checks": [
+    {
+      "sheet": "Elections",
+      "cell": "P7",
+      "formula": "=L7-O7",
+      "expected": 28,
+      "record_id": "E02",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Overview",
+      "cell": "C14",
+      "formula": "=COUNTIF(Claims!D6:D96,\"Supported\")",
+      "expected": 80,
+      "record_id": "QA01",
+      "column": "Finding / value"
+    },
+    {
+      "sheet": "Overview",
+      "cell": "C15",
+      "formula": "=COUNTA(Claims!A6:A96)",
+      "expected": 91,
+      "record_id": "QA02",
+      "column": "Finding / value"
+    }
+  ],
+  "limitations": [
+    "External URL destinations match the source register. Availability can change.",
+    "Formulas recalculate on opening.",
+    "A citation can support one part of a compound finding. Evidence is considered jointly."
+  ],
+  "link_types": {
+    "internal": 1157,
+    "external": 365
+  },
+  "sources": 19,
+  "open_questions": 4,
+  "application": {
+    "engine": "Numbers Creator Studio",
+    "export_sha256": "dc47da147d0b97865ae2669f51cfa3dabe3193fdca0a67edab7249af4a94e1f8",
+    "results": [
+      {
+        "record_id": "E02",
+        "sheet": "Elections",
+        "cell": "P7",
+        "engine_value": 28
+      },
+      {
+        "record_id": "QA01",
+        "sheet": "Overview",
+        "cell": "C14",
+        "engine_value": 80
+      },
+      {
+        "record_id": "QA02",
+        "sheet": "Overview",
+        "cell": "C15",
+        "engine_value": 91
+      }
+    ]
+  },
+  "visual_review": {
+    "workbook_sha256": "38f203391ef45cb6f5900f8167b66e95f4c245bfeb8350bcb73901d3118a06a9",
+    "regions": 21,
+    "engine": "Numbers Creator Studio",
+    "record": "qa_review.json"
+  }
+}

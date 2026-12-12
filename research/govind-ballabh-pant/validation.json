@@ -1,0 +1,109 @@
+{
+  "subject": "Govind Ballabh Pant",
+  "file": "/Users/padmaneelamraju/My Drive/Political Research by ChatGPT/Govind_Ballabh_Pant_Political_Research.xlsx",
+  "workbook_sha256": "9c253aa53d9233a96e6e65434d007b21e0847c592b33facae7605fec5ea7f890",
+  "checks": {
+    "structure": "PASS",
+    "provenance_integrity": "PASS",
+    "arithmetic": "PASS: expectations calculated independently in Python",
+    "application_recalculation": "PASS",
+    "visual_inspection": "PASS for sampled regions in Numbers. See qa_review.json.",
+    "passage_review": {
+      "Supported": 89,
+      "Not reviewed": 10
+    },
+    "visible_record_ids": "PASS"
+  },
+  "evidence": {
+    "registered_fields": 99,
+    "status_counts": {
+      "Supported": 89,
+      "Not reviewed": 10
+    },
+    "note": "These are review units, not a percentage of historical truth or complete atomic-claim coverage."
+  },
+  "sheets": {
+    "Overview": 16,
+    "Context & Constraints": 40,
+    "Career Timeline": 15,
+    "Elections": 8,
+    "Offices & Party": 11,
+    "Policy & Governance": 6,
+    "Ideas & Political Method": 3,
+    "Controversies": 3,
+    "Legacy & Assessments": 3,
+    "Sources": 19,
+    "Claims": 99,
+    "Evidence": 168,
+    "Citations": 166,
+    "Research Queue": 3
+  },
+  "hyperlinks_checked": 1526,
+  "formula_checks": [
+    {
+      "sheet": "Elections",
+      "cell": "P11",
+      "formula": "=L11-O11",
+      "expected": 8706,
+      "record_id": "E06",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Overview",
+      "cell": "C14",
+      "formula": "=COUNTIF(Claims!D6:D104,\"Supported\")",
+      "expected": 89,
+      "record_id": "QA01",
+      "column": "Finding / value"
+    },
+    {
+      "sheet": "Overview",
+      "cell": "C15",
+      "formula": "=COUNTA(Claims!A6:A104)",
+      "expected": 99,
+      "record_id": "QA02",
+      "column": "Finding / value"
+    }
+  ],
+  "limitations": [
+    "External URL destinations match the source register. Availability can change.",
+    "Formulas recalculate on opening.",
+    "A citation can support one part of a compound finding. Evidence is considered jointly."
+  ],
+  "link_types": {
+    "internal": 1173,
+    "external": 353
+  },
+  "sources": 19,
+  "open_questions": 3,
+  "application": {
+    "engine": "Numbers Creator Studio",
+    "export_sha256": "45e32f75a216a9c89090fe8c9b86bf85a8673972427d763437fdf5d2951bd68c",
+    "results": [
+      {
+        "record_id": "E06",
+        "sheet": "Elections",
+        "cell": "P11",
+        "engine_value": 8706
+      },
+      {
+        "record_id": "QA01",
+        "sheet": "Overview",
+        "cell": "C14",
+        "engine_value": 89
+      },
+      {
+        "record_id": "QA02",
+        "sheet": "Overview",
+        "cell": "C15",
+        "engine_value": 99
+      }
+    ]
+  },
+  "visual_review": {
+    "workbook_sha256": "9c253aa53d9233a96e6e65434d007b21e0847c592b33facae7605fec5ea7f890",
+    "regions": 21,
+    "engine": "Numbers Creator Studio",
+    "record": "qa_review.json"
+  }
+}

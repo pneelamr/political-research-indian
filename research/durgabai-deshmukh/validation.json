@@ -1,0 +1,95 @@
+{
+  "subject": "Durgabai Deshmukh",
+  "file": "/Users/padmaneelamraju/My Drive/Political Research by ChatGPT/Durgabai_Deshmukh_Political_Research.xlsx",
+  "workbook_sha256": "35ad87bb67dd610046d582aded362b3f610694de0a945b1c0b3a3ac92557b817",
+  "checks": {
+    "structure": "PASS",
+    "provenance_integrity": "PASS",
+    "arithmetic": "PASS: expectations calculated independently in Python",
+    "application_recalculation": "PASS",
+    "visual_inspection": "PASS for sampled regions in Numbers. See qa_review.json.",
+    "passage_review": {
+      "Supported": 88,
+      "Not reviewed": 3
+    },
+    "visible_record_ids": "PASS"
+  },
+  "evidence": {
+    "registered_fields": 91,
+    "status_counts": {
+      "Supported": 88,
+      "Not reviewed": 3
+    },
+    "note": "These are review units, not a percentage of historical truth or complete atomic-claim coverage."
+  },
+  "sheets": {
+    "Overview": 16,
+    "Context & Constraints": 40,
+    "Career Timeline": 15,
+    "Elections": 2,
+    "Offices & Party": 6,
+    "Policy & Governance": 7,
+    "Ideas & Political Method": 4,
+    "Controversies": 4,
+    "Legacy & Assessments": 3,
+    "Sources": 14,
+    "Claims": 91,
+    "Evidence": 148,
+    "Citations": 145,
+    "Research Queue": 3
+  },
+  "hyperlinks_checked": 1358,
+  "formula_checks": [
+    {
+      "sheet": "Overview",
+      "cell": "C14",
+      "formula": "=COUNTIF(Claims!D6:D96,\"Supported\")",
+      "expected": 88,
+      "record_id": "QA01",
+      "column": "Finding / value"
+    },
+    {
+      "sheet": "Overview",
+      "cell": "C15",
+      "formula": "=COUNTA(Claims!A6:A96)",
+      "expected": 91,
+      "record_id": "QA02",
+      "column": "Finding / value"
+    }
+  ],
+  "limitations": [
+    "External URL destinations match the source register. Availability can change.",
+    "Formulas recalculate on opening.",
+    "A citation can support one part of a compound finding. Evidence is considered jointly."
+  ],
+  "link_types": {
+    "internal": 1051,
+    "external": 307
+  },
+  "sources": 14,
+  "open_questions": 3,
+  "application": {
+    "engine": "Numbers Creator Studio",
+    "export_sha256": "c35b19f135b6858174853fd95b0be772d1d2ededf776462803f7aeb9276b7359",
+    "results": [
+      {
+        "record_id": "QA01",
+        "sheet": "Overview",
+        "cell": "C14",
+        "engine_value": 88
+      },
+      {
+        "record_id": "QA02",
+        "sheet": "Overview",
+        "cell": "C15",
+        "engine_value": 91
+      }
+    ]
+  },
+  "visual_review": {
+    "workbook_sha256": "35ad87bb67dd610046d582aded362b3f610694de0a945b1c0b3a3ac92557b817",
+    "regions": 21,
+    "engine": "Numbers Creator Studio",
+    "record": "qa_review.json"
+  }
+}

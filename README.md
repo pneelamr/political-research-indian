@@ -4,6 +4,59 @@ Source-backed Excel research workbooks on Indian political figures, covering the
 
 ## Workbooks
 
+### Indian politics in the 1950s
+
+These thirty profiles follow each figure’s full career, with a focus on the 1950s. The research date is 12 December 2026. Open **Overview** for the main findings and **Research Queue** for unresolved questions.
+
+#### Batch 1
+
+| Workbook | A starting point for the 1950s | Source entries | Checks |
+| --- | --- | ---: | --- |
+| [Jawaharlal Nehru](Jawaharlal_Nehru_Political_Research.xlsx) | How the government divided the Hindu Code Bill into separate measures | 16 | [Validation](research/jawaharlal-nehru/validation.json) |
+| [Rajendra Prasad](Rajendra_Prasad_Political_Research.xlsx) | The transition from the Constituent Assembly to presidential elections | 20 | [Validation](research/rajendra-prasad/validation.json) |
+| [B. R. Ambedkar](B_R_Ambedkar_Political_Research.xlsx) | Law reform, resignation and the move to the Rajya Sabha | 17 | [Validation](research/br-ambedkar/validation.json) |
+| [C. Rajagopalachari](C_Rajagopalachari_Political_Research.xlsx) | The Madras education dispute and the formation of Swatantra | 15 | [Validation](research/c-rajagopalachari/validation.json) |
+| [Syama Prasad Mookerjee](Syama_Prasad_Mookerjee_Political_Research.xlsx) | Cabinet resignation and the formation of the Bharatiya Jana Sangh | 19 | [Validation](research/syama-prasad-mookerjee/validation.json) |
+| [K. Kamaraj](K_Kamaraj_Political_Research.xlsx) | Leadership in Madras and the expansion of school meals | 16 | [Validation](research/k-kamaraj/validation.json) |
+| [E. M. S. Namboodiripad](E_M_S_Namboodiripad_Political_Research.xlsx) | Kerala’s elected Communist government and its dismissal | 19 | [Validation](research/ems-namboodiripad/validation.json) |
+| [Jayaprakash Narayan](Jayaprakash_Narayan_Political_Research.xlsx) | Socialist organizing, Bhoodan and the move away from party competition | 29 | [Validation](research/jayaprakash-narayan/validation.json) |
+| [Rajkumari Amrit Kaur](Rajkumari_Amrit_Kaur_Political_Research.xlsx) | How Parliament, donors and medical administrators shaped AIIMS | 10 | [Validation](research/rajkumari-amrit-kaur/validation.json) |
+| [Vijaya Lakshmi Pandit](Vijaya_Lakshmi_Pandit_Political_Research.xlsx) | India’s food aid negotiations and the 1953 UN General Assembly presidency | 17 | [Validation](research/vijaya-lakshmi-pandit/validation.json) |
+
+#### Batch 2
+
+| Workbook | A starting point for the 1950s | Source entries | Checks |
+| --- | --- | ---: | --- |
+| [Maulana Abul Kalam Azad](Maulana_Abul_Kalam_Azad_Political_Research.xlsx) | The opening of IIT Kharagpur and the early University Grants Commission | 15 | [Validation](research/abul-kalam-azad/validation.json) |
+| [Govind Ballabh Pant](Govind_Ballabh_Pant_Political_Research.xlsx) | Land reform in Uttar Pradesh and the move to the Union Home Ministry | 19 | [Validation](research/govind-ballabh-pant/validation.json) |
+| [Lal Bahadur Shastri](Lal_Bahadur_Shastri_Political_Research.xlsx) | Railway safety, ministerial responsibility and the 1956 resignation | 25 | [Validation](research/lal-bahadur-shastri/validation.json) |
+| [Jagjivan Ram](Jagjivan_Ram_Political_Research.xlsx) | Village post offices, airline nationalisation and railway employee welfare | 21 | [Validation](research/jagjivan-ram/validation.json) |
+| [Ram Manohar Lohia](Ram_Manohar_Lohia_Political_Research.xlsx) | The socialist split and opposition to irrigation charges | 20 | [Validation](research/ram-manohar-lohia/validation.json) |
+| [Sheikh Mohammad Abdullah](Sheikh_Mohammad_Abdullah_Political_Research.xlsx) | Land reform in Jammu and Kashmir and the 1953 dismissal | 23 | [Validation](research/sheikh-mohammad-abdullah/validation.json) |
+| [C. N. Annadurai](C_N_Annadurai_Political_Research.xlsx) | The DMK’s decision to contest elections and its 1957 Assembly breakthrough | 15 | [Validation](research/cn-annadurai/validation.json) |
+| [Jaipal Singh Munda](Jaipal_Singh_Munda_Political_Research.xlsx) | The Jharkhand Party’s Bihar election results and campaign for statehood | 16 | [Validation](research/jaipal-singh-munda/validation.json) |
+| [Sucheta Kripalani](Sucheta_Kripalani_Political_Research.xlsx) | How she won New Delhi for two different parties in successive elections | 20 | [Validation](research/sucheta-kripalani/validation.json) |
+| [Durgabai Deshmukh](Durgabai_Deshmukh_Political_Research.xlsx) | The Central Social Welfare Board and the 1959 evaluation dispute | 14 | [Validation](research/durgabai-deshmukh/validation.json) |
+
+#### Batch 3
+
+| Workbook | A starting point for the 1950s | Source entries | Checks |
+| --- | --- | ---: | --- |
+| [Sarvepalli Radhakrishnan](Sarvepalli_Radhakrishnan_Political_Research.xlsx) | The first sitting of the Rajya Sabha and the two uncontested vice-presidential elections | 23 | [Validation](research/sarvepalli-radhakrishnan/validation.json) |
+| [Morarji Desai](Morarji_Desai_Political_Research.xlsx) | The 1952 recount in Bombay and the move to Union Finance in 1958 | 38 | [Validation](research/morarji-desai/validation.json) |
+| [V. K. Krishna Menon](V_K_Krishna_Menon_Political_Research.xlsx) | Negotiating over Korea and Suez and presenting India’s case on Kashmir | 33 | [Validation](research/vk-krishna-menon/validation.json) |
+| [Indira Gandhi](Indira_Gandhi_Political_Research.xlsx) | The 1959 Congress presidency and the dismissal of Kerala’s government | 29 | [Validation](research/indira-gandhi/validation.json) |
+| [J. B. Kripalani](J_B_Kripalani_Political_Research.xlsx) | The break with Congress and the path back to Parliament through Bihar | 22 | [Validation](research/jb-kripalani/validation.json) |
+| [Aruna Asaf Ali](Aruna_Asaf_Ali_Political_Research.xlsx) | How Delhi chose its first mayor and handled the 1958 rains | 19 | [Validation](research/aruna-asaf-ali/validation.json) |
+| [Bidhan Chandra Roy](Bidhan_Chandra_Roy_Political_Research.xlsx) | The proposed union with Bihar and the 1959 food protests in West Bengal | 15 | [Validation](research/bidhan-chandra-roy/validation.json) |
+| [Tanguturi Prakasam](Tanguturi_Prakasam_Political_Research.xlsx) | The formation of Andhra State and the 1954 vote that ended his ministry | 13 | [Validation](research/tanguturi-prakasam/validation.json) |
+| [Bishnuram Medhi](Bishnuram_Medhi_Political_Research.xlsx) | Assam’s campaign for a refinery and debates over frontier administration | 19 | [Validation](research/bishnuram-medhi/validation.json) |
+| [Ajoy Ghosh](Ajoy_Ghosh_Political_Research.xlsx) | The CPI’s turn to elections and its experience in Kerala | 24 | [Validation](research/ajoy-ghosh/validation.json) |
+
+The **Elections** sheet identifies who voted and which office was at stake. Expand the grouped columns for vote totals, percentages and the named comparator. Blank values indicate missing or inapplicable figures. **All citations** links each finding to its references. **Claims** distinguishes supported findings, partial support and evidence gaps. Source counts are local to each workbook, so a return used in two profiles appears in both counts.
+
+### Other profiles
+
 | Figure | Workbook | Research date |
 | --- | --- | --- |
 | Atal Bihari Vajpayee | [Vajpayee political research](Atal_Bihari_Vajpayee_Political_Research.xlsx) | 24 September 2026 |
@@ -38,7 +91,7 @@ Research dates indicate each workbook's stated cutoff or evidence-access date, n
 
 ## Workbook structure
 
-All twenty workbooks listed above contain these worksheets; column layouts and depth vary by subject.
+All workbooks listed above contain these worksheets. The columns and depth of coverage vary by subject.
 
 | Worksheet | Coverage |
 | --- | --- |
@@ -64,6 +117,8 @@ These are research snapshots, not exhaustive biographies or live datasets. Cover
 The revised Vajpayee workbook adds **Claims**, **Evidence**, **Citations**, and **Research Queue**. Its 823 field-level assertions include 18 with newly recorded passage checks; the remaining 805 retain their earlier citations but are marked **Not reviewed** under the new evidence register. This describes documented review coverage, not the number of true or false historical claims. Compound fields require all their propositions to be checked before support is recorded. Methodology rows no longer cite the entire source list.
 
 ## Rebuilding and checking
+
+For the 1950s series, [build.py](research/1950s/build.py) reads the reviewed notes in the same directory and regenerates each figure’s research records and workbook. Use `python research/1950s/build.py --batch2` for the second batch or `python research/1950s/build.py --batch3` for the third. Omit the flag for all thirty or use one or more figure directory names to select individual profiles. Rebuilding resets the application and layout checks. The validation files linked above record formula recalculation on disposable copies in Numbers Creator Studio. The adjacent `qa_review.json` files identify the rendered regions inspected and the limits of those checks.
 
 The Vajpayee research is preserved in [research.json](research/atal-bihari-vajpayee/research.json), with inspected passages and unsuccessful retrievals in [retrievals.json](research/atal-bihari-vajpayee/retrievals.json). Rahul Gandhi's [research records](research/rahul-gandhi/research.json) and [retrieval register](research/rahul-gandhi/retrievals.json) use the same format: 210 registered fields, 201 supported passage checks or bounded syntheses, and nine unreviewed context gaps. These are review units, not a completeness or truth score. The reusable [research skill](workflow/indian-political-figure-research/SKILL.md) includes the builder and [pipeline instructions](workflow/indian-political-figure-research/references/pipeline.md). The remaining four workbooks have not been migrated.
 

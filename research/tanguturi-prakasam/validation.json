@@ -1,0 +1,97 @@
+{
+  "subject": "Tanguturi Prakasam",
+  "file": "/Users/padmaneelamraju/My Drive/Political Research by ChatGPT/Tanguturi_Prakasam_Political_Research.xlsx",
+  "workbook_sha256": "3a72d1cf20ca69e03efa0a560cfc96815f1371fb3d378a263a762aaea5217028",
+  "checks": {
+    "structure": "PASS",
+    "provenance_integrity": "PASS",
+    "arithmetic": "PASS: expectations calculated independently in Python",
+    "application_recalculation": "PASS",
+    "visual_inspection": "PASS for sampled regions in Numbers. See qa_review.json.",
+    "passage_review": {
+      "Supported": 87,
+      "Partially supported": 1,
+      "Not reviewed": 6
+    },
+    "visible_record_ids": "PASS"
+  },
+  "evidence": {
+    "registered_fields": 94,
+    "status_counts": {
+      "Supported": 87,
+      "Partially supported": 1,
+      "Not reviewed": 6
+    },
+    "note": "These are review units, not a percentage of historical truth or complete atomic-claim coverage."
+  },
+  "sheets": {
+    "Overview": 16,
+    "Context & Constraints": 40,
+    "Career Timeline": 14,
+    "Elections": 8,
+    "Offices & Party": 5,
+    "Policy & Governance": 6,
+    "Ideas & Political Method": 4,
+    "Controversies": 4,
+    "Legacy & Assessments": 3,
+    "Sources": 13,
+    "Claims": 94,
+    "Evidence": 144,
+    "Citations": 142,
+    "Research Queue": 3
+  },
+  "hyperlinks_checked": 1351,
+  "formula_checks": [
+    {
+      "sheet": "Overview",
+      "cell": "C14",
+      "formula": "=COUNTIF(Claims!D6:D99,\"Supported\")",
+      "expected": 87,
+      "record_id": "QA01",
+      "column": "Finding / value"
+    },
+    {
+      "sheet": "Overview",
+      "cell": "C15",
+      "formula": "=COUNTA(Claims!A6:A99)",
+      "expected": 94,
+      "record_id": "QA02",
+      "column": "Finding / value"
+    }
+  ],
+  "limitations": [
+    "External URL destinations match the source register. Availability can change.",
+    "Formulas recalculate on opening.",
+    "A citation can support one part of a compound finding. Evidence is considered jointly."
+  ],
+  "link_types": {
+    "internal": 1052,
+    "external": 299
+  },
+  "sources": 13,
+  "open_questions": 3,
+  "application": {
+    "engine": "Numbers Creator Studio",
+    "export_sha256": "6cd058dc2af1e20eaaf4dbc9978f751d08c43fdcbc5ae706bafe80b4f0a71ac6",
+    "results": [
+      {
+        "record_id": "QA01",
+        "sheet": "Overview",
+        "cell": "C14",
+        "engine_value": 87
+      },
+      {
+        "record_id": "QA02",
+        "sheet": "Overview",
+        "cell": "C15",
+        "engine_value": 94
+      }
+    ]
+  },
+  "visual_review": {
+    "workbook_sha256": "3a72d1cf20ca69e03efa0a560cfc96815f1371fb3d378a263a762aaea5217028",
+    "regions": 21,
+    "engine": "Numbers Creator Studio",
+    "record": "qa_review.json"
+  }
+}

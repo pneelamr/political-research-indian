@@ -1,0 +1,95 @@
+{
+  "subject": "Rajkumari Amrit Kaur",
+  "file": "/Users/padmaneelamraju/My Drive/Political Research by ChatGPT/Rajkumari_Amrit_Kaur_Political_Research.xlsx",
+  "workbook_sha256": "344411e526442f075da1cb806da534102cbb4695e71ecf1a950f17e20fa2434f",
+  "checks": {
+    "structure": "PASS",
+    "provenance_integrity": "PASS",
+    "arithmetic": "PASS: expectations calculated independently in Python",
+    "application_recalculation": "PASS",
+    "visual_inspection": "PASS for sampled regions in Numbers. See qa_review.json.",
+    "passage_review": {
+      "Supported": 95,
+      "Not reviewed": 3
+    },
+    "visible_record_ids": "PASS"
+  },
+  "evidence": {
+    "registered_fields": 98,
+    "status_counts": {
+      "Supported": 95,
+      "Not reviewed": 3
+    },
+    "note": "These are review units, not a percentage of historical truth or complete atomic-claim coverage."
+  },
+  "sheets": {
+    "Overview": 16,
+    "Context & Constraints": 40,
+    "Career Timeline": 16,
+    "Elections": 4,
+    "Offices & Party": 10,
+    "Policy & Governance": 8,
+    "Ideas & Political Method": 4,
+    "Controversies": 3,
+    "Legacy & Assessments": 3,
+    "Sources": 10,
+    "Claims": 98,
+    "Evidence": 154,
+    "Citations": 149,
+    "Research Queue": 3
+  },
+  "hyperlinks_checked": 1419,
+  "formula_checks": [
+    {
+      "sheet": "Overview",
+      "cell": "C14",
+      "formula": "=COUNTIF(Claims!D6:D103,\"Supported\")",
+      "expected": 95,
+      "record_id": "QA01",
+      "column": "Finding / value"
+    },
+    {
+      "sheet": "Overview",
+      "cell": "C15",
+      "formula": "=COUNTA(Claims!A6:A103)",
+      "expected": 98,
+      "record_id": "QA02",
+      "column": "Finding / value"
+    }
+  ],
+  "limitations": [
+    "External URL destinations match the source register. Availability can change.",
+    "Formulas recalculate on opening.",
+    "A citation can support one part of a compound finding. Evidence is considered jointly."
+  ],
+  "link_types": {
+    "internal": 1106,
+    "external": 313
+  },
+  "sources": 10,
+  "open_questions": 3,
+  "application": {
+    "engine": "Numbers Creator Studio",
+    "export_sha256": "003e291c61b8fd38490317b51c498a90ccf75dbbb82ae79eb5b9c43017d480bb",
+    "results": [
+      {
+        "record_id": "QA01",
+        "sheet": "Overview",
+        "cell": "C14",
+        "engine_value": 95
+      },
+      {
+        "record_id": "QA02",
+        "sheet": "Overview",
+        "cell": "C15",
+        "engine_value": 98
+      }
+    ]
+  },
+  "visual_review": {
+    "workbook_sha256": "344411e526442f075da1cb806da534102cbb4695e71ecf1a950f17e20fa2434f",
+    "regions": 21,
+    "engine": "Numbers Creator Studio",
+    "record": "qa_review.json"
+  }
+}
