@@ -1,12 +1,23 @@
 # Indian Political Research
 
-Source-backed Excel research workbooks on Indian political figures, covering their careers, elections, governance, political ideas, controversies, and legacy.
+Explore **51 Excel workbooks** on Indian political figures. Each profile follows a career through elections, public office, policy decisions, controversies and competing assessments of the figure’s legacy.
+
+[1950s series](#indian-politics-in-the-1950s) · [Other profiles](#other-profiles) · [How to use](#how-to-use) · [Evidence and limitations](#evidence-and-limitations) · [Rebuilding and checking](#rebuilding-and-checking)
 
 ## Workbooks
 
+The collection includes **30 profiles in the 1950s series** and **21 other profiles**. The 51 workbooks contain 1,640 source entries. A document cited in two profiles counts once in each.
+
 ### Indian politics in the 1950s
 
-These thirty profiles follow each figure’s full career, with a focus on the 1950s. The research date is 12 December 2026. Open **Overview** for the main findings and **Research Queue** for unresolved questions.
+These 30 profiles cover each figure’s full career, with a focus on the 1950s. The research date is 12 December 2026. Choose a name to open the workbook or select **Validation** for its checks.
+
+| Browse | First and last profiles | Workbooks | Source entries | Formulas checked |
+| --- | --- | ---: | ---: | ---: |
+| [Batch 1](#batch-1) | Jawaharlal Nehru to Vijaya Lakshmi Pandit | 10 | 178 | 37 |
+| [Batch 2](#batch-2) | Maulana Abul Kalam Azad to Durgabai Deshmukh | 10 | 188 | 46 |
+| [Batch 3](#batch-3) | Sarvepalli Radhakrishnan to Ajoy Ghosh | 10 | 235 | 52 |
+| **Total** | | **30** | **601** | **135** |
 
 #### Batch 1
 
@@ -53,45 +64,44 @@ These thirty profiles follow each figure’s full career, with a focus on the 19
 | [Bishnuram Medhi](Bishnuram_Medhi_Political_Research.xlsx) | Assam’s campaign for a refinery and debates over frontier administration | 19 | [Validation](research/bishnuram-medhi/validation.json) |
 | [Ajoy Ghosh](Ajoy_Ghosh_Political_Research.xlsx) | The CPI’s turn to elections and its experience in Kerala | 24 | [Validation](research/ajoy-ghosh/validation.json) |
 
-The **Elections** sheet identifies who voted and which office was at stake. Expand the grouped columns for vote totals, percentages and the named comparator. Blank values indicate missing or inapplicable figures. **All citations** links each finding to its references. **Claims** distinguishes supported findings, partial support and evidence gaps. Source counts are local to each workbook, so a return used in two profiles appears in both counts.
-
 ### Other profiles
 
-| Figure | Workbook | Research date |
-| --- | --- | --- |
-| Atal Bihari Vajpayee | [Vajpayee political research](Atal_Bihari_Vajpayee_Political_Research.xlsx) | 24 September 2026 |
-| Jairam Ramesh | [Ramesh political research](Jairam_Ramesh_Political_Research.xlsx) | 16 November 2026 |
-| Jyotiraditya Scindia | [Scindia political research](Jyotiraditya_Scindia_Political_Research.xlsx) | 4 October 2026 |
-| J. Jayalalithaa | [Jayalalithaa political research](J_Jayalalithaa_Political_Research.xlsx) | 26 October 2026 |
-| K. Chandrashekar Rao (KCR) | [KCR political research](KCR_Political_Research.xlsx) | 15 September 2026 |
-| K. T. Rama Rao (KTR) | [KTR political research](K_T_Rama_Rao_Political_Research.xlsx) | 16 November 2026 |
-| L. K. Advani | [Advani political research](L_K_Advani_Political_Research.xlsx) | 21 October 2026 |
-| M. G. Ramachandran (MGR) | [MGR political research](M_G_Ramachandran_Political_Research.xlsx) | 25 October 2026 |
-| M. Karunanidhi | [Karunanidhi political research](M_Karunanidhi_Political_Research.xlsx) | 14 September 2026 |
-| M. Venkaiah Naidu | [Venkaiah Naidu political research](M_Venkaiah_Naidu_Political_Research.xlsx) | 8 November 2026 |
-| Mamata Banerjee | [Banerjee political research](Mamata_Banerjee_Political_Research.xlsx) | 30 September 2026 |
-| Murli Manohar Joshi | [Joshi political research](Murli_Manohar_Joshi_Political_Research.xlsx) | 4 December 2026 |
-| N. Chandrababu Naidu | [Naidu political research](N_Chandrababu_Naidu_Political_Research.xlsx) | 28 October 2026 |
-| Narendra Modi | [Modi political research](Narendra_Modi_Political_Research.xlsx) | 24 September 2026 |
-| Nirmala Sitharaman | [Sitharaman political research](Nirmala_Sitharaman_Political_Research.xlsx) | 24 September 2026 |
-| Pinarayi Vijayan | [Vijayan political research](Pinarayi_Vijayan_Research.xlsx) | 15 September 2026 |
-| Rahul Gandhi | [Rahul Gandhi political research](Rahul_Gandhi_Political_Research.xlsx) | 24 September 2026 |
-| Rajiv Gandhi | [Rajiv Gandhi political research](Rajiv_Gandhi_Political_Research.xlsx) | 28 October 2026 |
-| Shashi Tharoor | [Tharoor political research](Shashi_Tharoor_Political_Research.xlsx) | 16 November 2026 |
-| Sushma Swaraj | [Swaraj political research](Sushma_Swaraj_Political_Research.xlsx) | 5 October 2026 |
+| Workbook | Research date | Source entries | Checks |
+| --- | --- | ---: | --- |
+| [Atal Bihari Vajpayee](Atal_Bihari_Vajpayee_Political_Research.xlsx) | 24 September 2026 | 83 | [Validation](research/atal-bihari-vajpayee/validation.json) |
+| [J. Jayalalithaa](J_Jayalalithaa_Political_Research.xlsx) | 26 October 2026 | 43 | [Validation](research/j-jayalalithaa/validation.json) |
+| [Jairam Ramesh](Jairam_Ramesh_Political_Research.xlsx) | 16 November 2026 | 51 | [Validation](research/jairam-ramesh/validation.json) |
+| [Jyotiraditya Scindia](Jyotiraditya_Scindia_Political_Research.xlsx) | 4 October 2026 | 45 | [Validation](research/jyotiraditya-scindia/validation.json) |
+| [K. Chandrashekar Rao (KCR)](KCR_Political_Research.xlsx) | 15 September 2026 | 47 | — |
+| [K. T. Rama Rao (KTR)](K_T_Rama_Rao_Political_Research.xlsx) | 16 November 2026 | 49 | [Validation](research/k-t-rama-rao/validation.json) |
+| [L. K. Advani](L_K_Advani_Political_Research.xlsx) | 21 October 2026 | 43 | [Validation](research/l-k-advani/validation.json) |
+| [M. G. Ramachandran (MGR)](M_G_Ramachandran_Political_Research.xlsx) | 25 October 2026 | 32 | [Validation](research/m-g-ramachandran/validation.json) |
+| [M. Karunanidhi](M_Karunanidhi_Political_Research.xlsx) | 14 September 2026 | 30 | — |
+| [M. Venkaiah Naidu](M_Venkaiah_Naidu_Political_Research.xlsx) | 8 November 2026 | 44 | [Validation](research/m-venkaiah-naidu/validation.json) |
+| [Mamata Banerjee](Mamata_Banerjee_Political_Research.xlsx) | 30 September 2026 | 56 | [Validation](research/mamata-banerjee/validation.json) |
+| [Murli Manohar Joshi](Murli_Manohar_Joshi_Political_Research.xlsx) | 4 December 2026 | 55 | [Validation](research/murli-manohar-joshi/validation.json) |
+| [N. Chandrababu Naidu](N_Chandrababu_Naidu_Political_Research.xlsx) | 28 October 2026 | 46 | [Validation](research/n-chandrababu-naidu/validation.json) |
+| [Narendra Modi](Narendra_Modi_Political_Research.xlsx) | 24 September 2026 | 97 | — |
+| [Nirmala Sitharaman](Nirmala_Sitharaman_Political_Research.xlsx) | 24 September 2026 | 45 | [Validation](research/nirmala-sitharaman/validation.json) |
+| [Pinarayi Vijayan](Pinarayi_Vijayan_Research.xlsx) | 15 September 2026 | 61 | — |
+| [Rahul Gandhi](Rahul_Gandhi_Political_Research.xlsx) | 24 September 2026 | 43 | [Validation](research/rahul-gandhi/validation.json) |
+| [Rajiv Gandhi](Rajiv_Gandhi_Political_Research.xlsx) | 28 October 2026 | 43 | [Validation](research/rajiv-gandhi/validation.json) |
+| [Shashi Tharoor](Shashi_Tharoor_Political_Research.xlsx) | 16 November 2026 | 44 | [Validation](research/shashi-tharoor/validation.json) |
+| [Sonia Gandhi](Sonia_Gandhi_Political_Research.xlsx) | 7 November 2026 | 35 | [Validation](research/sonia-gandhi/validation.json) |
+| [Sushma Swaraj](Sushma_Swaraj_Political_Research.xlsx) | 5 October 2026 | 47 | [Validation](research/sushma-swaraj/validation.json) |
 
-Research dates indicate each workbook's stated cutoff or evidence-access date, not the date of every underlying event or dataset. The Karunanidhi workbook's historical coverage runs through 7 August 2018.
+A dash marks the four 10-sheet workbooks without a separate validation report. Their counts come directly from the **Sources** sheet. Research dates show when evidence was checked or when coverage ends. M. Karunanidhi’s historical coverage ends on 7 August 2018.
 
 ## How to use
 
-1. Download a workbook and open it in an application that supports `.xlsx` files, such as Microsoft Excel or LibreOffice Calc.
-2. Start with **Overview**, then use the detailed worksheets and table filters to explore a topic or career phase.
-3. Follow each record's source IDs to **Sources** for citations, links, and evidence limitations. Source IDs are local to each workbook. In the Vajpayee, Rahul Gandhi, Nirmala Sitharaman, Mamata Banerjee, Jyotiraditya Scindia, Sushma Swaraj, L. K. Advani, M. G. Ramachandran, J. Jayalalithaa, N. Chandrababu Naidu, Rajiv Gandhi, M. Venkaiah Naidu, Shashi Tharoor, Jairam Ramesh, KTR and Murli Manohar Joshi workbooks, **All citations** opens every cited source link and **Claims** shows which fields have passage evidence.
-4. Read claim types, procedural status, and qualification notes alongside the findings. In those sixteen workbooks, expand the **+** column group for supporting fields; the initial view prioritizes findings and review status.
+1. Select a name and download the `.xlsx` file. Open it in a spreadsheet application and start with **Overview**.
+2. Use the filters to follow a topic or career phase. Where a **+** appears above a column group, expand it to see supporting details.
+3. On **Elections**, check the selection method and constituency before comparing totals. A figure may have stood in a direct election, faced an internal party ballot or led a party whose results are listed separately. Blank vote fields indicate unavailable or inapplicable figures.
+4. Follow a source ID to **Sources**. In the 14-sheet workbooks, **All citations** takes you to the first reference for a finding. Use **Open source** to visit each cited document. **Claims** shows its review status, **Evidence** identifies the passages checked and **Research Queue** lists unresolved questions.
 
 ## Workbook structure
 
-All workbooks listed above contain these worksheets. The columns and depth of coverage vary by subject.
+All 51 workbooks share these ten worksheets.
 
 | Worksheet | Coverage |
 | --- | --- |
@@ -106,21 +116,55 @@ All workbooks listed above contain these worksheets. The columns and depth of co
 | Legacy & Assessments | Attributed interpretations and competing assessments |
 | Sources | Citation register and source-quality notes |
 
+The 30 profiles in the 1950s series and 17 other profiles also include **Claims**, **Evidence**, **Citations** and **Research Queue**.
+
 ## Evidence and limitations
 
-The workbooks distinguish documented facts, attributed positions, analysis, and uncertainty. Official records, scholarship, journalism, and interested accounts serve different evidentiary roles; consult the source notes before treating a claim as independently established.
+The workbooks distinguish documented events, attributed views, analysis and uncertainty. Read the sources and qualifications together. For example, a minister may announce a programme, a department may implement it and a later study may measure its effects. Each step calls for different evidence.
 
-An allegation is not a conviction, a policy announcement is not an implemented outcome, and a change during a leader's tenure does not by itself establish personal causal responsibility.
+For a disputed finding, check the date, the authority responsible and the latest recorded decision. Source access and review coverage vary by profile. A field marked **Not reviewed** still needs a passage check. Review counts describe the work completed on registered fields and cannot measure historical accuracy.
 
-These are research snapshots, not exhaustive biographies or live datasets. Coverage gaps, conflicting records, and access limitations are noted within the workbooks. Verify time-sensitive claims against the cited records before relying on them, and distinguish publication dates from the periods the data describe.
-
-The revised Vajpayee workbook adds **Claims**, **Evidence**, **Citations**, and **Research Queue**. Its 823 field-level assertions include 18 with newly recorded passage checks; the remaining 805 retain their earlier citations but are marked **Not reviewed** under the new evidence register. This describes documented review coverage, not the number of true or false historical claims. Compound fields require all their propositions to be checked before support is recorded. Methodology rows no longer cite the entire source list.
+The 1950s series has **99 open research questions**. Examples include the ballot label in V. K. Krishna Menon’s 1969 Midnapore by-election and the official tally for J. B. Kripalani’s 1967 Guna by-election. Both workbooks flag provisional figures.
 
 ## Rebuilding and checking
 
-For the 1950s series, [build.py](research/1950s/build.py) reads the reviewed notes in the same directory and regenerates each figure’s research records and workbook. Use `python research/1950s/build.py --batch2` for the second batch or `python research/1950s/build.py --batch3` for the third. Omit the flag for all thirty or use one or more figure directory names to select individual profiles. Rebuilding resets the application and layout checks. The validation files linked above record formula recalculation on disposable copies in Numbers Creator Studio. The adjacent `qa_review.json` files identify the rendered regions inspected and the limits of those checks.
+The [research workflow](workflow/indian-political-figure-research/SKILL.md) and [pipeline guide](workflow/indian-political-figure-research/references/pipeline.md) describe how the records, sources and workbooks fit together. From the repository root, use Python 3.10 or later to install the dependencies and run the tests.
 
-The Vajpayee research is preserved in [research.json](research/atal-bihari-vajpayee/research.json), with inspected passages and unsuccessful retrievals in [retrievals.json](research/atal-bihari-vajpayee/retrievals.json). Rahul Gandhi's [research records](research/rahul-gandhi/research.json) and [retrieval register](research/rahul-gandhi/retrievals.json) use the same format: 210 registered fields, 201 supported passage checks or bounded syntheses, and nine unreviewed context gaps. These are review units, not a completeness or truth score. The reusable [research skill](workflow/indian-political-figure-research/SKILL.md) includes the builder and [pipeline instructions](workflow/indian-political-figure-research/references/pipeline.md). The remaining four workbooks have not been migrated.
+```sh
+python -m pip install -r requirements-research.txt
+python -m unittest discover -s tests -v
+```
+
+### Rebuild the 1950s series
+
+The [series builder](research/1950s/build.py) reads the [profile notes](research/1950s/) and writes each workbook and its research records. Rebuilding replaces the selected files and resets their application and visual checks. To validate the notes without rebuilding, run the first command.
+
+| Task | Command |
+| --- | --- |
+| Check the research records | `python research/1950s/build.py --check` |
+| Rebuild one profile | `python research/1950s/build.py indira-gandhi` |
+| Rebuild the second batch | `python research/1950s/build.py --batch2` |
+| Rebuild the third batch | `python research/1950s/build.py --batch3` |
+| Rebuild all 30 profiles | `python research/1950s/build.py` |
+
+For the published 1950s workbooks, all 135 formulas matched the expected values when recalculated on copies in Numbers Creator Studio. Visual review sampled all 420 worksheets. Each profile’s `validation.json` records the workbook hash and check results. The adjacent `qa_review.json` identifies the sampled regions. Viewers that rely on cached values may display blank formula cells until a spreadsheet application recalculates them.
+
+### Other workbook builds
+
+The shared builder can regenerate a workbook from an existing research record, as in this example.
+
+```sh
+python workflow/indian-political-figure-research/scripts/research_workbook.py research/atal-bihari-vajpayee/research.json --output Atal_Bihari_Vajpayee_Political_Research.xlsx
+```
+
+<details>
+<summary>Research records and review notes for the other profiles</summary>
+
+The Vajpayee [research records](research/atal-bihari-vajpayee/research.json) and [retrieval register](research/atal-bihari-vajpayee/retrievals.json) include 823 registered fields. Of these, 18 have passage checks and 805 retain earlier citations marked **Not reviewed**.
+
+Rahul Gandhi’s [research records](research/rahul-gandhi/research.json) and [retrieval register](research/rahul-gandhi/retrievals.json) cover 210 registered fields. Of these, 201 have passage support or bounded synthesis and nine remain unreviewed.
+
+Sonia Gandhi’s [research records](research/sonia-gandhi/research.json) and [retrieval register](research/sonia-gandhi/retrievals.json) cover 163 registered fields. Of these, 151 have support, one has partial support and 11 remain unreviewed.
 
 Nirmala Sitharaman's [research records](research/nirmala-sitharaman/research.json) and [retrieval register](research/nirmala-sitharaman/retrievals.json) contain 45 sources and 242 reviewed fields, including explicitly bounded analysis. The research queue records eight open questions and one resolved document gap. Rajya Sabha counts are legislator votes; popular vote shares and single-opponent margins are inapplicable. Her [validation report](research/nirmala-sitharaman/validation.json) records the checks on the delivered workbook.
 
@@ -148,17 +192,10 @@ Jairam Ramesh’s [research records](research/jairam-ramesh/research.json) and [
 
 K. T. Rama Rao’s [research records](research/k-t-rama-rao/research.json) and [retrieval register](research/k-t-rama-rao/retrievals.json) cover four career phases and all five Sircilla victories, including the 2010 by-election. The register contains 49 sources (48 passage-inspected and one indexed lead), 246 supported fields or bounded syntheses, and 12 explicit unreviewed gaps. Nine research-queue entries retain unresolved vote-share denominators, tenure boundaries, policy effects and later legal outcomes. The ministerial interruption in 2018–2019 is preserved; party renaming is distinguished from switching parties, and proposed phone-surveillance charges are distinguished from a filed chargesheet. The [validation report](research/k-t-rama-rao/validation.json) records nine formula checks in Numbers and sampled visual inspection of all 14 sheets. His `build.py` regenerates the workbook and resets application and visual checks.
 
-With Python 3.10+ and the dependencies in `requirements-research.txt` installed:
+Murli Manohar Joshi’s [research records](research/murli-manohar-joshi/research.json) and [retrieval register](research/murli-manohar-joshi/retrievals.json) cover five career phases, nine Lok Sabha contests, two Rajya Sabha entries and 55 sources. Of 316 registered fields, 304 have inspected-passage support or bounded synthesis; twelve context questions remain unreviewed. The research queue preserves ten open gaps and two resolved discrepancies. Official ministerial dates distinguish the separate Ocean Development charges, and election shares preserve valid-vote versus total-polled denominators. The 2020 Babri acquittal, commission attribution and 2022 standing dismissal are separate findings. All 20 formulas passed recalculation in Numbers Creator Studio; visual review covered all 14 sheets and 15 additional or expanded regions. The original workbook recalculates on opening; viewers that rely only on cached results may show blank formula cells. See the [validation report](research/murli-manohar-joshi/validation.json) for application and workbook checks.
 
-```sh
-python workflow/indian-political-figure-research/scripts/research_workbook.py research/atal-bihari-vajpayee/research.json --output Atal_Bihari_Vajpayee_Political_Research.xlsx
-python -m unittest discover -s tests -v
-```
-
-The [validation report](research/atal-bihari-vajpayee/validation.json) separates structural checks, arithmetic and evidence review. Formula caches are not fabricated: spreadsheet applications calculate the delivery workbook on opening, while viewers relying exclusively on stored caches may show blank formula cells.
+</details>
 
 ## Repository scope
 
-This repository contains research workbooks, reproducible research records, a maintained workflow skill, and its validation tests. Machine-specific QA exports, Python caches and the original skill ZIP archive are excluded. The archive itself is left unchanged.
-
-Murli Manohar Joshi’s [research records](research/murli-manohar-joshi/research.json) and [retrieval register](research/murli-manohar-joshi/retrievals.json) cover five career phases, nine Lok Sabha contests, two Rajya Sabha entries and 55 sources. Of 316 registered fields, 304 have inspected-passage support or bounded synthesis; twelve context questions remain unreviewed. The research queue preserves ten open gaps and two resolved discrepancies. Official ministerial dates distinguish the separate Ocean Development charges, and election shares preserve valid-vote versus total-polled denominators. The 2020 Babri acquittal, commission attribution and 2022 standing dismissal are separate findings. All 20 formulas passed recalculation in Numbers Creator Studio; visual review covered all 14 sheets and 15 additional or expanded regions. The original workbook recalculates on opening; viewers that rely only on cached results may show blank formula cells. See the [validation report](research/murli-manohar-joshi/validation.json) for application and workbook checks.
+This repository contains the workbooks, supporting research records, the reusable workflow and its tests. Local spreadsheet exports, Python caches and the original skill ZIP archive are excluded.
