@@ -1,0 +1,139 @@
+{
+  "subject": "Pramod Mahajan",
+  "file": "Pramod_Mahajan_Political_Research.xlsx",
+  "workbook_sha256": "fb9cf0b5021e2835e8050729742d03de2964fdb822b928114cab1d9849e9f14b",
+  "checks": {
+    "structure": "PASS",
+    "provenance_integrity": "PASS",
+    "arithmetic": "PASS: expectations calculated independently in Python",
+    "application_recalculation": "PASS",
+    "visual_inspection": "PASS for sampled regions in Numbers. See qa_review.json.",
+    "passage_review": {
+      "Supported": 152,
+      "Partially supported": 12,
+      "Not reviewed": 7
+    },
+    "visible_record_ids": "PASS"
+  },
+  "evidence": {
+    "registered_fields": 171,
+    "status_counts": {
+      "Supported": 152,
+      "Partially supported": 12,
+      "Not reviewed": 7
+    },
+    "note": "These are review units, not a percentage of historical truth or complete atomic-claim coverage."
+  },
+  "sheets": {
+    "Overview": 21,
+    "Context & Constraints": 50,
+    "Career Timeline": 34,
+    "Elections": 7,
+    "Offices & Party": 16,
+    "Policy & Governance": 15,
+    "Ideas & Political Method": 10,
+    "Controversies": 12,
+    "Legacy & Assessments": 5,
+    "Sources": 90,
+    "Claims": 171,
+    "Evidence": 450,
+    "Citations": 434,
+    "Research Queue": 11
+  },
+  "hyperlinks_checked": 3593,
+  "formula_checks": [
+    {
+      "sheet": "Elections",
+      "cell": "P6",
+      "formula": "=L6-O6",
+      "expected": -96274,
+      "record_id": "E01",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Elections",
+      "cell": "P9",
+      "formula": "=L9-O9",
+      "expected": 191563,
+      "record_id": "E04",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Elections",
+      "cell": "P10",
+      "formula": "=L10-O10",
+      "expected": -47452,
+      "record_id": "E05",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Overview",
+      "cell": "C19",
+      "formula": "=COUNTIF(Claims!D6:D176,\"Supported\")",
+      "expected": 152,
+      "record_id": "QA01",
+      "column": "Finding / value"
+    },
+    {
+      "sheet": "Overview",
+      "cell": "C20",
+      "formula": "=COUNTA(Claims!A6:A176)",
+      "expected": 171,
+      "record_id": "QA02",
+      "column": "Finding / value"
+    }
+  ],
+  "limitations": [
+    "External URL destinations match the source register. Availability can change.",
+    "Formulas recalculate on opening.",
+    "A citation can support one part of a compound finding. Evidence is considered jointly."
+  ],
+  "link_types": {
+    "internal": 2619,
+    "external": 974
+  },
+  "sources": 90,
+  "open_questions": 11,
+  "application": {
+    "engine": "Numbers Creator Studio",
+    "export_sha256": "4ba388a762c0e881ff0034269ca9acb3bb48c17df81dd4244f440e1e6ce032db",
+    "results": [
+      {
+        "record_id": "E01",
+        "sheet": "Elections",
+        "cell": "P6",
+        "engine_value": -96274
+      },
+      {
+        "record_id": "E04",
+        "sheet": "Elections",
+        "cell": "P9",
+        "engine_value": 191563
+      },
+      {
+        "record_id": "E05",
+        "sheet": "Elections",
+        "cell": "P10",
+        "engine_value": -47452
+      },
+      {
+        "record_id": "QA01",
+        "sheet": "Overview",
+        "cell": "C19",
+        "engine_value": 152
+      },
+      {
+        "record_id": "QA02",
+        "sheet": "Overview",
+        "cell": "C20",
+        "engine_value": 171
+      }
+    ]
+  },
+  "visual_review": {
+    "workbook_sha256": "fb9cf0b5021e2835e8050729742d03de2964fdb822b928114cab1d9849e9f14b",
+    "regions": 22,
+    "engine": "Numbers Creator Studio",
+    "record": "qa_review.json"
+  }
+}

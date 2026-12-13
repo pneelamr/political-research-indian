@@ -102,7 +102,10 @@ def dump(path,obj):
     path.write_text(json.dumps(obj,ensure_ascii=False,indent=2)+'\n')
 def parse(slug):
     directory=D.parent/'1960s' if slug in SERIES_1960S else D
-    file=directory/(slug+'.txt')
+    return parse_notes(directory/(slug+'.txt'))
+
+def parse_notes(file):
+    """Read reviewed notes for either a series member or a standalone profile."""
     parts=[[s.strip() for s in x.split('|')] for x in file.read_text().splitlines() if x.strip() and not x.strip().startswith('#')]
     _,subject,*phases=next(p for p in parts if p[0]=='M')
     sources={}; retrievals=[]; evs=[]; claims=[]; gaps=[]; tables={}
@@ -175,7 +178,7 @@ def parse(slug):
         tag=row[0]
         if tag in ['S','M','Q','F']:continue
         if tag in ['X','G']:
-            assert len(row)==12,(slug,row)
+            assert len(row)==12,(file,row)
             dim='Gender' if tag=='G' else 'Era'
             for n,(key,value) in enumerate(zip(CHECKS[dim],row[2:]),1):
                 kind,refs,statement=value.split(':',2)
@@ -209,7 +212,7 @@ GUIDES={
 'Evidence':'Passages are paraphrased. Read linked sources together for compound statements. Expand for notes and reviewer.',
 'Citations':'Use the record ID to return to the finding. Each row opens one cited source.',
 'Research Queue':'Open questions and the next records to consult. Priority indicates where additional evidence would help most.'}
-def style_workbook(path,report,slug,obj):
+def style_workbook(path,report,slug,obj,*,profile_label=None):
     wb=load_workbook(path)
     wmap={'ID':10,'Topic':29,'Claim type':18,'Career phase':26,'Coverage item':26,'Disposition':21,'Finding / value':68,'Finding':65,'Statement':65,'Title':47,'Passage paraphrase':68,'URL':18,'Locator':38,'Institution / author':31,'Source class and limits':44,'Claim ID':18,'Evidence ID':19,'Review status':22,'Evidence review':20,'All citations':17,'Claim details':16,'Evidence':23,'Context IDs':24,'House / route':24,'Opponent':23,'Constituency':25,'Year':13,'Result':16,'Vote share':14,'Gap':46,'Next action':48,'Event':30,'Position / institution':31,'Matter':30,'Theme':30,'Initiative / decision':32,'Candidate votes':17,'Signed vote margin':18,'Review note':46}
     for no,ws in enumerate(wb,1):
@@ -240,7 +243,7 @@ def style_workbook(path,report,slug,obj):
             c.alignment=Alignment(vertical='center',horizontal='left',wrap_text=True,indent=1)
             ws.row_dimensions[ln].height=ht
         band(1,1,lead,f'{obj["subject"]}    /    {name}',NAVY,'FFFFFF',18,39)
-        series=series_label(slug)
+        series=profile_label or series_label(slug)
         band(2,1,lead-1,f'INDIAN POLITICS     /     {series}      /      RESEARCHED 12 DEC 2026      /      SHEET {no:02d}', 'D8EDE8',TEAL,10,25)
         to='Career Timeline' if no==1 else 'Overview'
         band(2,lead,lead,'Timeline' if no==1 else 'Overview','D8EDE8',TEAL,10,25,"'"+to+"'!A1")

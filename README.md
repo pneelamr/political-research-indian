@@ -1,12 +1,12 @@
 # Indian Political Research
 
-Explore **82 Excel workbooks** on Indian political figures. Each profile follows a career through elections, public office, policy decisions, controversies and competing assessments of the figure’s legacy.
+Explore **83 Excel workbooks** on Indian political figures. Each profile follows a career through elections, public office, policy decisions, controversies and competing assessments of the figure’s legacy.
 
 [1950s series](#indian-politics-in-the-1950s) · [1960s series](#indian-politics-in-the-1960s) · [Other profiles](#other-profiles) · [How to use](#how-to-use) · [Evidence and limitations](#evidence-and-limitations) · [Rebuilding and checking](#rebuilding-and-checking)
 
 ## Workbooks
 
-The collection includes **40 profiles in the 1950s series**, **20 in the 1960s series** and **22 other profiles**. Together they contain 2,468 source entries. A document can have separate entries for different passages or profiles.
+The collection includes **40 profiles in the 1950s series**, **20 in the 1960s series** and **23 other profiles**. Together they contain 2,558 source entries. A document can have separate entries for different passages or profiles.
 
 ### Indian politics in the 1950s
 
@@ -161,6 +161,7 @@ For two accounts of the same election, compare [S. K. Patil](S_K_Patil_Political
 | [Narendra Modi](Narendra_Modi_Political_Research.xlsx) | 24 September 2026 | 97 | — |
 | [Nirmala Sitharaman](Nirmala_Sitharaman_Political_Research.xlsx) | 24 September 2026 | 45 | [Validation](research/nirmala-sitharaman/validation.json) |
 | [Pinarayi Vijayan](Pinarayi_Vijayan_Research.xlsx) | 15 September 2026 | 61 | — |
+| [Pramod Mahajan](Pramod_Mahajan_Political_Research.xlsx) | 12 December 2026 | 90 | [Validation](research/pramod-mahajan/validation.json) |
 | [Priyanka Gandhi Vadra](Priyanka_Gandhi_Vadra_Political_Research.xlsx) | 11 December 2026 | 26 | — |
 | [Rahul Gandhi](Rahul_Gandhi_Political_Research.xlsx) | 24 September 2026 | 43 | [Validation](research/rahul-gandhi/validation.json) |
 | [Rajiv Gandhi](Rajiv_Gandhi_Political_Research.xlsx) | 28 October 2026 | 43 | [Validation](research/rajiv-gandhi/validation.json) |
@@ -179,7 +180,7 @@ A dash marks a workbook without a separate validation report. Source counts come
 
 ## Workbook structure
 
-All 82 workbooks share these ten worksheets.
+All 83 workbooks share these ten worksheets.
 
 | Worksheet | Coverage |
 | --- | --- |
@@ -194,7 +195,7 @@ All 82 workbooks share these ten worksheets.
 | Legacy & Assessments | Attributed interpretations and competing assessments |
 | Sources | Citation register and source-quality notes |
 
-The 60 profiles in the two decade series and 17 other profiles also include **Claims**, **Evidence**, **Citations** and **Research Queue**.
+The 60 profiles in the two decade series and 18 other profiles also include **Claims**, **Evidence**, **Citations** and **Research Queue**.
 
 Priyanka Gandhi Vadra’s workbook adds **Citations** as its eleventh sheet. To find the sources for a specific finding, filter **Record ID** using the finding’s ID, such as `O01`. The sheet contains 118 citations for 64 records. The **Review status** and **Caution / research gap** columns appear alongside each finding.
 
@@ -246,6 +247,8 @@ Each profile’s `validation.json` records the workbook hash and check results. 
 
 ### Other workbook builds
 
+Run `python research/pramod-mahajan/build.py --check` to validate Pramod Mahajan’s [research notes](research/pramod-mahajan/pramod-mahajan.txt), including vote shares and margins. Omit `--check` to rebuild the workbook and research records. A rebuild requires fresh recalculation and visual checks.
+
 Priyanka Gandhi Vadra’s [build script](research/priyanka-gandhi-vadra/build.py) contains the research records and source list. Run `python research/priyanka-gandhi-vadra/build.py` from the repository root to replace the workbook and run its structure and arithmetic checks.
 
 The shared builder can regenerate a workbook from an existing research record, as in this example.
@@ -256,6 +259,8 @@ python workflow/indian-political-figure-research/scripts/research_workbook.py re
 
 <details>
 <summary>Research records and review notes for the other profiles</summary>
+
+Pramod Mahajan’s [research records](research/pramod-mahajan/research.json) and [retrieval register](research/pramod-mahajan/retrievals.json) cover three Lok Sabha contests, four Rajya Sabha terms, coalition politics, the IT Act, telecom decisions and the 2004 campaign. Of 171 registered findings and vote fields, 152 have supporting passages, 12 have partial support and seven mark evidence gaps. The **Research Queue** lists 11 open questions, including discrepancies in portfolio dates and missing court orders.
 
 The Vajpayee [research records](research/atal-bihari-vajpayee/research.json) and [retrieval register](research/atal-bihari-vajpayee/retrievals.json) include 823 registered fields. Of these, 18 have passage checks and 805 retain earlier citations marked **Not reviewed**.
 
