@@ -1,12 +1,12 @@
 # Indian Political Research
 
-Explore **51 Excel workbooks** on Indian political figures. Each profile follows a career through elections, public office, policy decisions, controversies and competing assessments of the figure’s legacy.
+Explore **52 Excel workbooks** on Indian political figures. Each profile follows a career through elections, public office, policy decisions, controversies and competing assessments of the figure’s legacy.
 
 [1950s series](#indian-politics-in-the-1950s) · [Other profiles](#other-profiles) · [How to use](#how-to-use) · [Evidence and limitations](#evidence-and-limitations) · [Rebuilding and checking](#rebuilding-and-checking)
 
 ## Workbooks
 
-The collection includes **30 profiles in the 1950s series** and **21 other profiles**. The 51 workbooks contain 1,640 source entries. A document cited in two profiles counts once in each.
+The collection includes **30 profiles in the 1950s series** and **22 other profiles**. Together they contain 1,666 source entries. A document listed in two profiles counts once in each.
 
 ### Indian politics in the 1950s
 
@@ -84,13 +84,14 @@ These 30 profiles cover each figure’s full career, with a focus on the 1950s. 
 | [Narendra Modi](Narendra_Modi_Political_Research.xlsx) | 24 September 2026 | 97 | — |
 | [Nirmala Sitharaman](Nirmala_Sitharaman_Political_Research.xlsx) | 24 September 2026 | 45 | [Validation](research/nirmala-sitharaman/validation.json) |
 | [Pinarayi Vijayan](Pinarayi_Vijayan_Research.xlsx) | 15 September 2026 | 61 | — |
+| [Priyanka Gandhi Vadra](Priyanka_Gandhi_Vadra_Political_Research.xlsx) | 11 December 2026 | 26 | — |
 | [Rahul Gandhi](Rahul_Gandhi_Political_Research.xlsx) | 24 September 2026 | 43 | [Validation](research/rahul-gandhi/validation.json) |
 | [Rajiv Gandhi](Rajiv_Gandhi_Political_Research.xlsx) | 28 October 2026 | 43 | [Validation](research/rajiv-gandhi/validation.json) |
 | [Shashi Tharoor](Shashi_Tharoor_Political_Research.xlsx) | 16 November 2026 | 44 | [Validation](research/shashi-tharoor/validation.json) |
 | [Sonia Gandhi](Sonia_Gandhi_Political_Research.xlsx) | 7 November 2026 | 35 | [Validation](research/sonia-gandhi/validation.json) |
 | [Sushma Swaraj](Sushma_Swaraj_Political_Research.xlsx) | 5 October 2026 | 47 | [Validation](research/sushma-swaraj/validation.json) |
 
-A dash marks the four 10-sheet workbooks without a separate validation report. Their counts come directly from the **Sources** sheet. Research dates show when evidence was checked or when coverage ends. M. Karunanidhi’s historical coverage ends on 7 August 2018.
+A dash marks a workbook without a separate validation report. Source counts come from each workbook’s **Sources** sheet. Research dates show when evidence was checked or when coverage ends. M. Karunanidhi’s historical coverage ends on 7 August 2018.
 
 ## How to use
 
@@ -101,7 +102,7 @@ A dash marks the four 10-sheet workbooks without a separate validation report. T
 
 ## Workbook structure
 
-All 51 workbooks share these ten worksheets.
+All 52 workbooks share these ten worksheets.
 
 | Worksheet | Coverage |
 | --- | --- |
@@ -117,6 +118,8 @@ All 51 workbooks share these ten worksheets.
 | Sources | Citation register and source-quality notes |
 
 The 30 profiles in the 1950s series and 17 other profiles also include **Claims**, **Evidence**, **Citations** and **Research Queue**.
+
+Priyanka Gandhi Vadra’s workbook adds **Citations** as its eleventh sheet. To find the sources for a specific finding, filter **Record ID** using the finding’s ID, such as `O01`. The sheet contains 118 citations for 64 records. The **Review status** and **Caution / research gap** columns appear alongside each finding.
 
 ## Evidence and limitations
 
@@ -150,6 +153,8 @@ The [series builder](research/1950s/build.py) reads the [profile notes](research
 For the published 1950s workbooks, all 135 formulas matched the expected values when recalculated on copies in Numbers Creator Studio. Visual review sampled all 420 worksheets. Each profile’s `validation.json` records the workbook hash and check results. The adjacent `qa_review.json` identifies the sampled regions. Viewers that rely on cached values may display blank formula cells until a spreadsheet application recalculates them.
 
 ### Other workbook builds
+
+Priyanka Gandhi Vadra’s [build script](research/priyanka-gandhi-vadra/build.py) contains the research records and source list. Run `python research/priyanka-gandhi-vadra/build.py` from the repository root to replace the workbook and run its structure and arithmetic checks.
 
 The shared builder can regenerate a workbook from an existing research record, as in this example.
 
