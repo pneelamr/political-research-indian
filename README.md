@@ -1,12 +1,12 @@
 # Indian Political Research
 
-Explore **93 Excel workbooks** on Indian political figures. Each profile follows a career through elections, public office, policy decisions, controversies and competing assessments of the figure’s legacy.
+Explore **103 Excel workbooks** on Indian political figures. Each profile follows a career through elections, public office, policy decisions, controversies and competing assessments of the figure’s legacy.
 
 [1950s series](#indian-politics-in-the-1950s) · [1960s series](#indian-politics-in-the-1960s) · [Other profiles](#other-profiles) · [How to use](#how-to-use) · [Evidence and limitations](#evidence-and-limitations) · [Rebuilding and checking](#rebuilding-and-checking)
 
 ## Workbooks
 
-The collection includes **40 profiles in the 1950s series**, **30 in the 1960s series** and **23 other profiles**. Together they contain 2,845 source entries. A document can have separate entries for different passages or profiles.
+The collection includes **40 profiles in the 1950s series**, **40 in the 1960s series** and **23 other profiles**. Together they contain 3,172 source entries. A document can have separate entries for different passages or profiles.
 
 ### Indian politics in the 1950s
 
@@ -82,14 +82,15 @@ These 40 profiles cover each figure’s full career, with a focus on the 1950s. 
 
 ### Indian politics in the 1960s
 
-The 30 profiles in this series follow full careers, with a focus on the 1960s. The research date is 12 December 2026.
+The 40 profiles in this series follow full careers, with a focus on the 1960s. Batches 1–3 were researched on 12 December 2026 and batch 4 on 13 December 2026.
 
 | Browse | First and last profiles | Workbooks | Source entries | Formulas checked |
 | --- | --- | ---: | ---: | ---: |
 | [Batch 1](#1960s-batch-1) | Gulzarilal Nanda to Biju Patnaik | 10 | 290 | 79 |
 | [Batch 2](#1960s-batch-2) | Swaran Singh to Nandini Satpathy | 10 | 275 | 88 |
 | [Batch 3](#1960s-batch-3) | T. T. Krishnamachari to Bimala Prasad Chaliha | 10 | 287 | 73 |
-| **Total** | | **30** | **852** | **240** |
+| [Batch 4](#1960s-batch-4) | M. C. Chagla to Ghulam Mohammed Sadiq | 10 | 327 | 65 |
+| **Total** | | **40** | **1,179** | **305** |
 
 #### Ten figures to follow
 
@@ -159,6 +160,25 @@ Who was L. M. Ramchandra, the winner of the 1964 Monghyr by-election? The openin
 | [Ajoy Mukherjee](Ajoy_Mukherjee_Political_Research.xlsx) | His two wins in 1967, by 881 votes in Arambagh and 36,519 in Tamluk, before he led West Bengal’s United Front | 26 | [Validation](research/ajoy-mukherjee/validation.json) |
 | [Bimala Prasad Chaliha](Bimala_Prasad_Chaliha_Political_Research.xlsx) | Assam’s official language dispute, the Silchar inquiry and his role in the Nagaland Peace Mission | 33 | [Validation](research/bimala-prasad-chaliha/validation.json) |
 
+#### 1960s batch 4
+
+Two Rajya Sabha debates connect three of these profiles. On 7 April 1966, [M. C. Chagla](M_C_Chagla_Political_Research.xlsx) [moved the motion](https://rsdebate.nic.in/bitstream/123456789/524325/1/PQ_55_07041966_S946_p5726_p5727.pdf#page=5) to re-elect [Violet Alva](Violet_Alva_Political_Research.xlsx) as Deputy Chairman. In the [debate on Czechoslovakia](https://rsdebate.nic.in/bitstream/123456789/503140/1/PD_65_23081968_22_p4255_p4372_11.pdf#page=41) on 23 August 1968, he praised [Asoka Mehta](Asoka_Mehta_Political_Research.xlsx) for resigning from the Cabinet on principle. If a link opens the parliamentary archive, look up the sitting by date. Alva’s **Sources** entry S16 points to columns 5737–38 and Mehta’s S24 to columns 4335–36.
+
+A [Lok Sabha debate on 30 August 1968](https://eparlib.sansad.in/bitstream/123456789/851580/1/04_V_30-08-1968_p187_p229_PII.pdf#page=11) connects this batch with the previous one. [S. A. Dange](S_A_Dange_Political_Research.xlsx) cited an allowance of 72 square yards of cloth in a committee’s calculation of a minimum wage. [Tarkeshwari Sinha](Tarkeshwari_Sinha_Political_Research.xlsx) drew the House’s attention to the synthetic fabric he was wearing.
+
+| Workbook | A starting point for the 1960s | Source entries | Checks |
+| --- | --- | ---: | --- |
+| [M. C. Chagla](M_C_Chagla_Political_Research.xlsx) | Why the timetable for changing the language of university teaching led him to resign in 1967 | 31 | [Validation](research/mc-chagla/validation.json) |
+| [Asoka Mehta](Asoka_Mehta_Political_Research.xlsx) | His move from socialist politics to the Planning Commission and his 1968 resignation over Czechoslovakia | 31 | [Validation](research/asoka-mehta/validation.json) |
+| [S. A. Dange](S_A_Dange_Political_Research.xlsx) | The 1964 Communist split and the trade union leader’s role in the CPI | 34 | [Validation](research/sa-dange/validation.json) |
+| [Violet Alva](Violet_Alva_Political_Research.xlsx) | How the first woman elected Deputy Chairman of the Rajya Sabha helped write its rules of procedure | 30 | [Validation](research/violet-alva/validation.json) |
+| [Sushila Nayar](Sushila_Nayar_Political_Research.xlsx) | From the 1964 debate on shortages of rural doctors to the first sixty medical students at Sevagram in 1969 | 34 | [Validation](research/sushila-nayar/validation.json) |
+| [Damodaram Sanjivayya](Damodaram_Sanjivayya_Political_Research.xlsx) | How he won Kodumur, left the Andhra Pradesh chief ministership and became Congress president in 1962 | 25 | [Validation](research/damodaram-sanjivayya/validation.json) |
+| [M. Bhaktavatsalam](M_Bhaktavatsalam_Political_Research.xlsx) | His government’s response to the 1965 language protests and the 1967 election in Madras State | 38 | [Validation](research/m-bhaktavatsalam/validation.json) |
+| [K. R. Gouri Amma](K_R_Gouri_Amma_Political_Research.xlsx) | Her 1965 victory in Aroor, the continuation of President’s Rule and her return to the Revenue portfolio in 1967 | 31 | [Validation](research/kr-gouri-amma/validation.json) |
+| [Mohan Lal Sukhadia](Mohan_Lal_Sukhadia_Political_Research.xlsx) | His 3,431-vote win in Udaipur City and the struggle to form a government in Rajasthan in 1967 | 39 | [Validation](research/mohan-lal-sukhadia/validation.json) |
+| [Ghulam Mohammed Sadiq](Ghulam_Mohammed_Sadiq_Political_Research.xlsx) | How Sadiq went from prime minister to chief minister of Jammu and Kashmir on 30 March 1965 | 34 | [Validation](research/ghulam-mohammed-sadiq/validation.json) |
+
 ### Other profiles
 
 | Workbook | Research date | Source entries | Checks |
@@ -198,7 +218,7 @@ A dash marks a workbook without a separate validation report. Source counts come
 
 ## Workbook structure
 
-All 93 workbooks share these ten worksheets.
+All 103 workbooks share these ten worksheets.
 
 | Worksheet | Coverage |
 | --- | --- |
@@ -213,7 +233,7 @@ All 93 workbooks share these ten worksheets.
 | Legacy & Assessments | Attributed interpretations and competing assessments |
 | Sources | Citation register and source-quality notes |
 
-The 70 profiles in the two decade series and 18 other profiles also include **Claims**, **Evidence**, **Citations** and **Research Queue**.
+The 80 profiles in the two decade series and 18 other profiles also include **Claims**, **Evidence**, **Citations** and **Research Queue**.
 
 Priyanka Gandhi Vadra’s workbook adds **Citations** as its eleventh sheet. To find the sources for a specific finding, filter **Record ID** using the finding’s ID, such as `O01`. The sheet contains 118 citations for 64 records. The **Review status** and **Caution / research gap** columns appear alongside each finding.
 
@@ -225,14 +245,17 @@ For a disputed finding, check the date, the authority responsible and the latest
 
 The 1950s series has **135 open research questions**. Examples include the ballot label in V. K. Krishna Menon’s 1969 Midnapore by-election and the official tally for J. B. Kripalani’s 1967 Guna by-election. Both workbooks flag provisional figures.
 
-The 1960s series has **124 open research questions**. The records confirm Deendayal Upadhyaya’s defeat at Jaunpur and Minoo Masani’s win at Rajkot in 1963. The exact by-election counts remain open. Biju Patnaik’s 1974 Rajnagar figures and Nandini Satpathy’s 1974 Dhenkanal figures remain provisional. Tarkeshwari Sinha’s **Elections** sheet shows both reported margins for the 1978 Samastipur by-election. The accounts agree that she lost.
+The 1960s series has **167 open research questions**. The records confirm Deendayal Upadhyaya’s defeat at Jaunpur and Minoo Masani’s win at Rajkot in 1963. The exact by-election counts remain open. Biju Patnaik’s 1974 Rajnagar figures and Nandini Satpathy’s 1974 Dhenkanal figures remain provisional. Tarkeshwari Sinha’s **Elections** sheet shows both reported margins for the 1978 Samastipur by-election. The accounts agree that she lost.
+
+Violet Alva’s **Elections** sheet marks a possible 1954 return as provisional. The Rajya Sabha lists her service from 1952 to 1960 in one block, while a later compilation splits it at April 1954.
 
 | Review of registered fields | Fields | Supported | Partially supported | Not reviewed | Open questions |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | 1960s batch 1 | 1,205 | 1,090 | 46 | 69 | 42 |
 | 1960s batch 2 | 1,225 | 1,119 | 51 | 55 | 42 |
 | 1960s batch 3 | 1,193 | 1,094 | 41 | 58 | 40 |
-| **1960s total** | **3,623** | **3,303** | **138** | **182** | **124** |
+| 1960s batch 4 | 1,242 | 1,109 | 82 | 51 | 43 |
+| **1960s total** | **4,865** | **4,412** | **220** | **233** | **167** |
 
 ## Rebuilding and checking
 
@@ -259,9 +282,10 @@ The [series builder](research/1950s/build.py) reads the [1950s notes](research/1
 | Rebuild 1960s batch 1 | `python research/1950s/build.py --1960s-batch1` |
 | Rebuild 1960s batch 2 | `python research/1950s/build.py --1960s-batch2` |
 | Rebuild 1960s batch 3 | `python research/1950s/build.py --1960s-batch3` |
-| Rebuild all 30 profiles in the 1960s series | `python research/1950s/build.py --1960s` |
+| Rebuild 1960s batch 4 | `python research/1950s/build.py --1960s-batch4` |
+| Rebuild all 40 profiles in the 1960s series | `python research/1950s/build.py --1960s` |
 
-Numbers Creator Studio recalculated copies of the workbooks. All 184 formulas in the 1950s series and all 240 in the 1960s series matched the expected values. Visual review sampled all 560 worksheets in the 1950s series and all 420 in the 1960s series. The 1960s review included expanded views of election results for Zakir Husain, S. K. Patil, George Fernandes, Tarkeshwari Sinha and Ajoy Mukherjee.
+Numbers Creator Studio recalculated copies of the workbooks. All 184 formulas in the 1950s series and all 305 in the 1960s series matched the expected values. Visual review sampled all 560 worksheets in each series. The 1960s review included expanded views of election results for Zakir Husain, S. K. Patil, George Fernandes, Tarkeshwari Sinha, Ajoy Mukherjee, Sushila Nayar and K. R. Gouri Amma.
 
 Each profile’s `validation.json` records the workbook hash and check results. The adjacent `qa_review.json` identifies the sampled regions. Viewers that rely on cached values may display blank formula cells until a spreadsheet application recalculates them.
 

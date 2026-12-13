@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-13",
+  "engine": "Numbers Creator Studio",
+  "workbook_sha256": "45bf92240006445ab39e939a11e5c6cd788dea577ccfe29c85546ec2bb247b38",
+  "rendered_pdf_sha256": "615a52e4c0d5f1ab08172a6222e87ddf76981714568bff8f33361ef97fcd1805",
+  "contact_sheet_sha256": "424cfe927a90b5a458cf05327250a94445ec6ad420718b679b9bc9fef1255a1b",
+  "inspected_regions": {
+    "Overview": [
+      "Top, headers and first rows"
+    ],
+    "Context & Constraints": [
+      "Top, headers and first rows",
+      "Middle"
+    ],
+    "Career Timeline": [
+      "Top, headers and first rows"
+    ],
+    "Elections": [
+      "Top, headers and first rows"
+    ],
+    "Offices & Party": [
+      "Top, headers and first rows"
+    ],
+    "Policy & Governance": [
+      "Top, headers and first rows"
+    ],
+    "Ideas & Political Method": [
+      "Top, headers and first rows"
+    ],
+    "Controversies": [
+      "Top, headers and first rows"
+    ],
+    "Legacy & Assessments": [
+      "Top, headers and first rows"
+    ],
+    "Sources": [
+      "Top, headers and first rows",
+      "Bottom"
+    ],
+    "Claims": [
+      "Top, headers and first rows",
+      "Middle"
+    ],
+    "Evidence": [
+      "Top, headers and first rows",
+      "Middle",
+      "Bottom"
+    ],
+    "Citations": [
+      "Top, headers and first rows",
+      "Middle",
+      "Bottom"
+    ],
+    "Research Queue": [
+      "Top, headers and first rows"
+    ]
+  },
+  "result": "All 14 worksheet openings and seven further samples showed aligned columns, intact headers and no visible in-cell overlap. Substantive record IDs were present in the PDF text.",
+  "scope": "Contact-sheet review of visible columns from Numbers PDF exports. Some rows cross the sample edges. Unsampled text, Excel and Google Sheets were outside the review."
+}

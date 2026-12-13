@@ -93,13 +93,29 @@ THIRD_1960S={
     'ajoy-mukherjee':'Ajoy_Mukherjee',
     'bimala-prasad-chaliha':'Bimala_Prasad_Chaliha',
 }
-SERIES_1960S={**FIRST_1960S,**SECOND_1960S,**THIRD_1960S}
+FOURTH_1960S={
+    'mc-chagla':'M_C_Chagla',
+    'asoka-mehta':'Asoka_Mehta',
+    'sa-dange':'S_A_Dange',
+    'violet-alva':'Violet_Alva',
+    'sushila-nayar':'Sushila_Nayar',
+    'damodaram-sanjivayya':'Damodaram_Sanjivayya',
+    'm-bhaktavatsalam':'M_Bhaktavatsalam',
+    'kr-gouri-amma':'K_R_Gouri_Amma',
+    'mohan-lal-sukhadia':'Mohan_Lal_Sukhadia',
+    'ghulam-mohammed-sadiq':'Ghulam_Mohammed_Sadiq',
+}
+# Rebuild each batch with its original research date.
+BATCHES_1960S=(FIRST_1960S, SECOND_1960S, THIRD_1960S, FOURTH_1960S)
+SERIES_1960S={slug:stem for group in BATCHES_1960S for slug,stem in group.items()}
+BATCH_NUMBER={slug:i for i,group in enumerate(BATCHES_1960S,1) for slug in group}
+RESEARCH_DATES={slug:"2026-12-13" for slug in FOURTH_1960S}
 SUBJECTS.update(SERIES_1960S)
 
 def series_label(slug):
     if slug in SERIES_1960S:
         number=list(SERIES_1960S).index(slug)+1
-        batch=3 if slug in THIRD_1960S else 2 if slug in SECOND_1960S else 1
+        batch=BATCH_NUMBER[slug]
         return f'1960s   •   BATCH {batch}   /   {number:02d}'
     number=list(SERIES_1950S).index(slug)+1
     batch=4 if slug in BATCH4 else 3 if slug in BATCH3 else 2 if slug in BATCH2 else 1
@@ -118,6 +134,7 @@ def parse(slug):
 
 def parse_notes(file):
     """Read reviewed notes for either a series member or a standalone profile."""
+    research_date=RESEARCH_DATES.get(file.stem, DATE)
     parts=[[s.strip() for s in x.split('|')] for x in file.read_text().splitlines() if x.strip() and not x.strip().startswith('#')]
     _,subject,*phases=next(p for p in parts if p[0]=='M')
     sources={}; retrievals=[]; evs=[]; claims=[]; gaps=[]; tables={}
@@ -137,10 +154,10 @@ def parse_notes(file):
                 if token.lower() in publisher.lower(): origin=group;break
             limited=bool(re.search(r'(?i)(snippet|search (?:index|excerpt)|abstract only|index excerpt|indexed excerpt|metadata only)',scope))
             access='Limited excerpt' if limited else 'Passage inspected'
-            sources[sid]={'Source ID':sid,'Title':title,'Institution / author':publisher,'Locator':loc,'Source class and limits':scope,'Access date':DATE,'URL':url,'Access status':access,'Origin ID':origin,'Passage paraphrase':passage}
-            retrievals.append(dict(id='R'+sid[1:],source_id=sid,origin_id=origin,url=url,access_date=DATE,route='Web research',method='Selected text',access_status=access,locator=loc,passage_paraphrase=passage,result=scope,next_action='See research queue for open items.'))
+            sources[sid]={'Source ID':sid,'Title':title,'Institution / author':publisher,'Locator':loc,'Source class and limits':scope,'Access date':research_date,'URL':url,'Access status':access,'Origin ID':origin,'Passage paraphrase':passage}
+            retrievals.append(dict(id='R'+sid[1:],source_id=sid,origin_id=origin,url=url,access_date=research_date,route='Web research',method='Selected text',access_status=access,locator=loc,passage_paraphrase=passage,result=scope,next_action='See research queue for open items.'))
         elif row[0]=='F':
-            retrievals.append(dict(id='F%02d'%(len(retrievals)+1),source_id=None,url=row[1],access_date=DATE,route='Web research',access_status='Limited or unsuccessful',result=row[2]))
+            retrievals.append(dict(id='F%02d'%(len(retrievals)+1),source_id=None,url=row[1],access_date=research_date,route='Web research',access_status='Limited or unsuccessful',result=row[2]))
         elif row[0]=='Q':
             _,topic,gap,action=row
             gaps.append(dict(id='Q%02d'%(1+len(gaps)),priority='High' if not gaps else 'Normal',topic=topic,gap=gap,next_action=action,status='Open',record_ids=[]))
@@ -184,7 +201,7 @@ def parse_notes(file):
                 if col!=field and len(ids)>1 and col!='Vote share' and str(info[col]) not in re.sub(r'[,\s]','',s['Passage paraphrase']) and any(str(info[col]) in re.sub(r'[,\s]','',sources[k]['Passage paraphrase']) for k in ids): continue
                 eid=rid+'-'+sid+('' if col==field else cid[-2:])
                 eids.append(eid)
-                evs.append(dict(id=eid,claim_id=cid,source_id=sid,retrieval_id='R'+sid[1:],locator=s['Locator'],passage_paraphrase=s['Passage paraphrase'],relation='Supports' if status=='Supported' else 'Context',reviewed_by='Codex',reviewed_at=DATE,note=note))
+                evs.append(dict(id=eid,claim_id=cid,source_id=sid,retrieval_id='R'+sid[1:],locator=s['Locator'],passage_paraphrase=s['Passage paraphrase'],relation='Supports' if status=='Supported' else 'Context',reviewed_by='Codex',reviewed_at=research_date,note=note))
             claims.append(dict(id=cid,sheet=section,record_id=rid,field=col,statement=info[col],fingerprint=rw.fingerprint(info[col]),claim_type=ctype,status=status,priority=focus,candidate_source_ids=ids,evidence_ids=eids,contradictions=[statement] if flag=='u' else [],review_note=note))
     for row in parts:
         tag=row[0]
@@ -205,7 +222,7 @@ def parse_notes(file):
         else: add(*row)
     assert all(t['rows'] for t in tables.values()) and gaps
     guidance='Read each career in its own institutional setting. Gender gaps flag limits in the inspected sources. Blank election values mean unavailable or inapplicable. Signed margins use the named comparator in the stated ballot.'
-    obj=dict(schema_version=1,subject=subject,as_of=DATE,phases=phases,coverage=CHECKS,guidance=guidance,tables=tables,claims=claims,evidence=evs,gaps=gaps,sources=list(sources.values()))
+    obj=dict(schema_version=1,subject=subject,as_of=research_date,phases=phases,coverage=CHECKS,guidance=guidance,tables=tables,claims=claims,evidence=evs,gaps=gaps,sources=list(sources.values()))
     return obj,retrievals
 
 NAVY='163148'; TEAL='07665F'; INK='213847'; GOLD='A95D14'
@@ -225,6 +242,7 @@ GUIDES={
 'Citations':'Use the record ID to return to the finding. Each row opens one cited source.',
 'Research Queue':'Open questions and the next records to consult. Priority indicates where additional evidence would help most.'}
 def style_workbook(path,report,slug,obj,*,profile_label=None):
+    research_date=datetime.date.fromisoformat(obj["as_of"])
     wb=load_workbook(path)
     wmap={'ID':10,'Topic':29,'Claim type':18,'Career phase':26,'Coverage item':26,'Disposition':21,'Finding / value':68,'Finding':65,'Statement':65,'Title':47,'Passage paraphrase':68,'URL':18,'Locator':38,'Institution / author':31,'Source class and limits':44,'Claim ID':18,'Evidence ID':19,'Review status':22,'Evidence review':20,'All citations':17,'Claim details':16,'Evidence':23,'Context IDs':24,'House / route':24,'Opponent':23,'Constituency':25,'Year':13,'Result':16,'Vote share':14,'Gap':46,'Next action':48,'Event':30,'Position / institution':31,'Matter':30,'Theme':30,'Initiative / decision':32,'Candidate votes':17,'Signed vote margin':18,'Review note':46}
     for no,ws in enumerate(wb,1):
@@ -256,7 +274,7 @@ def style_workbook(path,report,slug,obj,*,profile_label=None):
             ws.row_dimensions[ln].height=ht
         band(1,1,lead,f'{obj["subject"]}    /    {name}',NAVY,'FFFFFF',18,39)
         series=profile_label or series_label(slug)
-        band(2,1,lead-1,f'INDIAN POLITICS     /     {series}      /      RESEARCHED 12 DEC 2026      /      SHEET {no:02d}', 'D8EDE8',TEAL,10,25)
+        band(2,1,lead-1,f'INDIAN POLITICS     /     {series}      /      RESEARCHED {research_date.strftime("%d %b %Y").upper()}      /      SHEET {no:02d}', 'D8EDE8',TEAL,10,25)
         to='Career Timeline' if no==1 else 'Overview'
         band(2,lead,lead,'Timeline' if no==1 else 'Overview','D8EDE8',TEAL,10,25,"'"+to+"'!A1")
         band(3,1,lead,GUIDES[name],'ECF3F5','38556A',10,30)
@@ -272,9 +290,9 @@ def style_workbook(path,report,slug,obj,*,profile_label=None):
             if name in ['Claims','Evidence'] and 'Evidence' in headers and cell('Evidence').value:
                 cell('Evidence').value=str(cell('Evidence').value).split(';')[0]+'  ('+str(len(str(cell('Evidence').value).split(';')))+')'
             if name=='Sources':
-                cell('Access date').value=datetime.date.fromisoformat(DATE);cell('Access date').number_format='d mmm yyyy'
+                cell('Access date').value=research_date;cell('Access date').number_format='d mmm yyyy'
             if name=='Evidence':
-                cell('Reviewed at').value=datetime.date.fromisoformat(DATE);cell('Reviewed at').number_format='d mmm yyyy'
+                cell('Reviewed at').value=research_date;cell('Reviewed at').number_format='d mmm yyyy'
             if name=='Context & Constraints' and cell('Disposition').value=='Evidence not found':
                 cell('Evidence review').value='Evidence gap'
             if 'Evidence review' in headers and cell('Evidence review').value=='Review incomplete':
@@ -346,9 +364,8 @@ def main(slug):
 if __name__=='__main__':
     check='--check' in sys.argv
     args=[a for a in sys.argv[1:] if a!='--check']
-    groups={'--batch2':BATCH2,'--batch3':BATCH3,'--batch4':BATCH4,'--1960s':SERIES_1960S,
-            '--1960s-batch1':FIRST_1960S,'--1960s-batch2':SECOND_1960S,
-            '--1960s-batch3':THIRD_1960S}
+    groups={'--batch2':BATCH2,'--batch3':BATCH3,'--batch4':BATCH4,'--1960s':SERIES_1960S}
+    groups.update({f'--1960s-batch{i}':group for i,group in enumerate(BATCHES_1960S,1)})
     targets=groups.get(args[0],args) if len(args)==1 else args
     targets=targets or (SUBJECTS if check else SERIES_1950S)
     unknown=set(targets)-set(SUBJECTS)

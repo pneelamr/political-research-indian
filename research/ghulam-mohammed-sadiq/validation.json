@@ -1,0 +1,111 @@
+{
+  "subject": "Ghulam Mohammed Sadiq",
+  "file": "Ghulam_Mohammed_Sadiq_Political_Research.xlsx",
+  "workbook_sha256": "6b378e44813c5369d121eb1d28b1ef242e1a1cafb801d2b8dc632d160aa67289",
+  "checks": {
+    "structure": "PASS",
+    "provenance_integrity": "PASS",
+    "arithmetic": "PASS: expectations calculated independently in Python",
+    "application_recalculation": "PASS",
+    "visual_inspection": "PASS for sampled regions in Numbers. See qa_review.json.",
+    "passage_review": {
+      "Supported": 118,
+      "Partially supported": 7,
+      "Not reviewed": 1
+    },
+    "visible_record_ids": "PASS"
+  },
+  "evidence": {
+    "registered_fields": 126,
+    "status_counts": {
+      "Supported": 118,
+      "Partially supported": 7,
+      "Not reviewed": 1
+    },
+    "note": "These are review units, not a percentage of historical truth or complete atomic-claim coverage."
+  },
+  "sheets": {
+    "Overview": 17,
+    "Context & Constraints": 40,
+    "Career Timeline": 33,
+    "Elections": 5,
+    "Offices & Party": 9,
+    "Policy & Governance": 9,
+    "Ideas & Political Method": 7,
+    "Controversies": 8,
+    "Legacy & Assessments": 4,
+    "Sources": 34,
+    "Claims": 126,
+    "Evidence": 242,
+    "Citations": 238,
+    "Research Queue": 5
+  },
+  "hyperlinks_checked": 2114,
+  "formula_checks": [
+    {
+      "sheet": "Elections",
+      "cell": "P10",
+      "formula": "=L10-O10",
+      "expected": 6715,
+      "record_id": "E05",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Overview",
+      "cell": "C15",
+      "formula": "=COUNTIF(Claims!D6:D131,\"Supported\")",
+      "expected": 118,
+      "record_id": "QA01",
+      "column": "Finding / value"
+    },
+    {
+      "sheet": "Overview",
+      "cell": "C16",
+      "formula": "=COUNTA(Claims!A6:A131)",
+      "expected": 126,
+      "record_id": "QA02",
+      "column": "Finding / value"
+    }
+  ],
+  "limitations": [
+    "External URL destinations match the source register. Availability can change.",
+    "Formulas recalculate on opening.",
+    "A citation can support one part of a compound finding. Evidence is considered jointly."
+  ],
+  "link_types": {
+    "internal": 1600,
+    "external": 514
+  },
+  "sources": 34,
+  "open_questions": 5,
+  "application": {
+    "engine": "Numbers Creator Studio",
+    "export_sha256": "286b8b4d8cc29111a3089a487f7fa47380162f98209bd5bea23fadacfc9fc29f",
+    "results": [
+      {
+        "record_id": "E05",
+        "sheet": "Elections",
+        "cell": "P10",
+        "engine_value": 6715
+      },
+      {
+        "record_id": "QA01",
+        "sheet": "Overview",
+        "cell": "C15",
+        "engine_value": 118
+      },
+      {
+        "record_id": "QA02",
+        "sheet": "Overview",
+        "cell": "C16",
+        "engine_value": 126
+      }
+    ]
+  },
+  "visual_review": {
+    "workbook_sha256": "6b378e44813c5369d121eb1d28b1ef242e1a1cafb801d2b8dc632d160aa67289",
+    "regions": 21,
+    "engine": "Numbers Creator Studio",
+    "record": "qa_review.json"
+  }
+}
