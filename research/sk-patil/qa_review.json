@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-12",
+  "engine": "Numbers Creator Studio",
+  "workbook_sha256": "68f868f981f194cfb0ee0d7ec2fc6e532569ab7af735bec11417bf1f09af5c4d",
+  "rendered_pdf_sha256": "ecdc2c89993f97a312f4ee7f60fd5302898a8a0b2e2dfcf6f5fd8b2a45fbbad1",
+  "contact_sheet_sha256": "db827fa2f050ec01fc38ce8be38f2a66081002d3a1344cef04f98cd2d51c0a84",
+  "inspected_regions": {
+    "Overview": [
+      "Top, headers and first rows"
+    ],
+    "Context & Constraints": [
+      "Top, headers and first rows",
+      "Middle"
+    ],
+    "Career Timeline": [
+      "Top, headers and first rows"
+    ],
+    "Elections": [
+      "Top, headers and first rows"
+    ],
+    "Offices & Party": [
+      "Top, headers and first rows"
+    ],
+    "Policy & Governance": [
+      "Top, headers and first rows"
+    ],
+    "Ideas & Political Method": [
+      "Top, headers and first rows"
+    ],
+    "Controversies": [
+      "Top, headers and first rows"
+    ],
+    "Legacy & Assessments": [
+      "Top, headers and first rows"
+    ],
+    "Sources": [
+      "Top, headers and first rows",
+      "Bottom"
+    ],
+    "Claims": [
+      "Top, headers and first rows",
+      "Middle"
+    ],
+    "Evidence": [
+      "Top, headers and first rows",
+      "Middle",
+      "Bottom"
+    ],
+    "Citations": [
+      "Top, headers and first rows",
+      "Middle",
+      "Bottom"
+    ],
+    "Research Queue": [
+      "Top, headers and first rows"
+    ]
+  },
+  "result": "All 14 worksheet openings and seven further samples showed aligned columns, intact headers and no visible in-cell overlap. Substantive record IDs were present in the PDF text.",
+  "scope": "Contact-sheet review of visible columns from Numbers PDF exports. Some rows cross the sample edges. Unsampled text, Excel and Google Sheets were outside the review.",
+  "additional_review": {
+    "regions": "Top of Elections with the 1967 Bombay South record and expanded vote totals, shares, comparator and signed margin.",
+    "input_sha256": "d1d05f78b813392d3a175e5cf3a75250fe18965a78c96b228317a21244c8327d",
+    "pdf_sha256": "e7ebc8f14e447968d42386d186b0f19e88ce0b6d6feae630704d5e9cdf03f906"
+  }
+}

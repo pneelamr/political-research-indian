@@ -57,7 +57,7 @@ BATCH4={
 }
 SUBJECTS.update(BATCH4)
 SERIES_1950S=SUBJECTS.copy()
-SERIES_1960S={
+FIRST_1960S={
     'gulzarilal-nanda':'Gulzarilal_Nanda',
     'zakir-husain':'Zakir_Husain',
     'vv-giri':'V_V_Giri',
@@ -69,12 +69,26 @@ SERIES_1960S={
     'gayatri-devi':'Gayatri_Devi',
     'biju-patnaik':'Biju_Patnaik',
 }
+SECOND_1960S={
+    'swaran-singh':'Swaran_Singh',
+    'fakhruddin-ali-ahmed':'Fakhruddin_Ali_Ahmed',
+    'atulya-ghosh':'Atulya_Ghosh',
+    'sk-patil':'S_K_Patil',
+    'george-fernandes':'George_Fernandes',
+    'minoo-masani':'Minoo_Masani',
+    'vijaya-raje-scindia':'Vijaya_Raje_Scindia',
+    'p-sundarayya':'P_Sundarayya',
+    'karpoori-thakur':'Karpoori_Thakur',
+    'nandini-satpathy':'Nandini_Satpathy',
+}
+SERIES_1960S={**FIRST_1960S,**SECOND_1960S}
 SUBJECTS.update(SERIES_1960S)
 
 def series_label(slug):
     if slug in SERIES_1960S:
         number=list(SERIES_1960S).index(slug)+1
-        return f'1960s   •   BATCH 1   /   {number:02d}'
+        batch=2 if slug in SECOND_1960S else 1
+        return f'1960s   •   BATCH {batch}   /   {number:02d}'
     number=list(SERIES_1950S).index(slug)+1
     batch=4 if slug in BATCH4 else 3 if slug in BATCH3 else 2 if slug in BATCH2 else 1
     return f'1950s   •   BATCH {batch}   /   {number:02d}' if batch>1 else f'1950s SERIES      •      {number:02d} OF 10'
@@ -317,7 +331,8 @@ def main(slug):
 if __name__=='__main__':
     check='--check' in sys.argv
     args=[a for a in sys.argv[1:] if a!='--check']
-    groups={'--batch2':BATCH2,'--batch3':BATCH3,'--batch4':BATCH4,'--1960s':SERIES_1960S}
+    groups={'--batch2':BATCH2,'--batch3':BATCH3,'--batch4':BATCH4,'--1960s':SERIES_1960S,
+            '--1960s-batch1':FIRST_1960S,'--1960s-batch2':SECOND_1960S}
     targets=groups.get(args[0],args) if len(args)==1 else args
     targets=targets or (SUBJECTS if check else SERIES_1950S)
     unknown=set(targets)-set(SUBJECTS)

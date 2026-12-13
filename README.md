@@ -1,12 +1,12 @@
 # Indian Political Research
 
-Explore **72 Excel workbooks** on Indian political figures. Each profile follows a career through elections, public office, policy decisions, controversies and competing assessments of the figure’s legacy.
+Explore **82 Excel workbooks** on Indian political figures. Each profile follows a career through elections, public office, policy decisions, controversies and competing assessments of the figure’s legacy.
 
 [1950s series](#indian-politics-in-the-1950s) · [1960s series](#indian-politics-in-the-1960s) · [Other profiles](#other-profiles) · [How to use](#how-to-use) · [Evidence and limitations](#evidence-and-limitations) · [Rebuilding and checking](#rebuilding-and-checking)
 
 ## Workbooks
 
-The collection includes **40 profiles in the 1950s series**, **10 in the 1960s series** and **22 other profiles**. Together they contain 2,193 source entries. A document can have separate entries for different passages or profiles.
+The collection includes **40 profiles in the 1950s series**, **20 in the 1960s series** and **22 other profiles**. Together they contain 2,468 source entries. A document can have separate entries for different passages or profiles.
 
 ### Indian politics in the 1950s
 
@@ -82,9 +82,17 @@ These 40 profiles cover each figure’s full career, with a focus on the 1950s. 
 
 ### Indian politics in the 1960s
 
+The 20 profiles in this series follow full careers, with a focus on the 1960s. The research date is 12 December 2026.
+
+| Browse | First and last profiles | Workbooks | Source entries | Formulas checked |
+| --- | --- | ---: | ---: | ---: |
+| [Batch 1](#1960s-batch-1) | Gulzarilal Nanda to Biju Patnaik | 10 | 290 | 79 |
+| [Batch 2](#1960s-batch-2) | Swaran Singh to Nandini Satpathy | 10 | 275 | 88 |
+| **Total** | | **20** | **565** | **167** |
+
 #### Ten figures to follow
 
-These ten figures shaped national leadership, food policy, opposition politics and state governments. The guide draws on seven existing profiles and three new ones, with one event for each figure in chronological order.
+These ten figures shaped national leadership, food policy, opposition politics and state governments. The guide draws on seven profiles from the 1950s series and three from the first 1960s batch, with one event for each figure in chronological order.
 
 | Year | Figure | Why this moment mattered |
 | --- | --- | --- |
@@ -99,9 +107,9 @@ These ten figures shaped national leadership, food policy, opposition politics a
 | 1969 | [Morarji Desai](Morarji_Desai_Political_Research.xlsx) | Desai [resigned as deputy prime minister](https://www.pmindia.gov.in/en/former_pm/shri-morarji-desai-2/) in July after Gandhi took the finance portfolio from him. |
 | 1969 | [V. V. Giri](V_V_Giri_Political_Research.xlsx) | With Gandhi’s backing, Giri [defeated the official Congress candidate](https://indianexpress.com/article/explained/congress-split-and-garibi-hatao-last-poll-before-emergency-9297825/) for president. The party split in November. |
 
-#### New 1960s profiles
+#### 1960s batch 1
 
-These ten career studies cover national succession, food policy, party organisation and state coalitions. The research date is 12 December 2026.
+These ten career studies cover national succession, food policy, party organisation and state coalitions.
 
 | Workbook | A starting point for the 1960s | Source entries | Checks |
 | --- | --- | ---: | --- |
@@ -115,6 +123,23 @@ These ten career studies cover national succession, food policy, party organisat
 | [Deendayal Upadhyaya](Deendayal_Upadhyaya_Political_Research.xlsx) | The 1965 Integral Humanism lectures and the Jana Sangh’s 1967 coalition strategy | 30 | [Validation](research/deendayal-upadhyaya/validation.json) |
 | [Gayatri Devi of Jaipur](Gayatri_Devi_Political_Research.xlsx) | Swatantra’s Jaipur victories and the contrasting result in the 1967 Malpura Assembly contest | 34 | [Validation](research/gayatri-devi/validation.json) |
 | [Biju Patnaik](Biju_Patnaik_Political_Research.xlsx) | The 1961 Orissa election, the development of Paradip port and the 1963 Kamaraj Plan | 32 | [Validation](research/biju-patnaik/validation.json) |
+
+#### 1960s batch 2
+
+For two accounts of the same election, compare [S. K. Patil](S_K_Patil_Political_Research.xlsx) with [George Fernandes](George_Fernandes_Political_Research.xlsx). In Bombay South in 1967, Fernandes won 147,841 votes to Patil’s 118,407. The **Elections** sheets show the 29,434-vote margin from each candidate’s perspective.
+
+| Workbook | A starting point for the 1960s | Source entries | Checks |
+| --- | --- | ---: | --- |
+| [Swaran Singh](Swaran_Singh_Political_Research.xlsx) | The six rounds of Kashmir talks he led as railways minister in 1962–63 | 30 | [Validation](research/swaran-singh/validation.json) |
+| [Fakhruddin Ali Ahmed](Fakhruddin_Ali_Ahmed_Political_Research.xlsx) | The 1969 debate on monopolies and his removal from the Congress Working Committee | 29 | [Validation](research/fakhruddin-ali-ahmed/validation.json) |
+| [Atulya Ghosh](Atulya_Ghosh_Political_Research.xlsx) | The succession in West Bengal in 1962 and the Congress leaders known as the Syndicate | 28 | [Validation](research/atulya-ghosh/validation.json) |
+| [S. K. Patil](S_K_Patil_Political_Research.xlsx) | Railway fares and freight policy before his 1967 defeat in Bombay South | 24 | [Validation](research/sk-patil/validation.json) |
+| [George Fernandes](George_Fernandes_Political_Research.xlsx) | How municipal politics and transport unions helped a socialist challenger win Bombay South | 27 | [Validation](research/george-fernandes/validation.json) |
+| [Minoo Masani](Minoo_Masani_Political_Research.xlsx) | The 1963 Rajkot by-election and Swatantra’s emergence as the largest opposition party in 1967 | 23 | [Validation](research/minoo-masani/validation.json) |
+| [Vijaya Raje Scindia](Vijaya_Raje_Scindia_Political_Research.xlsx) | Winning Guna for Swatantra and Karera for the Jana Sangh six days apart in 1967 | 28 | [Validation](research/vijaya-raje-scindia/validation.json) |
+| [P. Sundarayya](P_Sundarayya_Political_Research.xlsx) | The 1964 Communist split and his election as the first general secretary of the CPI(M) | 25 | [Validation](research/p-sundarayya/validation.json) |
+| [Karpoori Thakur](Karpoori_Thakur_Political_Research.xlsx) | Bihar’s 1967 coalition and the decision to let pupils pass Class X without passing English | 24 | [Validation](research/karpoori-thakur/validation.json) |
+| [Nandini Satpathy](Nandini_Satpathy_Political_Research.xlsx) | Her defence of state planning in 1964 and parliamentary scrutiny of broadcasting policy in 1966 | 37 | [Validation](research/nandini-satpathy/validation.json) |
 
 ### Other profiles
 
@@ -154,7 +179,7 @@ A dash marks a workbook without a separate validation report. Source counts come
 
 ## Workbook structure
 
-All 72 workbooks share these ten worksheets.
+All 82 workbooks share these ten worksheets.
 
 | Worksheet | Coverage |
 | --- | --- |
@@ -169,7 +194,7 @@ All 72 workbooks share these ten worksheets.
 | Legacy & Assessments | Attributed interpretations and competing assessments |
 | Sources | Citation register and source-quality notes |
 
-The 50 profiles in the two decade series and 17 other profiles also include **Claims**, **Evidence**, **Citations** and **Research Queue**.
+The 60 profiles in the two decade series and 17 other profiles also include **Claims**, **Evidence**, **Citations** and **Research Queue**.
 
 Priyanka Gandhi Vadra’s workbook adds **Citations** as its eleventh sheet. To find the sources for a specific finding, filter **Record ID** using the finding’s ID, such as `O01`. The sheet contains 118 citations for 64 records. The **Review status** and **Caution / research gap** columns appear alongside each finding.
 
@@ -181,7 +206,13 @@ For a disputed finding, check the date, the authority responsible and the latest
 
 The 1950s series has **135 open research questions**. Examples include the ballot label in V. K. Krishna Menon’s 1969 Midnapore by-election and the official tally for J. B. Kripalani’s 1967 Guna by-election. Both workbooks flag provisional figures.
 
-The 1960s series has **42 open research questions**. For example, the available results confirm Deendayal Upadhyaya’s 1963 Jaunpur defeat but leave the vote totals unresolved. Biju Patnaik’s 1974 Rajnagar figures remain provisional. Of 1,205 registered fields, 1,090 have passage support or a documented basis for analysis, 46 have partial support and 69 are marked **Not reviewed**.
+The 1960s series has **84 open research questions**. The records confirm Deendayal Upadhyaya’s defeat at Jaunpur and Minoo Masani’s win at Rajkot in 1963. The exact by-election counts remain open. Biju Patnaik’s 1974 Rajnagar figures and Nandini Satpathy’s 1974 Dhenkanal figures remain provisional.
+
+| Review of registered fields | Fields | Supported | Partially supported | Not reviewed | Open questions |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 1960s batch 1 | 1,205 | 1,090 | 46 | 69 | 42 |
+| 1960s batch 2 | 1,225 | 1,119 | 51 | 55 | 42 |
+| **1960s total** | **2,430** | **2,209** | **97** | **124** | **84** |
 
 ## Rebuilding and checking
 
@@ -205,9 +236,11 @@ The [series builder](research/1950s/build.py) reads the [1950s notes](research/1
 | Rebuild 1950s batch 3 | `python research/1950s/build.py --batch3` |
 | Rebuild 1950s batch 4 | `python research/1950s/build.py --batch4` |
 | Rebuild all 40 profiles in the 1950s series | `python research/1950s/build.py` |
-| Rebuild all 10 profiles in the 1960s series | `python research/1950s/build.py --1960s` |
+| Rebuild 1960s batch 1 | `python research/1950s/build.py --1960s-batch1` |
+| Rebuild 1960s batch 2 | `python research/1950s/build.py --1960s-batch2` |
+| Rebuild all 20 profiles in the 1960s series | `python research/1950s/build.py --1960s` |
 
-Numbers Creator Studio recalculated copies of the workbooks. All 184 formulas in the 1950s series and all 79 in the 1960s series matched the expected values. Visual review sampled all 560 worksheets in the 1950s series and all 140 in the 1960s series. The 1960s review included an expanded view of Zakir Husain’s election totals.
+Numbers Creator Studio recalculated copies of the workbooks. All 184 formulas in the 1950s series and all 167 in the 1960s series matched the expected values. Visual review sampled all 560 worksheets in the 1950s series and all 280 in the 1960s series. The 1960s review included expanded views of election results for Zakir Husain, S. K. Patil and George Fernandes.
 
 Each profile’s `validation.json` records the workbook hash and check results. The adjacent `qa_review.json` identifies the sampled regions. Viewers that rely on cached values may display blank formula cells until a spreadsheet application recalculates them.
 
