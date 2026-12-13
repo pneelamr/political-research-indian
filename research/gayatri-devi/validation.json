@@ -1,0 +1,153 @@
+{
+  "subject": "Gayatri Devi of Jaipur",
+  "file": "Gayatri_Devi_Political_Research.xlsx",
+  "workbook_sha256": "581b03e1c84606c2e142ce3d4fce66f114ae33a1a3abb3d676059ee28a99018a",
+  "checks": {
+    "structure": "PASS",
+    "provenance_integrity": "PASS",
+    "arithmetic": "PASS: expectations calculated independently in Python",
+    "application_recalculation": "PASS",
+    "visual_inspection": "PASS for sampled regions in Numbers. See qa_review.json.",
+    "passage_review": {
+      "Supported": 98,
+      "Partially supported": 7,
+      "Not reviewed": 5
+    },
+    "visible_record_ids": "PASS"
+  },
+  "evidence": {
+    "registered_fields": 110,
+    "status_counts": {
+      "Supported": 98,
+      "Partially supported": 7,
+      "Not reviewed": 5
+    },
+    "note": "These are review units, not a percentage of historical truth or complete atomic-claim coverage."
+  },
+  "sheets": {
+    "Overview": 16,
+    "Context & Constraints": 40,
+    "Career Timeline": 17,
+    "Elections": 4,
+    "Offices & Party": 6,
+    "Policy & Governance": 8,
+    "Ideas & Political Method": 5,
+    "Controversies": 8,
+    "Legacy & Assessments": 3,
+    "Sources": 34,
+    "Claims": 110,
+    "Evidence": 226,
+    "Citations": 211,
+    "Research Queue": 4
+  },
+  "hyperlinks_checked": 1887,
+  "formula_checks": [
+    {
+      "sheet": "Elections",
+      "cell": "P6",
+      "formula": "=L6-O6",
+      "expected": 157692,
+      "record_id": "E01",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Elections",
+      "cell": "P7",
+      "formula": "=L7-O7",
+      "expected": 94251,
+      "record_id": "E02",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Elections",
+      "cell": "P8",
+      "formula": "=L8-O8",
+      "expected": -9020,
+      "record_id": "E03",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Elections",
+      "cell": "P9",
+      "formula": "=L9-O9",
+      "expected": 50644,
+      "record_id": "E04",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Overview",
+      "cell": "C14",
+      "formula": "=COUNTIF(Claims!D6:D115,\"Supported\")",
+      "expected": 98,
+      "record_id": "QA01",
+      "column": "Finding / value"
+    },
+    {
+      "sheet": "Overview",
+      "cell": "C15",
+      "formula": "=COUNTA(Claims!A6:A115)",
+      "expected": 110,
+      "record_id": "QA02",
+      "column": "Finding / value"
+    }
+  ],
+  "limitations": [
+    "External URL destinations match the source register. Availability can change.",
+    "Formulas recalculate on opening.",
+    "A citation can support one part of a compound finding. Evidence is considered jointly."
+  ],
+  "link_types": {
+    "internal": 1416,
+    "external": 471
+  },
+  "sources": 34,
+  "open_questions": 4,
+  "application": {
+    "engine": "Numbers Creator Studio",
+    "export_sha256": "365dfffb91b0356b1d3bbf87f6b685e97cde8582ff7814ed16125c541a36b0ea",
+    "results": [
+      {
+        "record_id": "E01",
+        "sheet": "Elections",
+        "cell": "P6",
+        "engine_value": 157692
+      },
+      {
+        "record_id": "E02",
+        "sheet": "Elections",
+        "cell": "P7",
+        "engine_value": 94251
+      },
+      {
+        "record_id": "E03",
+        "sheet": "Elections",
+        "cell": "P8",
+        "engine_value": -9020
+      },
+      {
+        "record_id": "E04",
+        "sheet": "Elections",
+        "cell": "P9",
+        "engine_value": 50644
+      },
+      {
+        "record_id": "QA01",
+        "sheet": "Overview",
+        "cell": "C14",
+        "engine_value": 98
+      },
+      {
+        "record_id": "QA02",
+        "sheet": "Overview",
+        "cell": "C15",
+        "engine_value": 110
+      }
+    ]
+  },
+  "visual_review": {
+    "workbook_sha256": "581b03e1c84606c2e142ce3d4fce66f114ae33a1a3abb3d676059ee28a99018a",
+    "regions": 21,
+    "engine": "Numbers Creator Studio",
+    "record": "qa_review.json"
+  }
+}

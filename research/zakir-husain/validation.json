@@ -1,0 +1,123 @@
+{
+  "subject": "Zakir Husain",
+  "file": "Zakir_Husain_Political_Research.xlsx",
+  "workbook_sha256": "62424ad72937aac20bd40aa3e070ac207a5a563199941f97231fa365c38329dc",
+  "checks": {
+    "structure": "PASS",
+    "provenance_integrity": "PASS",
+    "arithmetic": "PASS: expectations calculated independently in Python",
+    "application_recalculation": "PASS",
+    "visual_inspection": "PASS for sampled regions in Numbers. See qa_review.json.",
+    "passage_review": {
+      "Supported": 98,
+      "Not reviewed": 5
+    },
+    "visible_record_ids": "PASS"
+  },
+  "evidence": {
+    "registered_fields": 103,
+    "status_counts": {
+      "Supported": 98,
+      "Not reviewed": 5
+    },
+    "note": "These are review units, not a percentage of historical truth or complete atomic-claim coverage."
+  },
+  "sheets": {
+    "Overview": 16,
+    "Context & Constraints": 40,
+    "Career Timeline": 19,
+    "Elections": 4,
+    "Offices & Party": 8,
+    "Policy & Governance": 6,
+    "Ideas & Political Method": 4,
+    "Controversies": 5,
+    "Legacy & Assessments": 3,
+    "Sources": 21,
+    "Claims": 103,
+    "Evidence": 202,
+    "Citations": 190,
+    "Research Queue": 4
+  },
+  "hyperlinks_checked": 1714,
+  "formula_checks": [
+    {
+      "sheet": "Elections",
+      "cell": "P8",
+      "formula": "=L8-O8",
+      "expected": 554,
+      "record_id": "E03",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Elections",
+      "cell": "P9",
+      "formula": "=L9-O9",
+      "expected": 107273,
+      "record_id": "E04",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Overview",
+      "cell": "C14",
+      "formula": "=COUNTIF(Claims!D6:D108,\"Supported\")",
+      "expected": 98,
+      "record_id": "QA01",
+      "column": "Finding / value"
+    },
+    {
+      "sheet": "Overview",
+      "cell": "C15",
+      "formula": "=COUNTA(Claims!A6:A108)",
+      "expected": 103,
+      "record_id": "QA02",
+      "column": "Finding / value"
+    }
+  ],
+  "limitations": [
+    "External URL destinations match the source register. Availability can change.",
+    "Formulas recalculate on opening.",
+    "A citation can support one part of a compound finding. Evidence is considered jointly."
+  ],
+  "link_types": {
+    "internal": 1301,
+    "external": 413
+  },
+  "sources": 21,
+  "open_questions": 4,
+  "application": {
+    "engine": "Numbers Creator Studio",
+    "export_sha256": "6f45ab8402124b22764250918976d41d210334a15e037b460739480051bd9bcf",
+    "results": [
+      {
+        "record_id": "E03",
+        "sheet": "Elections",
+        "cell": "P8",
+        "engine_value": 554
+      },
+      {
+        "record_id": "E04",
+        "sheet": "Elections",
+        "cell": "P9",
+        "engine_value": 107273
+      },
+      {
+        "record_id": "QA01",
+        "sheet": "Overview",
+        "cell": "C14",
+        "engine_value": 98
+      },
+      {
+        "record_id": "QA02",
+        "sheet": "Overview",
+        "cell": "C15",
+        "engine_value": 103
+      }
+    ]
+  },
+  "visual_review": {
+    "workbook_sha256": "62424ad72937aac20bd40aa3e070ac207a5a563199941f97231fa365c38329dc",
+    "regions": 22,
+    "engine": "Numbers Creator Studio",
+    "record": "qa_review.json"
+  }
+}

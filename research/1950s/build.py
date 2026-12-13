@@ -1,6 +1,7 @@
-"""Build one or more 1950s profiles from the reviewed, pipe-delimited notes.
+"""Build decade profiles from the reviewed, pipe-delimited notes.
 
-Usage: python research/1950s/build.py [slug ...]. Rebuilding resets app checks.
+Pass named slugs or --1960s. The default build covers the 1950s.
+Use --check to validate records without resetting application checks.
 """
 import sys, json, re, hashlib, textwrap, collections, datetime, zipfile
 from pathlib import Path
@@ -55,6 +56,29 @@ BATCH4={
     'feroze-gandhi':'Feroze_Gandhi',
 }
 SUBJECTS.update(BATCH4)
+SERIES_1950S=SUBJECTS.copy()
+SERIES_1960S={
+    'gulzarilal-nanda':'Gulzarilal_Nanda',
+    'zakir-husain':'Zakir_Husain',
+    'vv-giri':'V_V_Giri',
+    'c-subramaniam':'C_Subramaniam',
+    's-nijalingappa':'S_Nijalingappa',
+    'charan-singh':'Chaudhary_Charan_Singh',
+    'jyoti-basu':'Jyoti_Basu',
+    'deendayal-upadhyaya':'Deendayal_Upadhyaya',
+    'gayatri-devi':'Gayatri_Devi',
+    'biju-patnaik':'Biju_Patnaik',
+}
+SUBJECTS.update(SERIES_1960S)
+
+def series_label(slug):
+    if slug in SERIES_1960S:
+        number=list(SERIES_1960S).index(slug)+1
+        return f'1960s   •   BATCH 1   /   {number:02d}'
+    number=list(SERIES_1950S).index(slug)+1
+    batch=4 if slug in BATCH4 else 3 if slug in BATCH3 else 2 if slug in BATCH2 else 1
+    return f'1950s   •   BATCH {batch}   /   {number:02d}' if batch>1 else f'1950s SERIES      •      {number:02d} OF 10'
+
 NAMES=dict(zip("VXTEOPICL",['Overview','Context & Constraints','Career Timeline','Elections','Offices & Party','Policy & Governance','Ideas & Political Method','Controversies','Legacy & Assessments']))
 LABEL=dict(zip(NAMES, ['Topic','Coverage item','Event','Constituency','Position / institution','Initiative / decision','Topic','Matter','Theme']))
 CHECKS={'Era':['Party system','Constitutional and institutional environment','Electoral environment','Economic regime','International system','Media and campaign environment','Political organization','Social environment','State structure and political geography','Evidence environment'],
@@ -63,7 +87,8 @@ TYPES={'f':'Recorded fact','p':'Attributed position','a':'Analysis','g':'Evidenc
 def dump(path,obj):
     path.write_text(json.dumps(obj,ensure_ascii=False,indent=2)+'\n')
 def parse(slug):
-    file=D/(slug+'.txt')
+    directory=D.parent/'1960s' if slug in SERIES_1960S else D
+    file=directory/(slug+'.txt')
     parts=[[s.strip() for s in x.split('|')] for x in file.read_text().splitlines() if x.strip() and not x.strip().startswith('#')]
     _,subject,*phases=next(p for p in parts if p[0]=='M')
     sources={}; retrievals=[]; evs=[]; claims=[]; gaps=[]; tables={}
@@ -154,11 +179,6 @@ def parse(slug):
     obj=dict(schema_version=1,subject=subject,as_of=DATE,phases=phases,coverage=CHECKS,guidance=guidance,tables=tables,claims=claims,evidence=evs,gaps=gaps,sources=list(sources.values()))
     return obj,retrievals
 
-if __name__=='__main__' and '--check' in sys.argv:
-    for slug in SUBJECTS:
-        if (D/(slug+'.txt')).exists():
-            o,r=parse(slug);print(slug,len(rw.validate_data(o,r)),collections.Counter(c['status'] for c in o['claims']))
-    sys.exit()
 NAVY='163148'; TEAL='07665F'; INK='213847'; GOLD='A95D14'
 GUIDES={
 'Overview':'Start here. Follow All citations for sources or Claims for the evidence behind a finding.',
@@ -206,9 +226,7 @@ def style_workbook(path,report,slug,obj):
             c.alignment=Alignment(vertical='center',horizontal='left',wrap_text=True,indent=1)
             ws.row_dimensions[ln].height=ht
         band(1,1,lead,f'{obj["subject"]}    /    {name}',NAVY,'FFFFFF',18,39)
-        number=list(SUBJECTS).index(slug)+1
-        batch=4 if slug in BATCH4 else 3 if slug in BATCH3 else 2 if slug in BATCH2 else 1
-        series=f'1950s   •   BATCH {batch}   /   {number:02d}' if batch>1 else f'1950s SERIES      •      {number:02d} OF 10'
+        series=series_label(slug)
         band(2,1,lead-1,f'INDIAN POLITICS     /     {series}      /      RESEARCHED 12 DEC 2026      /      SHEET {no:02d}', 'D8EDE8',TEAL,10,25)
         to='Career Timeline' if no==1 else 'Overview'
         band(2,lead,lead,'Timeline' if no==1 else 'Overview','D8EDE8',TEAL,10,25,"'"+to+"'!A1")
@@ -293,9 +311,21 @@ def main(slug):
     dump(folder/'research.json',obj);dump(folder/'retrievals.json',retr)
     report=rw.build(obj,retr,out,folder/'validation.json')
     report=style_workbook(out,report,slug,obj)
+    report['file']=out.name
     dump(folder/'validation.json',report)
     print(slug,report['evidence']['status_counts'],len(report['formula_checks']),'formulas',out.stat().st_size,'bytes',flush=True)
 if __name__=='__main__':
-    args=sys.argv[1:]
-    targets={'--batch2':BATCH2,'--batch3':BATCH3,'--batch4':BATCH4}.get(args[0]) if len(args)==1 else None
-    for slug in (targets or args or SUBJECTS): main(slug)
+    check='--check' in sys.argv
+    args=[a for a in sys.argv[1:] if a!='--check']
+    groups={'--batch2':BATCH2,'--batch3':BATCH3,'--batch4':BATCH4,'--1960s':SERIES_1960S}
+    targets=groups.get(args[0],args) if len(args)==1 else args
+    targets=targets or (SUBJECTS if check else SERIES_1950S)
+    unknown=set(targets)-set(SUBJECTS)
+    if unknown:
+        sys.exit('Unknown profile or option: '+', '.join(sorted(unknown)))
+    for slug in targets:
+        if check:
+            o,r=parse(slug)
+            print(slug,len(rw.validate_data(o,r)),collections.Counter(c['status'] for c in o['claims']))
+        else:
+            main(slug)

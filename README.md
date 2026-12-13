@@ -1,12 +1,12 @@
 # Indian Political Research
 
-Explore **62 Excel workbooks** on Indian political figures. Each profile follows a career through elections, public office, policy decisions, controversies and competing assessments of the figure’s legacy.
+Explore **72 Excel workbooks** on Indian political figures. Each profile follows a career through elections, public office, policy decisions, controversies and competing assessments of the figure’s legacy.
 
-[1950s series](#indian-politics-in-the-1950s) · [Other profiles](#other-profiles) · [How to use](#how-to-use) · [Evidence and limitations](#evidence-and-limitations) · [Rebuilding and checking](#rebuilding-and-checking)
+[1950s series](#indian-politics-in-the-1950s) · [1960s series](#indian-politics-in-the-1960s) · [Other profiles](#other-profiles) · [How to use](#how-to-use) · [Evidence and limitations](#evidence-and-limitations) · [Rebuilding and checking](#rebuilding-and-checking)
 
 ## Workbooks
 
-The collection includes **40 profiles in the 1950s series** and **22 other profiles**. Together they contain 1,903 source entries. A document can have separate entries for different passages or profiles.
+The collection includes **40 profiles in the 1950s series**, **10 in the 1960s series** and **22 other profiles**. Together they contain 2,193 source entries. A document can have separate entries for different passages or profiles.
 
 ### Indian politics in the 1950s
 
@@ -80,6 +80,42 @@ These 40 profiles cover each figure’s full career, with a focus on the 1950s. 
 | [Lakshmi Menon](Lakshmi_Menon_Political_Research.xlsx) | Her 1955 votes on inheritance rights and appointment to External Affairs in 1957 | 20 | [Validation](research/lakshmi-menon/validation.json) |
 | [Feroze Gandhi](Feroze_Gandhi_Political_Research.xlsx) | Protection for parliamentary reporting and the inquiry into LIC’s Mundhra investments | 30 | [Validation](research/feroze-gandhi/validation.json) |
 
+### Indian politics in the 1960s
+
+#### Ten figures to follow
+
+These ten figures shaped national leadership, food policy, opposition politics and state governments. The guide draws on seven existing profiles and three new ones, with one event for each figure in chronological order.
+
+| Year | Figure | Why this moment mattered |
+| --- | --- | --- |
+| 1962 | [Jawaharlal Nehru](Jawaharlal_Nehru_Political_Research.xlsx) | During the war with China, Nehru [answered questions in Parliament](https://indianexpress.com/article/political-pulse/parliament-1962-china-war-and-pm-nehru-10023392/) about India’s preparedness. |
+| 1963 | [Ram Manohar Lohia](Ram_Manohar_Lohia_Political_Research.xlsx) | The socialist leader [defeated Congress candidate B. V. Keskar](https://nehruarchive.in/documents/to-d-sanjivayya-amroha-and-farrukhabad-defeats-26-may-1963-437jn) in the Farrukhabad by-election and entered the Lok Sabha. |
+| 1963 | [K. Kamaraj](K_Kamaraj_Political_Research.xlsx) | The [Kamaraj Plan](https://indianexpress.com/article/explained/in-congress-crisis-recalling-kumaraswami-kamaraj-rahul-gandhi-resignation-lok-sabha-polls-5843377/lite/) drew senior Congress ministers out of government to rebuild the party organisation. |
+| 1964 | [C. Subramaniam](C_Subramaniam_Political_Research.xlsx) | As food and agriculture minister, he [commissioned a review of support prices](https://indianexpress.com/article/opinion/columns/history-headline-foreign-hand-behind-msp-for-crops-9166727/lite/) for wheat and paddy. |
+| 1966 | [Lal Bahadur Shastri](Lal_Bahadur_Shastri_Political_Research.xlsx) | After the 1965 war, Shastri and Pakistan’s Ayub Khan [signed the Tashkent Declaration](https://history.state.gov/historicaldocuments/frus1964-68v25/d278) on 10 January. |
+| 1966 | [Indira Gandhi](Indira_Gandhi_Political_Research.xlsx) | Gandhi [defeated Morarji Desai in the Congress leadership contest](https://indianexpress.com/article/explained/explained-history/lok-sabha-elections-after-wars-deaths-political-turmoil-the-era-of-indira-gandhi-9287333/) and became prime minister on 24 January. |
+| 1967 | [C. N. Annadurai](C_N_Annadurai_Political_Research.xlsx) | The DMK [formed the government in Madras State](https://indianexpress.com/article/political-pulse/how-it-was-curtains-on-one-nation-one-election-after-coalition-era-onset-in-1967-9592775/lite/), ending Congress rule. |
+| 1967 | [Chaudhary Charan Singh](Chaudhary_Charan_Singh_Political_Research.xlsx) | Singh left Congress and [took office in Uttar Pradesh](https://indianexpress.com/article/political-pulse/how-it-was-curtains-on-one-nation-one-election-after-coalition-era-onset-in-1967-9592775/lite/) at the head of a coalition that included socialists and the Jana Sangh. |
+| 1969 | [Morarji Desai](Morarji_Desai_Political_Research.xlsx) | Desai [resigned as deputy prime minister](https://www.pmindia.gov.in/en/former_pm/shri-morarji-desai-2/) in July after Gandhi took the finance portfolio from him. |
+| 1969 | [V. V. Giri](V_V_Giri_Political_Research.xlsx) | With Gandhi’s backing, Giri [defeated the official Congress candidate](https://indianexpress.com/article/explained/congress-split-and-garibi-hatao-last-poll-before-emergency-9297825/) for president. The party split in November. |
+
+#### New 1960s profiles
+
+These ten career studies cover national succession, food policy, party organisation and state coalitions. The research date is 12 December 2026.
+
+| Workbook | A starting point for the 1960s | Source entries | Checks |
+| --- | --- | ---: | --- |
+| [Gulzarilal Nanda](Gulzarilal_Nanda_Political_Research.xlsx) | Nanda’s two spells as acting prime minister and his January 1966 letter to Ayub Khan | 33 | [Validation](research/gulzarilal-nanda/validation.json) |
+| [Zakir Husain](Zakir_Husain_Political_Research.xlsx) | The 1962 and 1967 ballots that took an educationist from the Rajya Sabha chair to the presidency | 21 | [Validation](research/zakir-husain/validation.json) |
+| [V. V. Giri](V_V_Giri_Political_Research.xlsx) | President’s Rule in Kerala in 1965 and the first and final counts of the 1969 presidential election | 24 | [Validation](research/vv-giri/validation.json) |
+| [C. Subramaniam](C_Subramaniam_Political_Research.xlsx) | Wheat trials, support prices and procurement during the food crisis of 1964–67 | 27 | [Validation](research/c-subramaniam/validation.json) |
+| [S. Nijalingappa](S_Nijalingappa_Political_Research.xlsx) | The return to office in Mysore in 1962 and the fight over Congress leadership in 1969 | 32 | [Validation](research/s-nijalingappa/validation.json) |
+| [Chaudhary Charan Singh](Chaudhary_Charan_Singh_Political_Research.xlsx) | The 1967 coalition in Uttar Pradesh and the rise of the Bharatiya Kranti Dal | 28 | [Validation](research/charan-singh/validation.json) |
+| [Jyoti Basu](Jyoti_Basu_Political_Research.xlsx) | The Communist split in 1964 and two United Front governments in West Bengal | 29 | [Validation](research/jyoti-basu/validation.json) |
+| [Deendayal Upadhyaya](Deendayal_Upadhyaya_Political_Research.xlsx) | The 1965 Integral Humanism lectures and the Jana Sangh’s 1967 coalition strategy | 30 | [Validation](research/deendayal-upadhyaya/validation.json) |
+| [Gayatri Devi of Jaipur](Gayatri_Devi_Political_Research.xlsx) | Swatantra’s Jaipur victories and the contrasting result in the 1967 Malpura Assembly contest | 34 | [Validation](research/gayatri-devi/validation.json) |
+| [Biju Patnaik](Biju_Patnaik_Political_Research.xlsx) | The 1961 Orissa election, the development of Paradip port and the 1963 Kamaraj Plan | 32 | [Validation](research/biju-patnaik/validation.json) |
+
 ### Other profiles
 
 | Workbook | Research date | Source entries | Checks |
@@ -118,7 +154,7 @@ A dash marks a workbook without a separate validation report. Source counts come
 
 ## Workbook structure
 
-All 62 workbooks share these ten worksheets.
+All 72 workbooks share these ten worksheets.
 
 | Worksheet | Coverage |
 | --- | --- |
@@ -133,7 +169,7 @@ All 62 workbooks share these ten worksheets.
 | Legacy & Assessments | Attributed interpretations and competing assessments |
 | Sources | Citation register and source-quality notes |
 
-The 40 profiles in the 1950s series and 17 other profiles also include **Claims**, **Evidence**, **Citations** and **Research Queue**.
+The 50 profiles in the two decade series and 17 other profiles also include **Claims**, **Evidence**, **Citations** and **Research Queue**.
 
 Priyanka Gandhi Vadra’s workbook adds **Citations** as its eleventh sheet. To find the sources for a specific finding, filter **Record ID** using the finding’s ID, such as `O01`. The sheet contains 118 citations for 64 records. The **Review status** and **Caution / research gap** columns appear alongside each finding.
 
@@ -145,6 +181,8 @@ For a disputed finding, check the date, the authority responsible and the latest
 
 The 1950s series has **135 open research questions**. Examples include the ballot label in V. K. Krishna Menon’s 1969 Midnapore by-election and the official tally for J. B. Kripalani’s 1967 Guna by-election. Both workbooks flag provisional figures.
 
+The 1960s series has **42 open research questions**. For example, the available results confirm Deendayal Upadhyaya’s 1963 Jaunpur defeat but leave the vote totals unresolved. Biju Patnaik’s 1974 Rajnagar figures remain provisional. Of 1,205 registered fields, 1,090 have passage support or a documented basis for analysis, 46 have partial support and 69 are marked **Not reviewed**.
+
 ## Rebuilding and checking
 
 The [research workflow](workflow/indian-political-figure-research/SKILL.md) and [pipeline guide](workflow/indian-political-figure-research/references/pipeline.md) describe how the records, sources and workbooks fit together. From the repository root, use Python 3.10 or later to install the dependencies and run the tests.
@@ -154,20 +192,24 @@ python -m pip install -r requirements-research.txt
 python -m unittest discover -s tests -v
 ```
 
-### Rebuild the 1950s series
+### Rebuild the decade series
 
-The [series builder](research/1950s/build.py) reads the [profile notes](research/1950s/) and writes each workbook and its research records. Rebuilding replaces the selected files and resets their application and visual checks. To validate the notes without rebuilding, run the first command.
+The [series builder](research/1950s/build.py) reads the [1950s notes](research/1950s/) and [1960s notes](research/1960s/) and writes each workbook and its research records. Rebuilding replaces the selected files and resets their application and visual checks. To validate the notes without rebuilding, run the first command.
 
 | Task | Command |
 | --- | --- |
-| Check the research records | `python research/1950s/build.py --check` |
+| Check both series | `python research/1950s/build.py --check` |
+| Check only the 1960s series | `python research/1950s/build.py --check --1960s` |
 | Rebuild one profile | `python research/1950s/build.py indira-gandhi` |
-| Rebuild the second batch | `python research/1950s/build.py --batch2` |
-| Rebuild the third batch | `python research/1950s/build.py --batch3` |
-| Rebuild the fourth batch | `python research/1950s/build.py --batch4` |
-| Rebuild all 40 profiles | `python research/1950s/build.py` |
+| Rebuild 1950s batch 2 | `python research/1950s/build.py --batch2` |
+| Rebuild 1950s batch 3 | `python research/1950s/build.py --batch3` |
+| Rebuild 1950s batch 4 | `python research/1950s/build.py --batch4` |
+| Rebuild all 40 profiles in the 1950s series | `python research/1950s/build.py` |
+| Rebuild all 10 profiles in the 1960s series | `python research/1950s/build.py --1960s` |
 
-Across the 1950s series, all 184 formulas matched the expected values when recalculated on copies in Numbers Creator Studio. Visual review sampled all 560 worksheets. Each profile’s `validation.json` records the workbook hash and check results. The adjacent `qa_review.json` identifies the sampled regions. Viewers that rely on cached values may display blank formula cells until a spreadsheet application recalculates them.
+Numbers Creator Studio recalculated copies of the workbooks. All 184 formulas in the 1950s series and all 79 in the 1960s series matched the expected values. Visual review sampled all 560 worksheets in the 1950s series and all 140 in the 1960s series. The 1960s review included an expanded view of Zakir Husain’s election totals.
+
+Each profile’s `validation.json` records the workbook hash and check results. The adjacent `qa_review.json` identifies the sampled regions. Viewers that rely on cached values may display blank formula cells until a spreadsheet application recalculates them.
 
 ### Other workbook builds
 
