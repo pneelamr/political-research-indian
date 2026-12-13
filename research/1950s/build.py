@@ -42,6 +42,19 @@ BATCH3={
     'ajoy-ghosh':'Ajoy_Ghosh',
 }
 SUBJECTS.update(BATCH3)
+BATCH4={
+    'vallabhbhai-patel':'Sardar_Vallabhbhai_Patel',
+    'purushottam-das-tandon':'Purushottam_Das_Tandon',
+    'gv-mavalankar':'G_V_Mavalankar',
+    'ak-gopalan':'A_K_Gopalan',
+    'renu-chakravartty':'Renu_Chakravartty',
+    'yashwantrao-chavan':'Yashwantrao_Chavan',
+    'neelam-sanjiva-reddy':'Neelam_Sanjiva_Reddy',
+    'pratap-singh-kairon':'Pratap_Singh_Kairon',
+    'lakshmi-menon':'Lakshmi_Menon',
+    'feroze-gandhi':'Feroze_Gandhi',
+}
+SUBJECTS.update(BATCH4)
 NAMES=dict(zip("VXTEOPICL",['Overview','Context & Constraints','Career Timeline','Elections','Offices & Party','Policy & Governance','Ideas & Political Method','Controversies','Legacy & Assessments']))
 LABEL=dict(zip(NAMES, ['Topic','Coverage item','Event','Constituency','Position / institution','Initiative / decision','Topic','Matter','Theme']))
 CHECKS={'Era':['Party system','Constitutional and institutional environment','Electoral environment','Economic regime','International system','Media and campaign environment','Political organization','Social environment','State structure and political geography','Evidence environment'],
@@ -194,7 +207,7 @@ def style_workbook(path,report,slug,obj):
             ws.row_dimensions[ln].height=ht
         band(1,1,lead,f'{obj["subject"]}    /    {name}',NAVY,'FFFFFF',18,39)
         number=list(SUBJECTS).index(slug)+1
-        batch=3 if slug in BATCH3 else 2 if slug in BATCH2 else 1
+        batch=4 if slug in BATCH4 else 3 if slug in BATCH3 else 2 if slug in BATCH2 else 1
         series=f'1950s   •   BATCH {batch}   /   {number:02d}' if batch>1 else f'1950s SERIES      •      {number:02d} OF 10'
         band(2,1,lead-1,f'INDIAN POLITICS     /     {series}      /      RESEARCHED 12 DEC 2026      /      SHEET {no:02d}', 'D8EDE8',TEAL,10,25)
         to='Career Timeline' if no==1 else 'Overview'
@@ -284,5 +297,5 @@ def main(slug):
     print(slug,report['evidence']['status_counts'],len(report['formula_checks']),'formulas',out.stat().st_size,'bytes',flush=True)
 if __name__=='__main__':
     args=sys.argv[1:]
-    targets={'--batch2':BATCH2,'--batch3':BATCH3}.get(args[0]) if len(args)==1 else None
+    targets={'--batch2':BATCH2,'--batch3':BATCH3,'--batch4':BATCH4}.get(args[0]) if len(args)==1 else None
     for slug in (targets or args or SUBJECTS): main(slug)

@@ -1,23 +1,24 @@
 # Indian Political Research
 
-Explore **52 Excel workbooks** on Indian political figures. Each profile follows a career through elections, public office, policy decisions, controversies and competing assessments of the figure’s legacy.
+Explore **62 Excel workbooks** on Indian political figures. Each profile follows a career through elections, public office, policy decisions, controversies and competing assessments of the figure’s legacy.
 
 [1950s series](#indian-politics-in-the-1950s) · [Other profiles](#other-profiles) · [How to use](#how-to-use) · [Evidence and limitations](#evidence-and-limitations) · [Rebuilding and checking](#rebuilding-and-checking)
 
 ## Workbooks
 
-The collection includes **30 profiles in the 1950s series** and **22 other profiles**. Together they contain 1,666 source entries. A document listed in two profiles counts once in each.
+The collection includes **40 profiles in the 1950s series** and **22 other profiles**. Together they contain 1,903 source entries. A document can have separate entries for different passages or profiles.
 
 ### Indian politics in the 1950s
 
-These 30 profiles cover each figure’s full career, with a focus on the 1950s. The research date is 12 December 2026. Choose a name to open the workbook or select **Validation** for its checks.
+These 40 profiles cover each figure’s full career, with a focus on the 1950s. The research date is 12 December 2026. Choose a name to open the workbook or select **Validation** for its checks.
 
 | Browse | First and last profiles | Workbooks | Source entries | Formulas checked |
 | --- | --- | ---: | ---: | ---: |
 | [Batch 1](#batch-1) | Jawaharlal Nehru to Vijaya Lakshmi Pandit | 10 | 178 | 37 |
 | [Batch 2](#batch-2) | Maulana Abul Kalam Azad to Durgabai Deshmukh | 10 | 188 | 46 |
 | [Batch 3](#batch-3) | Sarvepalli Radhakrishnan to Ajoy Ghosh | 10 | 235 | 52 |
-| **Total** | | **30** | **601** | **135** |
+| [Batch 4](#batch-4) | Sardar Vallabhbhai Patel to Feroze Gandhi | 10 | 237 | 49 |
+| **Total** | | **40** | **838** | **184** |
 
 #### Batch 1
 
@@ -64,6 +65,21 @@ These 30 profiles cover each figure’s full career, with a focus on the 1950s. 
 | [Bishnuram Medhi](Bishnuram_Medhi_Political_Research.xlsx) | Assam’s campaign for a refinery and debates over frontier administration | 19 | [Validation](research/bishnuram-medhi/validation.json) |
 | [Ajoy Ghosh](Ajoy_Ghosh_Political_Research.xlsx) | The CPI’s turn to elections and its experience in Kerala | 24 | [Validation](research/ajoy-ghosh/validation.json) |
 
+#### Batch 4
+
+| Workbook | A starting point for the 1950s | Source entries | Checks |
+| --- | --- | ---: | --- |
+| [Sardar Vallabhbhai Patel](Sardar_Vallabhbhai_Patel_Political_Research.xlsx) | The 1950 preventive detention bill and the Congress presidential contest | 32 | [Validation](research/vallabhbhai-patel/validation.json) |
+| [Purushottam Das Tandon](Purushottam_Das_Tandon_Political_Research.xlsx) | His 1950 Congress victory and the committee dispute that led to his resignation | 20 | [Validation](research/purushottam-das-tandon/validation.json) |
+| [G. V. Mavalankar](G_V_Mavalankar_Political_Research.xlsx) | The first Lok Sabha Speaker election and the rules for allocating debate time | 28 | [Validation](research/gv-mavalankar/validation.json) |
+| [A. K. Gopalan](A_K_Gopalan_Political_Research.xlsx) | The challenge to preventive detention and leadership of the Communist parliamentary group | 17 | [Validation](research/ak-gopalan/validation.json) |
+| [Renu Chakravartty](Renu_Chakravartty_Political_Research.xlsx) | The Basirhat two-seat elections and her campaign for maternity protection | 24 | [Validation](research/renu-chakravartty/validation.json) |
+| [Yashwantrao Chavan](Yashwantrao_Chavan_Political_Research.xlsx) | Leading bilingual Bombay from 1956 and the movement for a separate Maharashtra | 21 | [Validation](research/yashwantrao-chavan/validation.json) |
+| [Neelam Sanjiva Reddy](Neelam_Sanjiva_Reddy_Political_Research.xlsx) | The formation of Andhra State in 1953 and safeguards for Telangana in 1956 | 21 | [Validation](research/neelam-sanjiva-reddy/validation.json) |
+| [Pratap Singh Kairon](Pratap_Singh_Kairon_Political_Research.xlsx) | Punjab’s merger with PEPSU and the first election in the enlarged state | 24 | [Validation](research/pratap-singh-kairon/validation.json) |
+| [Lakshmi Menon](Lakshmi_Menon_Political_Research.xlsx) | Her 1955 votes on inheritance rights and appointment to External Affairs in 1957 | 20 | [Validation](research/lakshmi-menon/validation.json) |
+| [Feroze Gandhi](Feroze_Gandhi_Political_Research.xlsx) | Protection for parliamentary reporting and the inquiry into LIC’s Mundhra investments | 30 | [Validation](research/feroze-gandhi/validation.json) |
+
 ### Other profiles
 
 | Workbook | Research date | Source entries | Checks |
@@ -102,7 +118,7 @@ A dash marks a workbook without a separate validation report. Source counts come
 
 ## Workbook structure
 
-All 52 workbooks share these ten worksheets.
+All 62 workbooks share these ten worksheets.
 
 | Worksheet | Coverage |
 | --- | --- |
@@ -117,7 +133,7 @@ All 52 workbooks share these ten worksheets.
 | Legacy & Assessments | Attributed interpretations and competing assessments |
 | Sources | Citation register and source-quality notes |
 
-The 30 profiles in the 1950s series and 17 other profiles also include **Claims**, **Evidence**, **Citations** and **Research Queue**.
+The 40 profiles in the 1950s series and 17 other profiles also include **Claims**, **Evidence**, **Citations** and **Research Queue**.
 
 Priyanka Gandhi Vadra’s workbook adds **Citations** as its eleventh sheet. To find the sources for a specific finding, filter **Record ID** using the finding’s ID, such as `O01`. The sheet contains 118 citations for 64 records. The **Review status** and **Caution / research gap** columns appear alongside each finding.
 
@@ -127,7 +143,7 @@ The workbooks distinguish documented events, attributed views, analysis and unce
 
 For a disputed finding, check the date, the authority responsible and the latest recorded decision. Source access and review coverage vary by profile. A field marked **Not reviewed** still needs a passage check. Review counts describe the work completed on registered fields and cannot measure historical accuracy.
 
-The 1950s series has **99 open research questions**. Examples include the ballot label in V. K. Krishna Menon’s 1969 Midnapore by-election and the official tally for J. B. Kripalani’s 1967 Guna by-election. Both workbooks flag provisional figures.
+The 1950s series has **135 open research questions**. Examples include the ballot label in V. K. Krishna Menon’s 1969 Midnapore by-election and the official tally for J. B. Kripalani’s 1967 Guna by-election. Both workbooks flag provisional figures.
 
 ## Rebuilding and checking
 
@@ -148,9 +164,10 @@ The [series builder](research/1950s/build.py) reads the [profile notes](research
 | Rebuild one profile | `python research/1950s/build.py indira-gandhi` |
 | Rebuild the second batch | `python research/1950s/build.py --batch2` |
 | Rebuild the third batch | `python research/1950s/build.py --batch3` |
-| Rebuild all 30 profiles | `python research/1950s/build.py` |
+| Rebuild the fourth batch | `python research/1950s/build.py --batch4` |
+| Rebuild all 40 profiles | `python research/1950s/build.py` |
 
-For the published 1950s workbooks, all 135 formulas matched the expected values when recalculated on copies in Numbers Creator Studio. Visual review sampled all 420 worksheets. Each profile’s `validation.json` records the workbook hash and check results. The adjacent `qa_review.json` identifies the sampled regions. Viewers that rely on cached values may display blank formula cells until a spreadsheet application recalculates them.
+Across the 1950s series, all 184 formulas matched the expected values when recalculated on copies in Numbers Creator Studio. Visual review sampled all 560 worksheets. Each profile’s `validation.json` records the workbook hash and check results. The adjacent `qa_review.json` identifies the sampled regions. Viewers that rely on cached values may display blank formula cells until a spreadsheet application recalculates them.
 
 ### Other workbook builds
 
