@@ -1,0 +1,123 @@
+{
+  "subject": "T. T. Krishnamachari",
+  "file": "T_T_Krishnamachari_Political_Research.xlsx",
+  "workbook_sha256": "3760821c97b9b38cec847092a10193c14922b9029b910d595a3ecc7c5427c96b",
+  "checks": {
+    "structure": "PASS",
+    "provenance_integrity": "PASS",
+    "arithmetic": "PASS: expectations calculated independently in Python",
+    "application_recalculation": "PASS",
+    "visual_inspection": "PASS for sampled regions in Numbers. See qa_review.json.",
+    "passage_review": {
+      "Supported": 90,
+      "Not reviewed": 10
+    },
+    "visible_record_ids": "PASS"
+  },
+  "evidence": {
+    "registered_fields": 100,
+    "status_counts": {
+      "Supported": 90,
+      "Not reviewed": 10
+    },
+    "note": "These are review units, not a percentage of historical truth or complete atomic-claim coverage."
+  },
+  "sheets": {
+    "Overview": 16,
+    "Context & Constraints": 40,
+    "Career Timeline": 15,
+    "Elections": 6,
+    "Offices & Party": 5,
+    "Policy & Governance": 8,
+    "Ideas & Political Method": 3,
+    "Controversies": 7,
+    "Legacy & Assessments": 2,
+    "Sources": 24,
+    "Claims": 100,
+    "Evidence": 181,
+    "Citations": 175,
+    "Research Queue": 3
+  },
+  "hyperlinks_checked": 1594,
+  "formula_checks": [
+    {
+      "sheet": "Elections",
+      "cell": "P9",
+      "formula": "=L9-O9",
+      "expected": 16177,
+      "record_id": "E04",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Elections",
+      "cell": "P10",
+      "formula": "=L10-O10",
+      "expected": 10106,
+      "record_id": "E05",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Overview",
+      "cell": "C14",
+      "formula": "=COUNTIF(Claims!D6:D105,\"Supported\")",
+      "expected": 90,
+      "record_id": "QA01",
+      "column": "Finding / value"
+    },
+    {
+      "sheet": "Overview",
+      "cell": "C15",
+      "formula": "=COUNTA(Claims!A6:A105)",
+      "expected": 100,
+      "record_id": "QA02",
+      "column": "Finding / value"
+    }
+  ],
+  "limitations": [
+    "External URL destinations match the source register. Availability can change.",
+    "Formulas recalculate on opening.",
+    "A citation can support one part of a compound finding. Evidence is considered jointly."
+  ],
+  "link_types": {
+    "internal": 1214,
+    "external": 380
+  },
+  "sources": 24,
+  "open_questions": 3,
+  "application": {
+    "engine": "Numbers Creator Studio",
+    "export_sha256": "f2733773773be0ab7d9660f20406e9aae34b0a91bacf0f25f25a7a9bf3ece600",
+    "results": [
+      {
+        "record_id": "E04",
+        "sheet": "Elections",
+        "cell": "P9",
+        "engine_value": 16177
+      },
+      {
+        "record_id": "E05",
+        "sheet": "Elections",
+        "cell": "P10",
+        "engine_value": 10106
+      },
+      {
+        "record_id": "QA01",
+        "sheet": "Overview",
+        "cell": "C14",
+        "engine_value": 90
+      },
+      {
+        "record_id": "QA02",
+        "sheet": "Overview",
+        "cell": "C15",
+        "engine_value": 100
+      }
+    ]
+  },
+  "visual_review": {
+    "workbook_sha256": "3760821c97b9b38cec847092a10193c14922b9029b910d595a3ecc7c5427c96b",
+    "regions": 21,
+    "engine": "Numbers Creator Studio",
+    "record": "qa_review.json"
+  }
+}

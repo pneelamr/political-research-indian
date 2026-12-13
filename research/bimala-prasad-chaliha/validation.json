@@ -1,0 +1,167 @@
+{
+  "subject": "Bimala Prasad Chaliha",
+  "file": "Bimala_Prasad_Chaliha_Political_Research.xlsx",
+  "workbook_sha256": "ce4259320e188ac144203a7a7d0d2691fd2969c597282e58b6d774e506992016",
+  "checks": {
+    "structure": "PASS",
+    "provenance_integrity": "PASS",
+    "arithmetic": "PASS: expectations calculated independently in Python",
+    "application_recalculation": "PASS",
+    "visual_inspection": "PASS for sampled regions in Numbers. See qa_review.json.",
+    "passage_review": {
+      "Supported": 114,
+      "Partially supported": 5,
+      "Not reviewed": 6
+    },
+    "visible_record_ids": "PASS"
+  },
+  "evidence": {
+    "registered_fields": 125,
+    "status_counts": {
+      "Supported": 114,
+      "Partially supported": 5,
+      "Not reviewed": 6
+    },
+    "note": "These are review units, not a percentage of historical truth or complete atomic-claim coverage."
+  },
+  "sheets": {
+    "Overview": 18,
+    "Context & Constraints": 40,
+    "Career Timeline": 27,
+    "Elections": 6,
+    "Offices & Party": 7,
+    "Policy & Governance": 9,
+    "Ideas & Political Method": 6,
+    "Controversies": 7,
+    "Legacy & Assessments": 3,
+    "Sources": 33,
+    "Claims": 125,
+    "Evidence": 240,
+    "Citations": 230,
+    "Research Queue": 5
+  },
+  "hyperlinks_checked": 2062,
+  "formula_checks": [
+    {
+      "sheet": "Elections",
+      "cell": "P7",
+      "formula": "=L7-O7",
+      "expected": 21311,
+      "record_id": "E02",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Elections",
+      "cell": "P8",
+      "formula": "=L8-O8",
+      "expected": -2993,
+      "record_id": "E03",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Elections",
+      "cell": "P9",
+      "formula": "=L9-O9",
+      "expected": 6284,
+      "record_id": "E04",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Elections",
+      "cell": "P10",
+      "formula": "=L10-O10",
+      "expected": 7561,
+      "record_id": "E05",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Elections",
+      "cell": "P11",
+      "formula": "=L11-O11",
+      "expected": 9786,
+      "record_id": "E06",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Overview",
+      "cell": "C16",
+      "formula": "=COUNTIF(Claims!D6:D130,\"Supported\")",
+      "expected": 114,
+      "record_id": "QA01",
+      "column": "Finding / value"
+    },
+    {
+      "sheet": "Overview",
+      "cell": "C17",
+      "formula": "=COUNTA(Claims!A6:A130)",
+      "expected": 125,
+      "record_id": "QA02",
+      "column": "Finding / value"
+    }
+  ],
+  "limitations": [
+    "External URL destinations match the source register. Availability can change.",
+    "Formulas recalculate on opening.",
+    "A citation can support one part of a compound finding. Evidence is considered jointly."
+  ],
+  "link_types": {
+    "internal": 1559,
+    "external": 503
+  },
+  "sources": 33,
+  "open_questions": 5,
+  "application": {
+    "engine": "Numbers Creator Studio",
+    "export_sha256": "107849e0197cbfa77862bd8e0965ce6bad55e7d8502d7d3716524fd624f28e03",
+    "results": [
+      {
+        "record_id": "E02",
+        "sheet": "Elections",
+        "cell": "P7",
+        "engine_value": 21311
+      },
+      {
+        "record_id": "E03",
+        "sheet": "Elections",
+        "cell": "P8",
+        "engine_value": -2993
+      },
+      {
+        "record_id": "E04",
+        "sheet": "Elections",
+        "cell": "P9",
+        "engine_value": 6284
+      },
+      {
+        "record_id": "E05",
+        "sheet": "Elections",
+        "cell": "P10",
+        "engine_value": 7561
+      },
+      {
+        "record_id": "E06",
+        "sheet": "Elections",
+        "cell": "P11",
+        "engine_value": 9786
+      },
+      {
+        "record_id": "QA01",
+        "sheet": "Overview",
+        "cell": "C16",
+        "engine_value": 114
+      },
+      {
+        "record_id": "QA02",
+        "sheet": "Overview",
+        "cell": "C17",
+        "engine_value": 125
+      }
+    ]
+  },
+  "visual_review": {
+    "workbook_sha256": "ce4259320e188ac144203a7a7d0d2691fd2969c597282e58b6d774e506992016",
+    "regions": 21,
+    "engine": "Numbers Creator Studio",
+    "record": "qa_review.json"
+  }
+}

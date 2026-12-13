@@ -1,12 +1,12 @@
 # Indian Political Research
 
-Explore **83 Excel workbooks** on Indian political figures. Each profile follows a career through elections, public office, policy decisions, controversies and competing assessments of the figure’s legacy.
+Explore **93 Excel workbooks** on Indian political figures. Each profile follows a career through elections, public office, policy decisions, controversies and competing assessments of the figure’s legacy.
 
 [1950s series](#indian-politics-in-the-1950s) · [1960s series](#indian-politics-in-the-1960s) · [Other profiles](#other-profiles) · [How to use](#how-to-use) · [Evidence and limitations](#evidence-and-limitations) · [Rebuilding and checking](#rebuilding-and-checking)
 
 ## Workbooks
 
-The collection includes **40 profiles in the 1950s series**, **20 in the 1960s series** and **23 other profiles**. Together they contain 2,558 source entries. A document can have separate entries for different passages or profiles.
+The collection includes **40 profiles in the 1950s series**, **30 in the 1960s series** and **23 other profiles**. Together they contain 2,845 source entries. A document can have separate entries for different passages or profiles.
 
 ### Indian politics in the 1950s
 
@@ -82,13 +82,14 @@ These 40 profiles cover each figure’s full career, with a focus on the 1950s. 
 
 ### Indian politics in the 1960s
 
-The 20 profiles in this series follow full careers, with a focus on the 1960s. The research date is 12 December 2026.
+The 30 profiles in this series follow full careers, with a focus on the 1960s. The research date is 12 December 2026.
 
 | Browse | First and last profiles | Workbooks | Source entries | Formulas checked |
 | --- | --- | ---: | ---: | ---: |
 | [Batch 1](#1960s-batch-1) | Gulzarilal Nanda to Biju Patnaik | 10 | 290 | 79 |
 | [Batch 2](#1960s-batch-2) | Swaran Singh to Nandini Satpathy | 10 | 275 | 88 |
-| **Total** | | **20** | **565** | **167** |
+| [Batch 3](#1960s-batch-3) | T. T. Krishnamachari to Bimala Prasad Chaliha | 10 | 287 | 73 |
+| **Total** | | **30** | **852** | **240** |
 
 #### Ten figures to follow
 
@@ -141,6 +142,23 @@ For two accounts of the same election, compare [S. K. Patil](S_K_Patil_Political
 | [Karpoori Thakur](Karpoori_Thakur_Political_Research.xlsx) | Bihar’s 1967 coalition and the decision to let pupils pass Class X without passing English | 24 | [Validation](research/karpoori-thakur/validation.json) |
 | [Nandini Satpathy](Nandini_Satpathy_Political_Research.xlsx) | Her defence of state planning in 1964 and parliamentary scrutiny of broadcasting policy in 1966 | 37 | [Validation](research/nandini-satpathy/validation.json) |
 
+#### 1960s batch 3
+
+Who was L. M. Ramchandra, the winner of the 1964 Monghyr by-election? The opening of the Lok Sabha sitting on 3 December supplies the answer. Finance Minister [T. T. Krishnamachari](T_T_Krishnamachari_Political_Research.xlsx) introduced the new member, [Madhu Ramchandra Limaye](Madhu_Limaye_Political_Research.xlsx). Compare the election return and the parliamentary record in Limaye’s **Sources** sheet, entries S07 and S08 (column 3033).
+
+| Workbook | A starting point for the 1960s | Source entries | Checks |
+| --- | --- | ---: | --- |
+| [T. T. Krishnamachari](T_T_Krishnamachari_Political_Research.xlsx) | His 1964 budget proposal for a development bank and the law that established the Industrial Development Bank of India | 24 | [Validation](research/tt-krishnamachari/validation.json) |
+| [Sardar Hukam Singh](Hukam_Singh_Political_Research.xlsx) | The first Lok Sabha no-confidence debate in 1963 and his committee’s work on reorganising Punjab | 22 | [Validation](research/hukam-singh/validation.json) |
+| [Tarkeshwari Sinha](Tarkeshwari_Sinha_Political_Research.xlsx) | Her case for separate revenue boards in 1963 and the defeat of her nationalisation resolution in 1969 | 31 | [Validation](research/tarkeshwari-sinha/validation.json) |
+| [Renuka Ray](Renuka_Ray_Political_Research.xlsx) | Why she argued at the 1961 joint sitting that the law should penalise demands for dowry | 35 | [Validation](research/renuka-ray/validation.json) |
+| [Madhu Limaye](Madhu_Limaye_Political_Research.xlsx) | The 1964 Monghyr by-election and his 1968 Supreme Court challenge to detention without being told the grounds | 27 | [Validation](research/madhu-limaye/validation.json) |
+| [Vasantrao Naik](Vasantrao_Naik_Political_Research.xlsx) | How his committee’s proposals shaped Maharashtra’s district councils in 1962 | 30 | [Validation](research/vasantrao-naik/validation.json) |
+| [Kasu Brahmananda Reddy](Kasu_Brahmananda_Reddy_Political_Research.xlsx) | His 503-vote win at Phirangipuram in 1962 and the 1969 talks over jobs and revenue in Telangana | 27 | [Validation](research/kasu-brahmananda-reddy/validation.json) |
+| [C. Achutha Menon](C_Achutha_Menon_Political_Research.xlsx) | How a sitting Rajya Sabha member came to lead Kerala’s coalition government in November 1969 | 32 | [Validation](research/c-achutha-menon/validation.json) |
+| [Ajoy Mukherjee](Ajoy_Mukherjee_Political_Research.xlsx) | His two wins in 1967, by 881 votes in Arambagh and 36,519 in Tamluk, before he led West Bengal’s United Front | 26 | [Validation](research/ajoy-mukherjee/validation.json) |
+| [Bimala Prasad Chaliha](Bimala_Prasad_Chaliha_Political_Research.xlsx) | Assam’s official language dispute, the Silchar inquiry and his role in the Nagaland Peace Mission | 33 | [Validation](research/bimala-prasad-chaliha/validation.json) |
+
 ### Other profiles
 
 | Workbook | Research date | Source entries | Checks |
@@ -180,7 +198,7 @@ A dash marks a workbook without a separate validation report. Source counts come
 
 ## Workbook structure
 
-All 83 workbooks share these ten worksheets.
+All 93 workbooks share these ten worksheets.
 
 | Worksheet | Coverage |
 | --- | --- |
@@ -195,7 +213,7 @@ All 83 workbooks share these ten worksheets.
 | Legacy & Assessments | Attributed interpretations and competing assessments |
 | Sources | Citation register and source-quality notes |
 
-The 60 profiles in the two decade series and 18 other profiles also include **Claims**, **Evidence**, **Citations** and **Research Queue**.
+The 70 profiles in the two decade series and 18 other profiles also include **Claims**, **Evidence**, **Citations** and **Research Queue**.
 
 Priyanka Gandhi Vadra’s workbook adds **Citations** as its eleventh sheet. To find the sources for a specific finding, filter **Record ID** using the finding’s ID, such as `O01`. The sheet contains 118 citations for 64 records. The **Review status** and **Caution / research gap** columns appear alongside each finding.
 
@@ -207,13 +225,14 @@ For a disputed finding, check the date, the authority responsible and the latest
 
 The 1950s series has **135 open research questions**. Examples include the ballot label in V. K. Krishna Menon’s 1969 Midnapore by-election and the official tally for J. B. Kripalani’s 1967 Guna by-election. Both workbooks flag provisional figures.
 
-The 1960s series has **84 open research questions**. The records confirm Deendayal Upadhyaya’s defeat at Jaunpur and Minoo Masani’s win at Rajkot in 1963. The exact by-election counts remain open. Biju Patnaik’s 1974 Rajnagar figures and Nandini Satpathy’s 1974 Dhenkanal figures remain provisional.
+The 1960s series has **124 open research questions**. The records confirm Deendayal Upadhyaya’s defeat at Jaunpur and Minoo Masani’s win at Rajkot in 1963. The exact by-election counts remain open. Biju Patnaik’s 1974 Rajnagar figures and Nandini Satpathy’s 1974 Dhenkanal figures remain provisional. Tarkeshwari Sinha’s **Elections** sheet shows both reported margins for the 1978 Samastipur by-election. The accounts agree that she lost.
 
 | Review of registered fields | Fields | Supported | Partially supported | Not reviewed | Open questions |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | 1960s batch 1 | 1,205 | 1,090 | 46 | 69 | 42 |
 | 1960s batch 2 | 1,225 | 1,119 | 51 | 55 | 42 |
-| **1960s total** | **2,430** | **2,209** | **97** | **124** | **84** |
+| 1960s batch 3 | 1,193 | 1,094 | 41 | 58 | 40 |
+| **1960s total** | **3,623** | **3,303** | **138** | **182** | **124** |
 
 ## Rebuilding and checking
 
@@ -239,9 +258,10 @@ The [series builder](research/1950s/build.py) reads the [1950s notes](research/1
 | Rebuild all 40 profiles in the 1950s series | `python research/1950s/build.py` |
 | Rebuild 1960s batch 1 | `python research/1950s/build.py --1960s-batch1` |
 | Rebuild 1960s batch 2 | `python research/1950s/build.py --1960s-batch2` |
-| Rebuild all 20 profiles in the 1960s series | `python research/1950s/build.py --1960s` |
+| Rebuild 1960s batch 3 | `python research/1950s/build.py --1960s-batch3` |
+| Rebuild all 30 profiles in the 1960s series | `python research/1950s/build.py --1960s` |
 
-Numbers Creator Studio recalculated copies of the workbooks. All 184 formulas in the 1950s series and all 167 in the 1960s series matched the expected values. Visual review sampled all 560 worksheets in the 1950s series and all 280 in the 1960s series. The 1960s review included expanded views of election results for Zakir Husain, S. K. Patil and George Fernandes.
+Numbers Creator Studio recalculated copies of the workbooks. All 184 formulas in the 1950s series and all 240 in the 1960s series matched the expected values. Visual review sampled all 560 worksheets in the 1950s series and all 420 in the 1960s series. The 1960s review included expanded views of election results for Zakir Husain, S. K. Patil, George Fernandes, Tarkeshwari Sinha and Ajoy Mukherjee.
 
 Each profile’s `validation.json` records the workbook hash and check results. The adjacent `qa_review.json` identifies the sampled regions. Viewers that rely on cached values may display blank formula cells until a spreadsheet application recalculates them.
 

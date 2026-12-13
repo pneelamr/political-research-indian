@@ -81,13 +81,25 @@ SECOND_1960S={
     'karpoori-thakur':'Karpoori_Thakur',
     'nandini-satpathy':'Nandini_Satpathy',
 }
-SERIES_1960S={**FIRST_1960S,**SECOND_1960S}
+THIRD_1960S={
+    'tt-krishnamachari':'T_T_Krishnamachari',
+    'hukam-singh':'Hukam_Singh',
+    'tarkeshwari-sinha':'Tarkeshwari_Sinha',
+    'renuka-ray':'Renuka_Ray',
+    'madhu-limaye':'Madhu_Limaye',
+    'vasantrao-naik':'Vasantrao_Naik',
+    'kasu-brahmananda-reddy':'Kasu_Brahmananda_Reddy',
+    'c-achutha-menon':'C_Achutha_Menon',
+    'ajoy-mukherjee':'Ajoy_Mukherjee',
+    'bimala-prasad-chaliha':'Bimala_Prasad_Chaliha',
+}
+SERIES_1960S={**FIRST_1960S,**SECOND_1960S,**THIRD_1960S}
 SUBJECTS.update(SERIES_1960S)
 
 def series_label(slug):
     if slug in SERIES_1960S:
         number=list(SERIES_1960S).index(slug)+1
-        batch=2 if slug in SECOND_1960S else 1
+        batch=3 if slug in THIRD_1960S else 2 if slug in SECOND_1960S else 1
         return f'1960s   •   BATCH {batch}   /   {number:02d}'
     number=list(SERIES_1950S).index(slug)+1
     batch=4 if slug in BATCH4 else 3 if slug in BATCH3 else 2 if slug in BATCH2 else 1
@@ -335,7 +347,8 @@ if __name__=='__main__':
     check='--check' in sys.argv
     args=[a for a in sys.argv[1:] if a!='--check']
     groups={'--batch2':BATCH2,'--batch3':BATCH3,'--batch4':BATCH4,'--1960s':SERIES_1960S,
-            '--1960s-batch1':FIRST_1960S,'--1960s-batch2':SECOND_1960S}
+            '--1960s-batch1':FIRST_1960S,'--1960s-batch2':SECOND_1960S,
+            '--1960s-batch3':THIRD_1960S}
     targets=groups.get(args[0],args) if len(args)==1 else args
     targets=targets or (SUBJECTS if check else SERIES_1950S)
     unknown=set(targets)-set(SUBJECTS)

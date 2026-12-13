@@ -1,0 +1,139 @@
+{
+  "subject": "Renuka Ray",
+  "file": "Renuka_Ray_Political_Research.xlsx",
+  "workbook_sha256": "7c9744e94c2cf56774267524eec1bd3c4b887a60140e6448d73fb2b5fe63c2ec",
+  "checks": {
+    "structure": "PASS",
+    "provenance_integrity": "PASS",
+    "arithmetic": "PASS: expectations calculated independently in Python",
+    "application_recalculation": "PASS",
+    "visual_inspection": "PASS for sampled regions in Numbers. See qa_review.json.",
+    "passage_review": {
+      "Supported": 116,
+      "Partially supported": 5,
+      "Not reviewed": 1
+    },
+    "visible_record_ids": "PASS"
+  },
+  "evidence": {
+    "registered_fields": 122,
+    "status_counts": {
+      "Supported": 116,
+      "Partially supported": 5,
+      "Not reviewed": 1
+    },
+    "note": "These are review units, not a percentage of historical truth or complete atomic-claim coverage."
+  },
+  "sheets": {
+    "Overview": 18,
+    "Context & Constraints": 40,
+    "Career Timeline": 28,
+    "Elections": 5,
+    "Offices & Party": 8,
+    "Policy & Governance": 11,
+    "Ideas & Political Method": 4,
+    "Controversies": 4,
+    "Legacy & Assessments": 3,
+    "Sources": 35,
+    "Claims": 122,
+    "Evidence": 264,
+    "Citations": 248,
+    "Research Queue": 4
+  },
+  "hyperlinks_checked": 2177,
+  "formula_checks": [
+    {
+      "sheet": "Elections",
+      "cell": "P7",
+      "formula": "=L7-O7",
+      "expected": -4900,
+      "record_id": "E02",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Elections",
+      "cell": "P9",
+      "formula": "=L9-O9",
+      "expected": 37266,
+      "record_id": "E04",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Elections",
+      "cell": "P10",
+      "formula": "=L10-O10",
+      "expected": 35821,
+      "record_id": "E05",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Overview",
+      "cell": "C16",
+      "formula": "=COUNTIF(Claims!D6:D127,\"Supported\")",
+      "expected": 116,
+      "record_id": "QA01",
+      "column": "Finding / value"
+    },
+    {
+      "sheet": "Overview",
+      "cell": "C17",
+      "formula": "=COUNTA(Claims!A6:A127)",
+      "expected": 122,
+      "record_id": "QA02",
+      "column": "Finding / value"
+    }
+  ],
+  "limitations": [
+    "External URL destinations match the source register. Availability can change.",
+    "Formulas recalculate on opening.",
+    "A citation can support one part of a compound finding. Evidence is considered jointly."
+  ],
+  "link_types": {
+    "internal": 1630,
+    "external": 547
+  },
+  "sources": 35,
+  "open_questions": 4,
+  "application": {
+    "engine": "Numbers Creator Studio",
+    "export_sha256": "dbc76f92f70d14d4f4a2167f43503c67f5f23a34db915771984c04e9bfcf3cb9",
+    "results": [
+      {
+        "record_id": "E02",
+        "sheet": "Elections",
+        "cell": "P7",
+        "engine_value": -4900
+      },
+      {
+        "record_id": "E04",
+        "sheet": "Elections",
+        "cell": "P9",
+        "engine_value": 37266
+      },
+      {
+        "record_id": "E05",
+        "sheet": "Elections",
+        "cell": "P10",
+        "engine_value": 35821
+      },
+      {
+        "record_id": "QA01",
+        "sheet": "Overview",
+        "cell": "C16",
+        "engine_value": 116
+      },
+      {
+        "record_id": "QA02",
+        "sheet": "Overview",
+        "cell": "C17",
+        "engine_value": 122
+      }
+    ]
+  },
+  "visual_review": {
+    "workbook_sha256": "7c9744e94c2cf56774267524eec1bd3c4b887a60140e6448d73fb2b5fe63c2ec",
+    "regions": 21,
+    "engine": "Numbers Creator Studio",
+    "record": "qa_review.json"
+  }
+}
