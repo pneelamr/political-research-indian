@@ -1,0 +1,111 @@
+{
+  "subject": "Dwarka Prasad Mishra",
+  "file": "Dwarka_Prasad_Mishra_Political_Research.xlsx",
+  "workbook_sha256": "d34a4f86c8a10f2115d7a59e6a7e0edfdb8d607144b773a77d471a4f440a0aa2",
+  "checks": {
+    "structure": "PASS",
+    "provenance_integrity": "PASS",
+    "arithmetic": "PASS: expectations calculated independently in Python",
+    "application_recalculation": "PASS",
+    "visual_inspection": "PASS for sampled regions in Numbers. See qa_review.json.",
+    "passage_review": {
+      "Supported": 91,
+      "Partially supported": 9,
+      "Not reviewed": 7
+    },
+    "visible_record_ids": "PASS"
+  },
+  "evidence": {
+    "registered_fields": 107,
+    "status_counts": {
+      "Supported": 91,
+      "Partially supported": 9,
+      "Not reviewed": 7
+    },
+    "note": "These are review units, not a percentage of historical truth or complete atomic-claim coverage."
+  },
+  "sheets": {
+    "Overview": 16,
+    "Context & Constraints": 40,
+    "Career Timeline": 25,
+    "Elections": 6,
+    "Offices & Party": 8,
+    "Policy & Governance": 7,
+    "Ideas & Political Method": 4,
+    "Controversies": 5,
+    "Legacy & Assessments": 2,
+    "Sources": 26,
+    "Claims": 107,
+    "Evidence": 186,
+    "Citations": 190,
+    "Research Queue": 4
+  },
+  "hyperlinks_checked": 1697,
+  "formula_checks": [
+    {
+      "sheet": "Elections",
+      "cell": "P11",
+      "formula": "=L11-O11",
+      "expected": 13280,
+      "record_id": "E06",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Overview",
+      "cell": "C14",
+      "formula": "=COUNTIF(Claims!D6:D112,\"Supported\")",
+      "expected": 91,
+      "record_id": "QA01",
+      "column": "Finding / value"
+    },
+    {
+      "sheet": "Overview",
+      "cell": "C15",
+      "formula": "=COUNTA(Claims!A6:A112)",
+      "expected": 107,
+      "record_id": "QA02",
+      "column": "Finding / value"
+    }
+  ],
+  "limitations": [
+    "External URL destinations match the source register. Availability can change.",
+    "Formulas recalculate on opening.",
+    "A citation can support one part of a compound finding. Evidence is considered jointly."
+  ],
+  "link_types": {
+    "internal": 1295,
+    "external": 402
+  },
+  "sources": 26,
+  "open_questions": 4,
+  "application": {
+    "engine": "Numbers Creator Studio",
+    "export_sha256": "697d7dd28f389c8ab5bfa5fecf0b777cc39a8679184679fa75388352f9906eb0",
+    "results": [
+      {
+        "record_id": "E06",
+        "sheet": "Elections",
+        "cell": "P11",
+        "engine_value": 13280
+      },
+      {
+        "record_id": "QA01",
+        "sheet": "Overview",
+        "cell": "C14",
+        "engine_value": 91
+      },
+      {
+        "record_id": "QA02",
+        "sheet": "Overview",
+        "cell": "C15",
+        "engine_value": 107
+      }
+    ]
+  },
+  "visual_review": {
+    "workbook_sha256": "d34a4f86c8a10f2115d7a59e6a7e0edfdb8d607144b773a77d471a4f440a0aa2",
+    "regions": 21,
+    "engine": "Numbers Creator Studio",
+    "record": "qa_review.json"
+  }
+}

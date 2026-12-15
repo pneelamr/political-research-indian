@@ -1,0 +1,223 @@
+{
+  "subject": "Chandra Bhanu Gupta",
+  "file": "Chandra_Bhanu_Gupta_Political_Research.xlsx",
+  "workbook_sha256": "ef5987d432c4f6bf8c564143931bfdda4e67821791e879ff46c17c5059b95c42",
+  "checks": {
+    "structure": "PASS",
+    "provenance_integrity": "PASS",
+    "arithmetic": "PASS: expectations calculated independently in Python",
+    "application_recalculation": "PASS",
+    "visual_inspection": "PASS for sampled regions in Numbers. See qa_review.json.",
+    "passage_review": {
+      "Supported": 114,
+      "Partially supported": 12,
+      "Not reviewed": 3
+    },
+    "visible_record_ids": "PASS"
+  },
+  "evidence": {
+    "registered_fields": 129,
+    "status_counts": {
+      "Supported": 114,
+      "Partially supported": 12,
+      "Not reviewed": 3
+    },
+    "note": "These are review units, not a percentage of historical truth or complete atomic-claim coverage."
+  },
+  "sheets": {
+    "Overview": 16,
+    "Context & Constraints": 40,
+    "Career Timeline": 21,
+    "Elections": 13,
+    "Offices & Party": 9,
+    "Policy & Governance": 6,
+    "Ideas & Political Method": 5,
+    "Controversies": 6,
+    "Legacy & Assessments": 2,
+    "Sources": 30,
+    "Claims": 129,
+    "Evidence": 243,
+    "Citations": 224,
+    "Research Queue": 4
+  },
+  "hyperlinks_checked": 2052,
+  "formula_checks": [
+    {
+      "sheet": "Elections",
+      "cell": "P8",
+      "formula": "=L8-O8",
+      "expected": 12977,
+      "record_id": "E03",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Elections",
+      "cell": "P9",
+      "formula": "=L9-O9",
+      "expected": -11396,
+      "record_id": "E04",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Elections",
+      "cell": "P10",
+      "formula": "=L10-O10",
+      "expected": -6866,
+      "record_id": "E05",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Elections",
+      "cell": "P12",
+      "formula": "=L12-O12",
+      "expected": 17225,
+      "record_id": "E07",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Elections",
+      "cell": "P13",
+      "formula": "=L13-O13",
+      "expected": 19993,
+      "record_id": "E08",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Elections",
+      "cell": "P15",
+      "formula": "=L15-O15",
+      "expected": 70,
+      "record_id": "E10",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Elections",
+      "cell": "P16",
+      "formula": "=L16-O16",
+      "expected": 843,
+      "record_id": "E11",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Elections",
+      "cell": "P17",
+      "formula": "=L17-O17",
+      "expected": 6754,
+      "record_id": "E12",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Elections",
+      "cell": "P18",
+      "formula": "=L18-O18",
+      "expected": -16174,
+      "record_id": "E13",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Overview",
+      "cell": "C14",
+      "formula": "=COUNTIF(Claims!D6:D134,\"Supported\")",
+      "expected": 114,
+      "record_id": "QA01",
+      "column": "Finding / value"
+    },
+    {
+      "sheet": "Overview",
+      "cell": "C15",
+      "formula": "=COUNTA(Claims!A6:A134)",
+      "expected": 129,
+      "record_id": "QA02",
+      "column": "Finding / value"
+    }
+  ],
+  "limitations": [
+    "External URL destinations match the source register. Availability can change.",
+    "Formulas recalculate on opening.",
+    "A citation can support one part of a compound finding. Evidence is considered jointly."
+  ],
+  "link_types": {
+    "internal": 1555,
+    "external": 497
+  },
+  "sources": 30,
+  "open_questions": 4,
+  "application": {
+    "engine": "Numbers Creator Studio",
+    "export_sha256": "da5867b2eb0dae9cbeb7a4e67c46e70aad8281fd95d9664b75efbc2a375b81e6",
+    "results": [
+      {
+        "record_id": "E03",
+        "sheet": "Elections",
+        "cell": "P8",
+        "engine_value": 12977
+      },
+      {
+        "record_id": "E04",
+        "sheet": "Elections",
+        "cell": "P9",
+        "engine_value": -11396
+      },
+      {
+        "record_id": "E05",
+        "sheet": "Elections",
+        "cell": "P10",
+        "engine_value": -6866
+      },
+      {
+        "record_id": "E07",
+        "sheet": "Elections",
+        "cell": "P12",
+        "engine_value": 17225
+      },
+      {
+        "record_id": "E08",
+        "sheet": "Elections",
+        "cell": "P13",
+        "engine_value": 19993
+      },
+      {
+        "record_id": "E10",
+        "sheet": "Elections",
+        "cell": "P15",
+        "engine_value": 70
+      },
+      {
+        "record_id": "E11",
+        "sheet": "Elections",
+        "cell": "P16",
+        "engine_value": 843
+      },
+      {
+        "record_id": "E12",
+        "sheet": "Elections",
+        "cell": "P17",
+        "engine_value": 6754
+      },
+      {
+        "record_id": "E13",
+        "sheet": "Elections",
+        "cell": "P18",
+        "engine_value": -16174
+      },
+      {
+        "record_id": "QA01",
+        "sheet": "Overview",
+        "cell": "C14",
+        "engine_value": 114
+      },
+      {
+        "record_id": "QA02",
+        "sheet": "Overview",
+        "cell": "C15",
+        "engine_value": 129
+      }
+    ]
+  },
+  "visual_review": {
+    "workbook_sha256": "ef5987d432c4f6bf8c564143931bfdda4e67821791e879ff46c17c5059b95c42",
+    "regions": 21,
+    "engine": "Numbers Creator Studio",
+    "record": "qa_review.json"
+  }
+}

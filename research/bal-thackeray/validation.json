@@ -1,0 +1,97 @@
+{
+  "subject": "Bal Thackeray",
+  "file": "Bal_Thackeray_Political_Research.xlsx",
+  "workbook_sha256": "e15751bffaa5fdb510a152cf32d711d18bdb4106f8117f8cf519dca27f983f2b",
+  "checks": {
+    "structure": "PASS",
+    "provenance_integrity": "PASS",
+    "arithmetic": "PASS: expectations calculated independently in Python",
+    "application_recalculation": "PASS",
+    "visual_inspection": "PASS for sampled regions in Numbers. See qa_review.json.",
+    "passage_review": {
+      "Partially supported": 6,
+      "Supported": 101,
+      "Not reviewed": 4
+    },
+    "visible_record_ids": "PASS"
+  },
+  "evidence": {
+    "registered_fields": 111,
+    "status_counts": {
+      "Partially supported": 6,
+      "Supported": 101,
+      "Not reviewed": 4
+    },
+    "note": "These are review units, not a percentage of historical truth or complete atomic-claim coverage."
+  },
+  "sheets": {
+    "Overview": 14,
+    "Context & Constraints": 40,
+    "Career Timeline": 24,
+    "Elections": 12,
+    "Offices & Party": 6,
+    "Policy & Governance": 6,
+    "Ideas & Political Method": 5,
+    "Controversies": 8,
+    "Legacy & Assessments": 4,
+    "Sources": 32,
+    "Claims": 111,
+    "Evidence": 227,
+    "Citations": 227,
+    "Research Queue": 5
+  },
+  "hyperlinks_checked": 1963,
+  "formula_checks": [
+    {
+      "sheet": "Overview",
+      "cell": "C12",
+      "formula": "=COUNTIF(Claims!D6:D116,\"Supported\")",
+      "expected": 101,
+      "record_id": "QA01",
+      "column": "Finding / value"
+    },
+    {
+      "sheet": "Overview",
+      "cell": "C13",
+      "formula": "=COUNTA(Claims!A6:A116)",
+      "expected": 111,
+      "record_id": "QA02",
+      "column": "Finding / value"
+    }
+  ],
+  "limitations": [
+    "External URL destinations match the source register. Availability can change.",
+    "Formulas recalculate on opening.",
+    "A citation can support one part of a compound finding. Evidence is considered jointly."
+  ],
+  "link_types": {
+    "internal": 1477,
+    "external": 486
+  },
+  "sources": 32,
+  "open_questions": 5,
+  "application": {
+    "engine": "Numbers Creator Studio",
+    "export_sha256": "228ca5c9c6b50cae624075ea604a4c5868d4b39b8ba6075a7d022a1b73040f9e",
+    "results": [
+      {
+        "record_id": "QA01",
+        "sheet": "Overview",
+        "cell": "C12",
+        "engine_value": 101
+      },
+      {
+        "record_id": "QA02",
+        "sheet": "Overview",
+        "cell": "C13",
+        "engine_value": 111
+      }
+    ]
+  },
+  "visual_review": {
+    "workbook_sha256": "e15751bffaa5fdb510a152cf32d711d18bdb4106f8117f8cf519dca27f983f2b",
+    "regions": 21,
+    "engine": "Numbers Creator Studio",
+    "record": "qa_review.json"
+  }
+}

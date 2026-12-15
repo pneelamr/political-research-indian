@@ -1,0 +1,181 @@
+{
+  "subject": "Raj Narain",
+  "file": "Raj_Narain_Political_Research.xlsx",
+  "workbook_sha256": "c0abab9fb1f22cc0bc021abdbdd7b5924387d7ba6c88d28ed3b7afab75b32bb8",
+  "checks": {
+    "structure": "PASS",
+    "provenance_integrity": "PASS",
+    "arithmetic": "PASS: expectations calculated independently in Python",
+    "application_recalculation": "PASS",
+    "visual_inspection": "PASS for sampled regions in Numbers. See qa_review.json.",
+    "passage_review": {
+      "Supported": 120,
+      "Partially supported": 5,
+      "Not reviewed": 6
+    },
+    "visible_record_ids": "PASS"
+  },
+  "evidence": {
+    "registered_fields": 131,
+    "status_counts": {
+      "Supported": 120,
+      "Partially supported": 5,
+      "Not reviewed": 6
+    },
+    "note": "These are review units, not a percentage of historical truth or complete atomic-claim coverage."
+  },
+  "sheets": {
+    "Overview": 15,
+    "Context & Constraints": 40,
+    "Career Timeline": 29,
+    "Elections": 9,
+    "Offices & Party": 6,
+    "Policy & Governance": 7,
+    "Ideas & Political Method": 5,
+    "Controversies": 8,
+    "Legacy & Assessments": 4,
+    "Sources": 37,
+    "Claims": 131,
+    "Evidence": 291,
+    "Citations": 265,
+    "Research Queue": 5
+  },
+  "hyperlinks_checked": 2342,
+  "formula_checks": [
+    {
+      "sheet": "Elections",
+      "cell": "P6",
+      "formula": "=L6-O6",
+      "expected": 133,
+      "record_id": "E01",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Elections",
+      "cell": "P7",
+      "formula": "=L7-O7",
+      "expected": 1900,
+      "record_id": "E02",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Elections",
+      "cell": "P9",
+      "formula": "=L9-O9",
+      "expected": -111810,
+      "record_id": "E04",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Elections",
+      "cell": "P12",
+      "formula": "=L12-O12",
+      "expected": 55202,
+      "record_id": "E07",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Elections",
+      "cell": "P13",
+      "formula": "=L13-O13",
+      "expected": -24735,
+      "record_id": "E08",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Elections",
+      "cell": "P14",
+      "formula": "=L14-O14",
+      "expected": -219799,
+      "record_id": "E09",
+      "column": "Signed vote margin"
+    },
+    {
+      "sheet": "Overview",
+      "cell": "C13",
+      "formula": "=COUNTIF(Claims!D6:D136,\"Supported\")",
+      "expected": 120,
+      "record_id": "QA01",
+      "column": "Finding / value"
+    },
+    {
+      "sheet": "Overview",
+      "cell": "C14",
+      "formula": "=COUNTA(Claims!A6:A136)",
+      "expected": 131,
+      "record_id": "QA02",
+      "column": "Finding / value"
+    }
+  ],
+  "limitations": [
+    "External URL destinations match the source register. Availability can change.",
+    "Formulas recalculate on opening.",
+    "A citation can support one part of a compound finding. Evidence is considered jointly."
+  ],
+  "link_types": {
+    "internal": 1749,
+    "external": 593
+  },
+  "sources": 37,
+  "open_questions": 5,
+  "application": {
+    "engine": "Numbers Creator Studio",
+    "export_sha256": "d8bbb574fbe441b43854a07ff21437924fc5cd47949bd46e7d433da0b4616e1a",
+    "results": [
+      {
+        "record_id": "E01",
+        "sheet": "Elections",
+        "cell": "P6",
+        "engine_value": 133
+      },
+      {
+        "record_id": "E02",
+        "sheet": "Elections",
+        "cell": "P7",
+        "engine_value": 1900
+      },
+      {
+        "record_id": "E04",
+        "sheet": "Elections",
+        "cell": "P9",
+        "engine_value": -111810
+      },
+      {
+        "record_id": "E07",
+        "sheet": "Elections",
+        "cell": "P12",
+        "engine_value": 55202
+      },
+      {
+        "record_id": "E08",
+        "sheet": "Elections",
+        "cell": "P13",
+        "engine_value": -24735
+      },
+      {
+        "record_id": "E09",
+        "sheet": "Elections",
+        "cell": "P14",
+        "engine_value": -219799
+      },
+      {
+        "record_id": "QA01",
+        "sheet": "Overview",
+        "cell": "C13",
+        "engine_value": 120
+      },
+      {
+        "record_id": "QA02",
+        "sheet": "Overview",
+        "cell": "C14",
+        "engine_value": 131
+      }
+    ]
+  },
+  "visual_review": {
+    "workbook_sha256": "c0abab9fb1f22cc0bc021abdbdd7b5924387d7ba6c88d28ed3b7afab75b32bb8",
+    "regions": 22,
+    "engine": "Numbers Creator Studio",
+    "record": "qa_review.json"
+  }
+}

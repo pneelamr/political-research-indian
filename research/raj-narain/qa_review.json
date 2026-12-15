@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-14",
+  "engine": "Numbers Creator Studio",
+  "workbook_sha256": "c0abab9fb1f22cc0bc021abdbdd7b5924387d7ba6c88d28ed3b7afab75b32bb8",
+  "rendered_pdf_sha256": "24b50069d1794ada687d0f608535fc53bcb77b8ec10357de2a012c99cacb2f66",
+  "contact_sheet_sha256": "f890d9c80f1c7411cf0efab247596ffe0b7413380b4f0788293601d93bc60dbe",
+  "inspected_regions": {
+    "Overview": [
+      "Top, headers and first rows"
+    ],
+    "Context & Constraints": [
+      "Top, headers and first rows",
+      "Middle"
+    ],
+    "Career Timeline": [
+      "Top, headers and first rows"
+    ],
+    "Elections": [
+      "Top, headers and first rows"
+    ],
+    "Offices & Party": [
+      "Top, headers and first rows"
+    ],
+    "Policy & Governance": [
+      "Top, headers and first rows"
+    ],
+    "Ideas & Political Method": [
+      "Top, headers and first rows"
+    ],
+    "Controversies": [
+      "Top, headers and first rows"
+    ],
+    "Legacy & Assessments": [
+      "Top, headers and first rows"
+    ],
+    "Sources": [
+      "Top, headers and first rows",
+      "Bottom"
+    ],
+    "Claims": [
+      "Top, headers and first rows",
+      "Middle"
+    ],
+    "Evidence": [
+      "Top, headers and first rows",
+      "Middle",
+      "Bottom"
+    ],
+    "Citations": [
+      "Top, headers and first rows",
+      "Middle",
+      "Bottom"
+    ],
+    "Research Queue": [
+      "Top, headers and first rows"
+    ]
+  },
+  "result": "All 14 worksheet openings and seven further samples showed aligned columns, intact headers and no visible in-cell overlap. Substantive record IDs were present in the PDF text.",
+  "scope": "Contact-sheet review of visible columns from Numbers PDF exports. Some rows cross the sample edges. Unsampled text, Excel and Google Sheets were outside the review.",
+  "additional_review": {
+    "regions": "Top of Elections with expanded vote totals, available shares and signed margins.",
+    "input_sha256": "261c7f34626876bc22ad53b70e3b8f468ab1a7f290d06ab6fe348082c53296f4",
+    "pdf_sha256": "fe181179d30b78c1aa1b76d2a24d616148612f59e42677d46fe6380eed2f8a6d"
+  }
+}

@@ -105,11 +105,38 @@ FOURTH_1960S={
     'mohan-lal-sukhadia':'Mohan_Lal_Sukhadia',
     'ghulam-mohammed-sadiq':'Ghulam_Mohammed_Sadiq',
 }
+FIFTH_1960S={
+    'karan-singh':'Karan_Singh',
+    'r-venkataraman':'R_Venkataraman',
+    'ng-ranga':'N_G_Ranga',
+    'humayun-kabir':'Humayun_Kabir',
+    'subhadra-joshi':'Subhadra_Joshi',
+    'asoke-kumar-sen':'Asoke_Kumar_Sen',
+    'dwarka-prasad-mishra':'Dwarka_Prasad_Mishra',
+    'chandra-bhanu-gupta':'Chandra_Bhanu_Gupta',
+    'pattom-thanu-pillai':'Pattom_Thanu_Pillai',
+    'prafulla-chandra-sen':'Prafulla_Chandra_Sen',
+}
+SIXTH_1960S={
+    'raj-narain':'Raj_Narain',
+    'bal-thackeray':'Bal_Thackeray',
+    'maragatham-chandrasekar':'Maragatham_Chandrasekar',
+    'dinesh-singh':'Dinesh_Singh',
+    'satya-narayan-sinha':'Satya_Narayan_Sinha',
+    'bd-jatti':'B_D_Jatti',
+    'gurnam-singh':'Gurnam_Singh',
+    'ys-parmar':'Y_S_Parmar',
+    'r-sankar':'R_Sankar',
+    'ch-mohammed-koya':'C_H_Mohammed_Koya',
+}
 # Rebuild each batch with its original research date.
-BATCHES_1960S=(FIRST_1960S, SECOND_1960S, THIRD_1960S, FOURTH_1960S)
+BATCHES_1960S=(FIRST_1960S, SECOND_1960S, THIRD_1960S, FOURTH_1960S, FIFTH_1960S, SIXTH_1960S)
 SERIES_1960S={slug:stem for group in BATCHES_1960S for slug,stem in group.items()}
 BATCH_NUMBER={slug:i for i,group in enumerate(BATCHES_1960S,1) for slug in group}
-RESEARCH_DATES={slug:"2026-12-13" for slug in FOURTH_1960S}
+RESEARCH_DATES={
+    **{slug:"2026-12-13" for slug in FOURTH_1960S},
+    **{slug:"2026-12-14" for slug in (*FIFTH_1960S, *SIXTH_1960S)},
+}
 SUBJECTS.update(SERIES_1960S)
 
 def series_label(slug):
